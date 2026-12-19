@@ -1,0 +1,15 @@
+SRR14194035 prepped 17:14:03: 915.1 Mbp, 92 default chunks, 83 window chunks
+SRR14194062 prepped 17:14:03: 959.1 Mbp, 96 default chunks, 87 window chunks
+SRR14194065 prepped 17:14:04: 947.8 Mbp, 95 default chunks, 86 window chunks
+SRR34877076 prepped 17:14:49: 1407.1 Mbp, 141 default chunks, 127 window chunks
+jobs: 807  start 17:14:49
+searches done 17:25:05; failed jobs: 0
+SRR14194035: 16730 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR14194035: 2847 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR14194062: 18314 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR14194062: 3274 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR14194065: 13149 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR14194065: 2201 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR34877076: 6142 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR34877076: 922 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+ALL_CITED_DONE 17:28:35

@@ -1,0 +1,289 @@
+
+
+Transaction
+
+  Prefix: /home/mrahman/trna-soil-virus/env
+
+  Updating specs:
+
+   - python=3.11
+   - biopython
+   - pandas
+   - scipy
+   - infernal
+   - aragorn
+   - trnascan-se
+   - viennarna
+   - seqkit
+   - sra-tools
+   - hyphy
+   - pyhmmer
+
+
+  Package                                         Version  Build                  Channel           Size
+──────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                                     4.5  20_gnu                 conda-forge     Cached
+  + aragorn                                        1.2.41  h7b50bb2_5             bioconda         148kB
+  + biopython                                        1.88  py311h0d48ccd_3        conda-forge        3MB
+  + bzip2                                           1.0.8  hda65f42_10            conda-forge     Cached
+  + c-ares                                         1.34.9  hebe6cf0_0             conda-forge      234kB
+  + ca-certificates                            2026.11.20  hbd8a1cb_0             conda-forge      124kB
+  + curl                                           8.23.0  ha042cf0_0             conda-forge      198kB
+  + gmp                                             6.3.0  hfd2156b_3             conda-forge     Cached
+  + gsl                                               2.7  he838d99_0             conda-forge     Cached
+  + hyphy                                         2.5.104  h526e2cb_0             bioconda           2MB
+  + icu                                              79.1  py314hb486520_0        conda-forge       15MB
+  + infernal                                        1.1.5  pl5321h7b50bb2_4       bioconda        Cached
+  + keyutils                                        1.6.3  h7cc23a3_1             conda-forge     Cached
+  + krb5                                           1.22.3  hcdfc7bb_1             conda-forge        1MB
+  + ld_impl_linux-64                               2.46.1  default_hbd61a6d_103   conda-forge      742kB
+  + libblas                                        3.11.0  12_h4a7cf45_openblas   conda-forge       18kB
+  + libcblas                                       3.11.0  12_h0358290_openblas   conda-forge       18kB
+  + libcurl                                        8.23.0  ha042cf0_0             conda-forge      506kB
+  + libedit                                  3.1.20260512  pl5321h373387f_0       conda-forge      136kB
+  + libev                                            4.33  h280c20c_3             conda-forge     Cached
+  + libexpat                                       2.11.0  hd2095e1_0             conda-forge       84kB
+  + libffi                                          3.7.0  h81df57d_1             conda-forge     Cached
+  + libgcc                                         16.2.0  ha9f2e26_8             conda-forge        1MB
+  + libgcc-ng                                      16.2.0  h69a702a_8             conda-forge       30kB
+  + libgfortran                                    16.2.0  h69a702a_8             conda-forge       30kB
+  + libgfortran-ng                                 16.2.0  h69a702a_8             conda-forge       30kB
+  + libgfortran5                                   16.2.0  h6b99dfc_8             conda-forge        3MB
+  + libgomp                                        16.2.0  he0feb66_8             conda-forge      642kB
+  + libiconv                                         1.18  h0cb94f2_3             conda-forge     Cached
+  + liblapack                                      3.11.0  12_h47877c9_openblas   conda-forge       18kB
+  + liblzma                                         5.8.5  h7cc23a3_0             conda-forge      116kB
+  + libnghttp2                                     1.71.0  hc5e5977_1             conda-forge      823kB
+  + libnsl                                          2.0.1  hb9d3cd8_1             conda-forge     Cached
+  + libopenblas                                    0.3.34  pthreads_hf13c14d_2    conda-forge     Cached
+  + libpsl                                         0.23.1  h7fe8442_4             conda-forge       73kB
+  + libpython                                     3.11.18  ha57cdbe_0_cpython     conda-forge        8MB
+  + libsqlite                                      3.55.0  hf739112_0             conda-forge        1MB
+  + libssh2                                        1.11.1  h1814cea_3             conda-forge      312kB
+  + libstdcxx                                      16.2.0  h934c35e_8             conda-forge        7MB
+  + libstdcxx-ng                                   16.2.0  hdf11a46_8             conda-forge       30kB
+  + libuuid                                        2.42.4  hcfc3c73_1             conda-forge       36kB
+  + libxcrypt                                      4.4.38  h280c20c_0             conda-forge     Cached
+  + libxml2                                        2.14.6  he62e462_4             conda-forge       48kB
+  + libxml2-16                                     2.14.6  h8e18bcb_4             conda-forge      575kB
+  + libzlib                                         1.3.2  hc0fcb76_4             conda-forge       64kB
+  + mpfr                                            4.2.2  ha2cb11d_1             conda-forge     Cached
+  + mpi                                               1.0  openmpi                conda-forge     Cached
+  + ncurses                                           6.6  hdb14827_1             conda-forge     Cached
+  + numpy                                           2.4.6  py311h2e04523_0        conda-forge     Cached
+  + openmpi                                         4.1.6  hc5af2df_101           conda-forge     Cached
+  + openssl                                         3.6.5  h781a0a9_0             conda-forge        3MB
+  + ossuuid                                         1.6.2  h5888daf_1001          conda-forge     Cached
+  + packaging                                        26.4  pyhc364b38_0           conda-forge      123kB
+  + pandas                                          3.1.2  np2py311h1e9b377_1     conda-forge       17MB
+  + perl                                           5.32.1  10_h7cc23a3_perl5      conda-forge     Cached
+  + perl-alien-build                                 2.88  pl5321hab16a5f_0       bioconda         182kB
+  + perl-alien-build-plugin-download-gitlab          0.01  pl5321hdfd78af_0       bioconda        Cached
+  + perl-alien-libxml2                               0.20  pl5321hd2ab53c_0       bioconda        Cached
+  + perl-business-isbn                              3.007  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-business-isbn-data                  20210112.006  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-capture-tiny                                0.48  pl5321ha770c72_1       conda-forge       17kB
+  + perl-carp                                        1.50  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-constant                                    1.33  pl5321hd8ed1ab_0       conda-forge       16kB
+  + perl-exporter                                    5.74  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-extutils-makemaker                          7.70  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-ffi-checklib                                0.31  pl5321hdfd78af_0       bioconda          19kB
+  + perl-file-chdir                                0.1011  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-file-path                                   2.18  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-file-temp                                 0.2304  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-file-which                                  1.24  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-importer                                   0.026  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-parent                                     0.243  pl5321hd8ed1ab_0       conda-forge     Cached
+  + perl-path-tiny                                  0.150  pl5321hd8ed1ab_0       conda-forge       46kB
+  + perl-pathtools                                   3.75  pl5321hb9d3cd8_2       conda-forge     Cached
+  + perl-scope-guard                                 0.21  pl5321hd8ed1ab_0       conda-forge       16kB
+  + perl-sub-info                                   0.002  pl5321hd8ed1ab_0       conda-forge       19kB
+  + perl-term-table                                 0.028  pl5321hdfd78af_0       bioconda          25kB
+  + perl-test2-suite                             0.000163  pl5321hdfd78af_0       bioconda        Cached
+  + perl-uri                                         5.40  pl5321h707e725_0       conda-forge      118kB
+  + perl-xml-libxml                                2.0210  pl5321hd2ab53c_1       bioconda        Cached
+  + perl-xml-namespacesupport                        1.12  pl5321hd8ed1ab_0       conda-forge       23kB
+  + perl-xml-sax                                     1.02  pl5321hd8ed1ab_0       conda-forge       44kB
+  + perl-xml-sax-base                                1.09  pl5321hd8ed1ab_0       conda-forge       28kB
+  + pip                                            26.3.1  pyh8b19718_0           conda-forge        1MB
+  + psutil                                          7.2.2  py311h194be0f_4        conda-forge      232kB
+  + pyhmmer                                        0.12.3  py311hc303176_0        bioconda           3MB
+  + python                                        3.11.18  h5f976f7_0_cpython     conda-forge       23MB
+  + python-dateutil                                 4.0.0  pyh5ded981_0           conda-forge       90kB
+  + python-tzdata                                  2026.6  pyh5ded981_0           conda-forge      141kB
+  + python_abi                                       3.11  9_cp311                conda-forge     Cached
+  + readline                                          8.3  h45f7bd0_2             conda-forge      377kB
+  + scipy                                          1.17.1  py311hbe70eeb_1        conda-forge     Cached
+  + seqkit                                         2.14.0  hb192632_0             bioconda           7MB
+  + setuptools                                     84.2.1  pyhe730653_0           conda-forge      567kB
+  + sra-tools                                       3.4.1  2_linux_64             bioconda          20MB
+  + tk                                             8.6.13  noxft_h1df4ec4_4       conda-forge     Cached
+  + trnascan-se                                    2.0.13  pl5321hab16a5f_0       bioconda           3MB
+  + tzdata                                          2026e  h5d301ff_0             conda-forge      119kB
+  + viennarna                                       2.8.0  py311pl5321ha28c043_1  bioconda          27MB
+  + wheel                                          0.48.0  pyhd8ed1ab_0           conda-forge     Cached
+  + zlib                                            1.3.2  hc0fcb76_4             conda-forge       97kB
+  + zstd                                            1.5.7  hb78ec9c_7             conda-forge     Cached
+
+  Summary:
+
+  Install: 102 packages
+
+  Total download: 153MB
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking seqkit-2.14.0-hb192632_0
+Linking libgomp-16.2.0-he0feb66_8
+Linking libzlib-1.3.2-hc0fcb76_4
+Linking mpi-1.0-openmpi
+Linking _openmp_mutex-4.5-20_gnu
+Linking zstd-1.5.7-hb78ec9c_7
+Linking zlib-1.3.2-hc0fcb76_4
+Linking libgcc-16.2.0-ha9f2e26_8
+Linking ld_impl_linux-64-2.46.1-default_hbd61a6d_103
+Linking libev-4.33-h280c20c_3
+Linking keyutils-1.6.3-h7cc23a3_1
+Linking c-ares-1.34.9-hebe6cf0_0
+Linking libiconv-1.18-h0cb94f2_3
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking ncurses-6.6-hdb14827_1
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking libnsl-2.0.1-hb9d3cd8_1
+Linking liblzma-5.8.5-h7cc23a3_0
+Linking libffi-3.7.0-h81df57d_1
+Linking libexpat-2.11.0-hd2095e1_0
+Linking bzip2-1.0.8-hda65f42_10
+Linking libgfortran5-16.2.0-h6b99dfc_8
+Linking libstdcxx-16.2.0-h934c35e_8
+Linking libgcc-ng-16.2.0-h69a702a_8
+Linking libxcrypt-4.4.38-h280c20c_0
+Linking libpython-3.11.18-ha57cdbe_0_cpython
+Linking libedit-3.1.20260512-pl5321h373387f_0
+Linking readline-8.3-h45f7bd0_2
+Linking libgfortran-16.2.0-h69a702a_8
+Linking icu-79.1-py314hb486520_0
+Linking gmp-6.3.0-hfd2156b_3
+Linking libstdcxx-ng-16.2.0-hdf11a46_8
+Linking ossuuid-1.6.2-h5888daf_1001
+warning  libmamba [ossuuid-1.6.2-h5888daf_1001] The following files were already present in the environment:
+    - lib/libuuid.so
+    - lib/pkgconfig/uuid.pc
+Linking perl-5.32.1-10_h7cc23a3_perl5
+Linking libopenblas-0.3.34-pthreads_hf13c14d_2
+Linking libgfortran-ng-16.2.0-h69a702a_8
+Linking libxml2-16-2.14.6-h8e18bcb_4
+Linking libpsl-0.23.1-h7fe8442_4
+Linking libsqlite-3.55.0-hf739112_0
+Linking mpfr-4.2.2-ha2cb11d_1
+Linking perl-capture-tiny-0.48-pl5321ha770c72_1
+Linking libblas-3.11.0-12_h4a7cf45_openblas
+Linking openmpi-4.1.6-hc5af2df_101
+ 
+For Linux 64, Open MPI is built with CUDA awareness but this support is disabled by default.
+To enable it, please set the environment variable OMPI_MCA_opal_cuda_support=true before
+launching your MPI processes. Equivalently, you can set the MCA parameter in the command line:
+mpiexec --mca opal_cuda_support 1 ...
+ 
+In addition, the UCX support is also built but disabled by default.
+To enable it, first install UCX (conda install -c conda-forge ucx). Then, set the environment
+variables OMPI_MCA_pml="ucx" OMPI_MCA_osc="ucx" before launching your MPI processes.
+Equivalently, you can set the MCA parameters in the command line:
+mpiexec --mca pml ucx --mca osc ucx ...
+Note that you might also need to set UCX_MEMTYPE_CACHE=n for CUDA awareness via UCX.
+Please consult UCX's documentation for detail.
+ 
+
+Linking libxml2-2.14.6-he62e462_4
+Linking libcblas-3.11.0-12_h0358290_openblas
+Linking liblapack-3.11.0-12_h47877c9_openblas
+Linking gsl-2.7-he838d99_0
+Linking python_abi-3.11-9_cp311
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking tzdata-2026e-h5d301ff_0
+Linking perl-file-which-1.24-pl5321hd8ed1ab_0
+Linking perl-path-tiny-0.150-pl5321hd8ed1ab_0
+Linking perl-extutils-makemaker-7.70-pl5321hd8ed1ab_0
+Linking perl-exporter-5.74-pl5321hd8ed1ab_0
+Linking perl-parent-0.243-pl5321hd8ed1ab_0
+Linking perl-scope-guard-0.21-pl5321hd8ed1ab_0
+Linking perl-importer-0.026-pl5321hd8ed1ab_0
+Linking perl-xml-sax-base-1.09-pl5321hd8ed1ab_0
+Linking perl-constant-1.33-pl5321hd8ed1ab_0
+Linking perl-file-path-2.18-pl5321hd8ed1ab_0
+Linking perl-carp-1.50-pl5321hd8ed1ab_0
+Linking perl-xml-namespacesupport-1.12-pl5321hd8ed1ab_0
+Linking perl-sub-info-0.002-pl5321hd8ed1ab_0
+Linking perl-file-temp-0.2304-pl5321hd8ed1ab_0
+Linking perl-business-isbn-data-20210112.006-pl5321hd8ed1ab_0
+Linking perl-xml-sax-1.02-pl5321hd8ed1ab_0
+Linking perl-business-isbn-3.007-pl5321hd8ed1ab_0
+Linking perl-uri-5.40-pl5321h707e725_0
+Linking aragorn-1.2.41-h7b50bb2_5
+Linking infernal-1.1.5-pl5321h7b50bb2_4
+Linking trnascan-se-2.0.13-pl5321hab16a5f_0
+Linking perl-ffi-checklib-0.31-pl5321hdfd78af_0
+Linking perl-term-table-0.028-pl5321hdfd78af_0
+Linking perl-test2-suite-0.000163-pl5321hdfd78af_0
+Linking openssl-3.6.5-h781a0a9_0
+Linking perl-pathtools-3.75-pl5321hb9d3cd8_2
+Linking libnghttp2-1.71.0-hc5e5977_1
+Linking libssh2-1.11.1-h1814cea_3
+Linking krb5-1.22.3-hcdfc7bb_1
+Linking python-3.11.18-h5f976f7_0_cpython
+Linking libcurl-8.23.0-ha042cf0_0
+Linking curl-8.23.0-ha042cf0_0
+Linking perl-file-chdir-0.1011-pl5321hd8ed1ab_0
+Linking packaging-26.4-pyhc364b38_0
+Linking setuptools-84.2.1-pyhe730653_0
+Linking wheel-0.48.0-pyhd8ed1ab_0
+Linking pip-26.3.1-pyh8b19718_0
+Linking python-tzdata-2026.6-pyh5ded981_0
+Linking python-dateutil-4.0.0-pyh5ded981_0
+Linking hyphy-2.5.104-h526e2cb_0
+Linking perl-alien-build-2.88-pl5321hab16a5f_0
+Linking viennarna-2.8.0-py311pl5321ha28c043_1
+Linking numpy-2.4.6-py311h2e04523_0
+Linking psutil-7.2.2-py311h194be0f_4
+Linking scipy-1.17.1-py311hbe70eeb_1
+Linking pandas-3.1.2-np2py311h1e9b377_1
+Linking biopython-1.88-py311h0d48ccd_3
+Linking perl-alien-build-plugin-download-gitlab-0.01-pl5321hdfd78af_0
+Linking pyhmmer-0.12.3-py311hc303176_0
+Linking perl-alien-libxml2-0.20-pl5321hd2ab53c_0
+Linking perl-xml-libxml-2.0210-pl5321hd2ab53c_1
+Linking sra-tools-3.4.1-2_linux_64
+~/.ncbi/user-settings.mkfg has entry for '/LIBS/GUID'; continuing...
+ 
+For Linux 64, Open MPI is built with CUDA awareness but this support is disabled by default.
+To enable it, please set the environment variable OMPI_MCA_opal_cuda_support=true before
+launching your MPI processes. Equivalently, you can set the MCA parameter in the command line:
+mpiexec --mca opal_cuda_support 1 ...
+ 
+In addition, the UCX support is also built but disabled by default.
+To enable it, first install UCX (conda install -c conda-forge ucx). Then, set the environment
+variables OMPI_MCA_pml="ucx" OMPI_MCA_osc="ucx" before launching your MPI processes.
+Equivalently, you can set the MCA parameters in the command line:
+mpiexec --mca pml ucx --mca osc ucx ...
+Note that you might also need to set UCX_MEMTYPE_CACHE=n for CUDA awareness via UCX.
+Please consult UCX's documentation for detail.
+ 
+
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    mamba activate /home/mrahman/trna-soil-virus/env
+
+Or to execute a single command in this environment, use:
+
+    mamba run -p /home/mrahman/trna-soil-virus/env mycommand
+

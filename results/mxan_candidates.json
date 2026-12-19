@@ -1,0 +1,7856 @@
+[
+ {
+  "tag": "MXAN_RS11155",
+  "product": "alpha-ketoglutarate-dependent dioxygenase AlkB",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2682903,
+    2683784
+   ]
+  ],
+  "len_codons": 293,
+  "breakpoint_codon": 284,
+  "site_codon": 285,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.8,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 0,
+  "improvement": 0.8
+ },
+ {
+  "tag": "MXAN_RS19490",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4913105,
+    4913758
+   ]
+  ],
+  "len_codons": 217,
+  "breakpoint_codon": 8,
+  "site_codon": 8,
+  "pentamer": "AGACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.681,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 210,
+  "shifted_tail_len": 0,
+  "improvement": 0.681
+ },
+ {
+  "tag": "MXAN_RS03535",
+  "product": "response regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    833523,
+    833933
+   ]
+  ],
+  "len_codons": 136,
+  "breakpoint_codon": 127,
+  "site_codon": 129,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 1.0,
+  "garbage_shifted_tail": 0.429,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 7,
+  "improvement": 0.571
+ },
+ {
+  "tag": "MXAN_RS20180",
+  "product": "BamB-related PQQ repeat family beta-propellar",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5105157,
+    5107355
+   ]
+  ],
+  "len_codons": 732,
+  "breakpoint_codon": 154,
+  "site_codon": 151,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.53,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 579,
+  "shifted_tail_len": 0,
+  "improvement": 0.53
+ },
+ {
+  "tag": "MXAN_RS09200",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2222553,
+    2224055
+   ]
+  ],
+  "len_codons": 500,
+  "breakpoint_codon": 58,
+  "site_codon": 55,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.49,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 443,
+  "shifted_tail_len": 0,
+  "improvement": 0.49
+ },
+ {
+  "tag": "MXAN_RS05725",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1382609,
+    1385056
+   ]
+  ],
+  "len_codons": 815,
+  "breakpoint_codon": 22,
+  "site_codon": 22,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.481,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 794,
+  "shifted_tail_len": 0,
+  "improvement": 0.481
+ },
+ {
+  "tag": "MXAN_RS18555",
+  "product": "GMC oxidoreductase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4591814,
+    4594177
+   ]
+  ],
+  "len_codons": 787,
+  "breakpoint_codon": 530,
+  "site_codon": 528,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.461,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 258,
+  "shifted_tail_len": 0,
+  "improvement": 0.461
+ },
+ {
+  "tag": "MXAN_RS09125",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2207623,
+    2210826
+   ]
+  ],
+  "len_codons": 1067,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.448,
+  "garbage_shifted_tail": 0.0,
+  "annotated_tail_len": 1067,
+  "shifted_tail_len": 1,
+  "improvement": 0.448
+ },
+ {
+  "tag": "MXAN_RS30735",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7825281,
+    7825739
+   ]
+  ],
+  "len_codons": 152,
+  "breakpoint_codon": 136,
+  "site_codon": 138,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.824,
+  "garbage_shifted_tail": 0.429,
+  "annotated_tail_len": 17,
+  "shifted_tail_len": 14,
+  "improvement": 0.395
+ },
+ {
+  "tag": "MXAN_RS02590",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    609347,
+    609631
+   ]
+  ],
+  "len_codons": 94,
+  "breakpoint_codon": 86,
+  "site_codon": 89,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.778,
+  "garbage_shifted_tail": 0.4,
+  "annotated_tail_len": 9,
+  "shifted_tail_len": 5,
+  "improvement": 0.378
+ },
+ {
+  "tag": "MXAN_RS33045",
+  "product": "DUF6986 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8373872,
+    8375236
+   ]
+  ],
+  "len_codons": 454,
+  "breakpoint_codon": 445,
+  "site_codon": 446,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 1.0,
+  "garbage_shifted_tail": 0.625,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 8,
+  "improvement": 0.375
+ },
+ {
+  "tag": "MXAN_RS18640",
+  "product": "HEAT repeat domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4614267,
+    4616387
+   ]
+  ],
+  "len_codons": 706,
+  "breakpoint_codon": 691,
+  "site_codon": 694,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.938,
+  "garbage_shifted_tail": 0.583,
+  "annotated_tail_len": 16,
+  "shifted_tail_len": 12,
+  "improvement": 0.354
+ },
+ {
+  "tag": "MXAN_RS07155",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1733920,
+    1735407
+   ]
+  ],
+  "len_codons": 495,
+  "breakpoint_codon": 8,
+  "site_codon": 11,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.549,
+  "garbage_shifted_tail": 0.2,
+  "annotated_tail_len": 488,
+  "shifted_tail_len": 5,
+  "improvement": 0.349
+ },
+ {
+  "tag": "MXAN_RS16425",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3943693,
+    3944172
+   ]
+  ],
+  "len_codons": 159,
+  "breakpoint_codon": 150,
+  "site_codon": 148,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.8,
+  "garbage_shifted_tail": 0.455,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 11,
+  "improvement": 0.345
+ },
+ {
+  "tag": "MXAN_RS25800",
+  "product": "ABC transporter ATP-binding protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6619246,
+    6620238
+   ]
+  ],
+  "len_codons": 330,
+  "breakpoint_codon": 320,
+  "site_codon": 323,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.909,
+  "garbage_shifted_tail": 0.571,
+  "annotated_tail_len": 11,
+  "shifted_tail_len": 7,
+  "improvement": 0.338
+ },
+ {
+  "tag": "MXAN_RS23145",
+  "product": "riboflavin synthase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5964441,
+    5965103
+   ]
+  ],
+  "len_codons": 220,
+  "breakpoint_codon": 202,
+  "site_codon": 203,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.842,
+  "garbage_shifted_tail": 0.529,
+  "annotated_tail_len": 19,
+  "shifted_tail_len": 17,
+  "improvement": 0.313
+ },
+ {
+  "tag": "MXAN_RS38570",
+  "product": "class I SAM-dependent methyltransferase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1418366,
+    1418680
+   ]
+  ],
+  "len_codons": 104,
+  "breakpoint_codon": 83,
+  "site_codon": 85,
+  "pentamer": "GAACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.727,
+  "garbage_shifted_tail": 0.421,
+  "annotated_tail_len": 22,
+  "shifted_tail_len": 19,
+  "improvement": 0.306
+ },
+ {
+  "tag": "MXAN_RS16425",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3943693,
+    3944172
+   ]
+  ],
+  "len_codons": 159,
+  "breakpoint_codon": 150,
+  "site_codon": 147,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.8,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 12,
+  "improvement": 0.3
+ },
+ {
+  "tag": "MXAN_RS16425",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3943693,
+    3944172
+   ]
+  ],
+  "len_codons": 159,
+  "breakpoint_codon": 150,
+  "site_codon": 153,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.8,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 6,
+  "improvement": 0.3
+ },
+ {
+  "tag": "MXAN_RS11760",
+  "product": "GbsR/MarR family transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2840726,
+    2841223
+   ]
+  ],
+  "len_codons": 165,
+  "breakpoint_codon": 154,
+  "site_codon": 154,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.75,
+  "garbage_shifted_tail": 0.455,
+  "annotated_tail_len": 12,
+  "shifted_tail_len": 11,
+  "improvement": 0.295
+ },
+ {
+  "tag": "MXAN_RS20580",
+  "product": "OsmC family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5198638,
+    5199135
+   ]
+  ],
+  "len_codons": 165,
+  "breakpoint_codon": 155,
+  "site_codon": 157,
+  "pentamer": "GTACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.909,
+  "garbage_shifted_tail": 0.625,
+  "annotated_tail_len": 11,
+  "shifted_tail_len": 8,
+  "improvement": 0.284
+ },
+ {
+  "tag": "MXAN_RS10735",
+  "product": "DUF8817 family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2565001,
+    2565807
+   ]
+  ],
+  "len_codons": 268,
+  "breakpoint_codon": 256,
+  "site_codon": 259,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.923,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 9,
+  "improvement": 0.256
+ },
+ {
+  "tag": "MXAN_RS09145",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2212444,
+    2212647
+   ]
+  ],
+  "len_codons": 67,
+  "breakpoint_codon": 54,
+  "site_codon": 56,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.786,
+  "garbage_shifted_tail": 0.545,
+  "annotated_tail_len": 14,
+  "shifted_tail_len": 11,
+  "improvement": 0.24
+ },
+ {
+  "tag": "MXAN_RS08010",
+  "product": "carboxylesterase/lipase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1952191,
+    1953762
+   ]
+  ],
+  "len_codons": 523,
+  "breakpoint_codon": 503,
+  "site_codon": 504,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.81,
+  "garbage_shifted_tail": 0.579,
+  "annotated_tail_len": 21,
+  "shifted_tail_len": 19,
+  "improvement": 0.231
+ },
+ {
+  "tag": "MXAN_RS16365",
+  "product": "alpha/beta fold hydrolase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3929225,
+    3930166
+   ]
+  ],
+  "len_codons": 313,
+  "breakpoint_codon": 301,
+  "site_codon": 300,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.846,
+  "garbage_shifted_tail": 0.615,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 13,
+  "improvement": 0.231
+ },
+ {
+  "tag": "MXAN_RS09820",
+  "product": "DUF2914 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2354433,
+    2355833
+   ]
+  ],
+  "len_codons": 466,
+  "breakpoint_codon": 458,
+  "site_codon": 457,
+  "pentamer": "AAACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.778,
+  "garbage_shifted_tail": 0.556,
+  "annotated_tail_len": 9,
+  "shifted_tail_len": 9,
+  "improvement": 0.222
+ },
+ {
+  "tag": "MXAN_RS39350",
+  "product": "winged helix-turn-helix domain-containing",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    576282,
+    576920
+   ]
+  ],
+  "len_codons": 212,
+  "breakpoint_codon": 194,
+  "site_codon": 191,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.737,
+  "garbage_shifted_tail": 0.524,
+  "annotated_tail_len": 19,
+  "shifted_tail_len": 21,
+  "improvement": 0.213
+ },
+ {
+  "tag": "MXAN_RS30295",
+  "product": "TetR/AcrR family transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7722662,
+    7723249
+   ]
+  ],
+  "len_codons": 195,
+  "breakpoint_codon": 8,
+  "site_codon": 6,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.532,
+  "garbage_shifted_tail": 0.333,
+  "annotated_tail_len": 188,
+  "shifted_tail_len": 3,
+  "improvement": 0.199
+ },
+ {
+  "tag": "MXAN_RS22180",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5706200,
+    5706694
+   ]
+  ],
+  "len_codons": 164,
+  "breakpoint_codon": 153,
+  "site_codon": 155,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.75,
+  "garbage_shifted_tail": 0.556,
+  "annotated_tail_len": 12,
+  "shifted_tail_len": 9,
+  "improvement": 0.194
+ },
+ {
+  "tag": "MXAN_RS06645",
+  "product": "COG1470 family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1611767,
+    1612483
+   ]
+  ],
+  "len_codons": 238,
+  "breakpoint_codon": 224,
+  "site_codon": 226,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.6,
+  "garbage_shifted_tail": 0.417,
+  "annotated_tail_len": 15,
+  "shifted_tail_len": 12,
+  "improvement": 0.183
+ },
+ {
+  "tag": "MXAN_RS16365",
+  "product": "alpha/beta fold hydrolase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3929225,
+    3930166
+   ]
+  ],
+  "len_codons": 313,
+  "breakpoint_codon": 301,
+  "site_codon": 304,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.846,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 9,
+  "improvement": 0.179
+ },
+ {
+  "tag": "MXAN_RS34615",
+  "product": "ATPase domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8730080,
+    8731624
+   ]
+  ],
+  "len_codons": 514,
+  "breakpoint_codon": 502,
+  "site_codon": 499,
+  "pentamer": "AAACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.846,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 15,
+  "improvement": 0.179
+ },
+ {
+  "tag": "MXAN_RS18565",
+  "product": "type II secretion system major pseudopilin GspG",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4596118,
+    4596570
+   ]
+  ],
+  "len_codons": 150,
+  "breakpoint_codon": 136,
+  "site_codon": 137,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.867,
+  "garbage_shifted_tail": 0.692,
+  "annotated_tail_len": 15,
+  "shifted_tail_len": 13,
+  "improvement": 0.174
+ },
+ {
+  "tag": "MXAN_RS15160",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3663698,
+    3664384
+   ]
+  ],
+  "len_codons": 228,
+  "breakpoint_codon": 114,
+  "site_codon": 115,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.626,
+  "garbage_shifted_tail": 0.457,
+  "annotated_tail_len": 115,
+  "shifted_tail_len": 70,
+  "improvement": 0.169
+ },
+ {
+  "tag": "MXAN_RS12380",
+  "product": "MXAN_2561 family MXYO-CTERM-anchored protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2980737,
+    2981636
+   ]
+  ],
+  "len_codons": 299,
+  "breakpoint_codon": 245,
+  "site_codon": 242,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.673,
+  "garbage_shifted_tail": 0.509,
+  "annotated_tail_len": 55,
+  "shifted_tail_len": 57,
+  "improvement": 0.164
+ },
+ {
+  "tag": "MXAN_RS27340",
+  "product": "YhjD/YihY/BrkB family envelope integrity",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7008764,
+    7010137
+   ]
+  ],
+  "len_codons": 457,
+  "breakpoint_codon": 444,
+  "site_codon": 447,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.857,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 14,
+  "shifted_tail_len": 10,
+  "improvement": 0.157
+ },
+ {
+  "tag": "MXAN_RS19030",
+  "product": "glutamate synthase large subunit",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4710526,
+    4715091
+   ]
+  ],
+  "len_codons": 1521,
+  "breakpoint_codon": 1503,
+  "site_codon": 1505,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.842,
+  "garbage_shifted_tail": 0.688,
+  "annotated_tail_len": 19,
+  "shifted_tail_len": 16,
+  "improvement": 0.155
+ },
+ {
+  "tag": "MXAN_RS29340",
+  "product": "protein-methionine-sulfoxide reductase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7484754,
+    7485380
+   ]
+  ],
+  "len_codons": 208,
+  "breakpoint_codon": 196,
+  "site_codon": 195,
+  "pentamer": "AAACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.923,
+  "garbage_shifted_tail": 0.769,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 13,
+  "improvement": 0.154
+ },
+ {
+  "tag": "MXAN_RS32415",
+  "product": "MmcQ/YjbR family DNA-binding protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8235158,
+    8235895
+   ]
+  ],
+  "len_codons": 245,
+  "breakpoint_codon": 137,
+  "site_codon": 140,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.78,
+  "garbage_shifted_tail": 0.629,
+  "annotated_tail_len": 109,
+  "shifted_tail_len": 105,
+  "improvement": 0.151
+ },
+ {
+  "tag": "MXAN_RS30855",
+  "product": "lytic transglycosylase domain-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7849951,
+    7850649
+   ]
+  ],
+  "len_codons": 232,
+  "breakpoint_codon": 208,
+  "site_codon": 208,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.72,
+  "garbage_shifted_tail": 0.583,
+  "annotated_tail_len": 25,
+  "shifted_tail_len": 24,
+  "improvement": 0.137
+ },
+ {
+  "tag": "MXAN_RS19030",
+  "product": "glutamate synthase large subunit",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4710526,
+    4715091
+   ]
+  ],
+  "len_codons": 1521,
+  "breakpoint_codon": 1503,
+  "site_codon": 1504,
+  "pentamer": "AGACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.842,
+  "garbage_shifted_tail": 0.706,
+  "annotated_tail_len": 19,
+  "shifted_tail_len": 17,
+  "improvement": 0.136
+ },
+ {
+  "tag": "MXAN_RS27225",
+  "product": "SRPBCC family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6982009,
+    6982668
+   ]
+  ],
+  "len_codons": 219,
+  "breakpoint_codon": 194,
+  "site_codon": 197,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.769,
+  "garbage_shifted_tail": 0.636,
+  "annotated_tail_len": 26,
+  "shifted_tail_len": 22,
+  "improvement": 0.133
+ },
+ {
+  "tag": "MXAN_RS19540",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4922960,
+    4923967
+   ]
+  ],
+  "len_codons": 335,
+  "breakpoint_codon": 297,
+  "site_codon": 296,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.744,
+  "garbage_shifted_tail": 0.615,
+  "annotated_tail_len": 39,
+  "shifted_tail_len": 39,
+  "improvement": 0.128
+ },
+ {
+  "tag": "MXAN_RS10410",
+  "product": "DUF2239 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2487924,
+    2488541
+   ]
+  ],
+  "len_codons": 205,
+  "breakpoint_codon": 5,
+  "site_codon": 6,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.577,
+  "garbage_shifted_tail": 0.458,
+  "annotated_tail_len": 201,
+  "shifted_tail_len": 24,
+  "improvement": 0.119
+ },
+ {
+  "tag": "MXAN_RS00950",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    233467,
+    233817
+   ]
+  ],
+  "len_codons": 116,
+  "breakpoint_codon": 25,
+  "site_codon": 26,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.609,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 92,
+  "shifted_tail_len": 8,
+  "improvement": 0.109
+ },
+ {
+  "tag": "MXAN_RS29210",
+  "product": "NifU family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7451963,
+    7452529
+   ]
+  ],
+  "len_codons": 188,
+  "breakpoint_codon": 106,
+  "site_codon": 109,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.434,
+  "garbage_shifted_tail": 0.333,
+  "annotated_tail_len": 83,
+  "shifted_tail_len": 6,
+  "improvement": 0.1
+ },
+ {
+  "tag": "MXAN_RS04075",
+  "product": "molybdopterin oxidoreductase family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    965615,
+    967828
+   ]
+  ],
+  "len_codons": 737,
+  "breakpoint_codon": 725,
+  "site_codon": 725,
+  "pentamer": "CTACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.846,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 12,
+  "improvement": 0.096
+ },
+ {
+  "tag": "MXAN_RS10410",
+  "product": "DUF2239 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2487924,
+    2488541
+   ]
+  ],
+  "len_codons": 205,
+  "breakpoint_codon": 5,
+  "site_codon": 3,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.577,
+  "garbage_shifted_tail": 0.481,
+  "annotated_tail_len": 201,
+  "shifted_tail_len": 27,
+  "improvement": 0.096
+ },
+ {
+  "tag": "MXAN_RS27305",
+  "product": "AI-2E family transporter",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6998553,
+    6999779
+   ]
+  ],
+  "len_codons": 408,
+  "breakpoint_codon": 397,
+  "site_codon": 397,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.75,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 12,
+  "shifted_tail_len": 3,
+  "improvement": 0.083
+ },
+ {
+  "tag": "MXAN_RS03380",
+  "product": "oxygenase MpaB family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    797079,
+    798002
+   ]
+  ],
+  "len_codons": 307,
+  "breakpoint_codon": 299,
+  "site_codon": 297,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.778,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 9,
+  "shifted_tail_len": 10,
+  "improvement": 0.078
+ },
+ {
+  "tag": "MXAN_RS13925",
+  "product": "AI-2E family transporter",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3353989,
+    3355182
+   ]
+  ],
+  "len_codons": 397,
+  "breakpoint_codon": 377,
+  "site_codon": 378,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.81,
+  "garbage_shifted_tail": 0.737,
+  "annotated_tail_len": 21,
+  "shifted_tail_len": 19,
+  "improvement": 0.073
+ },
+ {
+  "tag": "MXAN_RS35030",
+  "product": "efflux RND transporter periplasmic adaptor",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8833322,
+    8834479
+   ]
+  ],
+  "len_codons": 385,
+  "breakpoint_codon": 368,
+  "site_codon": 368,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.778,
+  "garbage_shifted_tail": 0.706,
+  "annotated_tail_len": 18,
+  "shifted_tail_len": 17,
+  "improvement": 0.072
+ },
+ {
+  "tag": "MXAN_RS07950",
+  "product": "APC family permease",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1939675,
+    1941642
+   ]
+  ],
+  "len_codons": 655,
+  "breakpoint_codon": 631,
+  "site_codon": 632,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.68,
+  "garbage_shifted_tail": 0.609,
+  "annotated_tail_len": 25,
+  "shifted_tail_len": 23,
+  "improvement": 0.071
+ },
+ {
+  "tag": "MXAN_RS08570",
+  "product": "DUF1259 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2096789,
+    2097931
+   ]
+  ],
+  "len_codons": 380,
+  "breakpoint_codon": 41,
+  "site_codon": 39,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.426,
+  "garbage_shifted_tail": 0.357,
+  "annotated_tail_len": 340,
+  "shifted_tail_len": 14,
+  "improvement": 0.069
+ },
+ {
+  "tag": "MXAN_RS32625",
+  "product": "transglycosylase domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8289776,
+    8290486
+   ]
+  ],
+  "len_codons": 236,
+  "breakpoint_codon": 219,
+  "site_codon": 221,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.778,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 18,
+  "shifted_tail_len": 7,
+  "improvement": 0.063
+ },
+ {
+  "tag": "MXAN_RS07665",
+  "product": "serine/threonine-protein kinase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1852019,
+    1853215
+   ]
+  ],
+  "len_codons": 398,
+  "breakpoint_codon": 379,
+  "site_codon": 380,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.95,
+  "garbage_shifted_tail": 0.889,
+  "annotated_tail_len": 20,
+  "shifted_tail_len": 18,
+  "improvement": 0.061
+ },
+ {
+  "tag": "MXAN_RS32775",
+  "product": "lipocalin-like domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8317588,
+    8318826
+   ]
+  ],
+  "len_codons": 412,
+  "breakpoint_codon": 394,
+  "site_codon": 393,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.632,
+  "garbage_shifted_tail": 0.579,
+  "annotated_tail_len": 19,
+  "shifted_tail_len": 19,
+  "improvement": 0.053
+ },
+ {
+  "tag": "MXAN_RS05020",
+  "product": "nucleotidyltransferase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1220788,
+    1221495
+   ]
+  ],
+  "len_codons": 235,
+  "breakpoint_codon": 226,
+  "site_codon": 223,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.8,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 12,
+  "improvement": 0.05
+ },
+ {
+  "tag": "MXAN_RS07665",
+  "product": "serine/threonine-protein kinase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1852019,
+    1853215
+   ]
+  ],
+  "len_codons": 398,
+  "breakpoint_codon": 379,
+  "site_codon": 378,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.95,
+  "garbage_shifted_tail": 0.9,
+  "annotated_tail_len": 20,
+  "shifted_tail_len": 20,
+  "improvement": 0.05
+ },
+ {
+  "tag": "MXAN_RS30220",
+  "product": "right-handed parallel beta-helix",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7700013,
+    7701593
+   ]
+  ],
+  "len_codons": 526,
+  "breakpoint_codon": 460,
+  "site_codon": 462,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.716,
+  "garbage_shifted_tail": 0.672,
+  "annotated_tail_len": 67,
+  "shifted_tail_len": 64,
+  "improvement": 0.045
+ },
+ {
+  "tag": "MXAN_RS25340",
+  "product": "M14 family metallopeptidase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6508061,
+    6508978
+   ]
+  ],
+  "len_codons": 305,
+  "breakpoint_codon": 2,
+  "site_codon": 4,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.487,
+  "garbage_shifted_tail": 0.455,
+  "annotated_tail_len": 304,
+  "shifted_tail_len": 11,
+  "improvement": 0.032
+ },
+ {
+  "tag": "MXAN_RS30295",
+  "product": "TetR/AcrR family transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7722662,
+    7723249
+   ]
+  ],
+  "len_codons": 195,
+  "breakpoint_codon": 8,
+  "site_codon": 5,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.532,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 188,
+  "shifted_tail_len": 4,
+  "improvement": 0.032
+ },
+ {
+  "tag": "MXAN_RS12335",
+  "product": "tetratricopeptide repeat protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2971738,
+    2972592
+   ]
+  ],
+  "len_codons": 284,
+  "breakpoint_codon": 169,
+  "site_codon": 170,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.578,
+  "garbage_shifted_tail": 0.55,
+  "annotated_tail_len": 116,
+  "shifted_tail_len": 20,
+  "improvement": 0.028
+ },
+ {
+  "tag": "MXAN_RS07950",
+  "product": "APC family permease",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1939675,
+    1941642
+   ]
+  ],
+  "len_codons": 655,
+  "breakpoint_codon": 631,
+  "site_codon": 629,
+  "pentamer": "AGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.68,
+  "garbage_shifted_tail": 0.654,
+  "annotated_tail_len": 25,
+  "shifted_tail_len": 26,
+  "improvement": 0.026
+ },
+ {
+  "tag": "MXAN_RS14495",
+  "product": "DUF4912 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3512384,
+    3514654
+   ]
+  ],
+  "len_codons": 756,
+  "breakpoint_codon": 34,
+  "site_codon": 36,
+  "pentamer": "AAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.58,
+  "garbage_shifted_tail": 0.556,
+  "annotated_tail_len": 723,
+  "shifted_tail_len": 18,
+  "improvement": 0.024
+ },
+ {
+  "tag": "MXAN_RS12335",
+  "product": "tetratricopeptide repeat protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2971738,
+    2972592
+   ]
+  ],
+  "len_codons": 284,
+  "breakpoint_codon": 169,
+  "site_codon": 172,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.578,
+  "garbage_shifted_tail": 0.556,
+  "annotated_tail_len": 116,
+  "shifted_tail_len": 18,
+  "improvement": 0.022
+ },
+ {
+  "tag": "MXAN_RS11670",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2808867,
+    2812400
+   ]
+  ],
+  "len_codons": 1177,
+  "breakpoint_codon": 1,
+  "site_codon": 4,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.452,
+  "garbage_shifted_tail": 0.438,
+  "annotated_tail_len": 1177,
+  "shifted_tail_len": 73,
+  "improvement": 0.014
+ },
+ {
+  "tag": "MXAN_RS21265",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5385620,
+    5386216
+   ]
+  ],
+  "len_codons": 198,
+  "breakpoint_codon": 84,
+  "site_codon": 81,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.487,
+  "garbage_shifted_tail": 0.474,
+  "annotated_tail_len": 115,
+  "shifted_tail_len": 38,
+  "improvement": 0.013
+ },
+ {
+  "tag": "MXAN_RS25885",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6640809,
+    6641573
+   ]
+  ],
+  "len_codons": 254,
+  "breakpoint_codon": 157,
+  "site_codon": 159,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.694,
+  "garbage_shifted_tail": 0.688,
+  "annotated_tail_len": 98,
+  "shifted_tail_len": 16,
+  "improvement": 0.006
+ },
+ {
+  "tag": "MXAN_RS33395",
+  "product": "outer membrane exchange protein TraA",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8446669,
+    8448828
+   ]
+  ],
+  "len_codons": 719,
+  "breakpoint_codon": 61,
+  "site_codon": 58,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.47,
+  "garbage_shifted_tail": 0.464,
+  "annotated_tail_len": 659,
+  "shifted_tail_len": 84,
+  "improvement": 0.006
+ },
+ {
+  "tag": "MXAN_RS25385",
+  "product": "carboxymuconolactone decarboxylase family",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6521730,
+    6522203
+   ]
+  ],
+  "len_codons": 157,
+  "breakpoint_codon": 149,
+  "site_codon": 148,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.889,
+  "garbage_shifted_tail": 0.889,
+  "annotated_tail_len": 9,
+  "shifted_tail_len": 9,
+  "improvement": 0.0
+ },
+ {
+  "tag": "MXAN_RS00020",
+  "product": "HEAT repeat domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1546,
+    3420
+   ]
+  ],
+  "len_codons": 624,
+  "breakpoint_codon": 32,
+  "site_codon": 35,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.499,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 593,
+  "shifted_tail_len": 8,
+  "improvement": -0.001
+ },
+ {
+  "tag": "MXAN_RS39190",
+  "product": "immunity protein YezG family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7771160,
+    7771702
+   ]
+  ],
+  "len_codons": 180,
+  "breakpoint_codon": 48,
+  "site_codon": 51,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 133,
+  "shifted_tail_len": 10,
+  "improvement": -0.004
+ },
+ {
+  "tag": "MXAN_RS06860",
+  "product": "BamB-related PQQ repeat family beta-propellar",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1663142,
+    1664701
+   ]
+  ],
+  "len_codons": 519,
+  "breakpoint_codon": 34,
+  "site_codon": 31,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.535,
+  "garbage_shifted_tail": 0.545,
+  "annotated_tail_len": 486,
+  "shifted_tail_len": 11,
+  "improvement": -0.01
+ },
+ {
+  "tag": "MXAN_RS07980",
+  "product": "Rrf2 family transcriptional regulator",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1947487,
+    1947942
+   ]
+  ],
+  "len_codons": 151,
+  "breakpoint_codon": 134,
+  "site_codon": 132,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.722,
+  "garbage_shifted_tail": 0.737,
+  "annotated_tail_len": 18,
+  "shifted_tail_len": 19,
+  "improvement": -0.015
+ },
+ {
+  "tag": "MXAN_RS16625",
+  "product": "TolC family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3989171,
+    3990679
+   ]
+  ],
+  "len_codons": 502,
+  "breakpoint_codon": 452,
+  "site_codon": 453,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.706,
+  "garbage_shifted_tail": 0.721,
+  "annotated_tail_len": 51,
+  "shifted_tail_len": 43,
+  "improvement": -0.015
+ },
+ {
+  "tag": "MXAN_RS08940",
+  "product": "phage tail tape measure protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2170863,
+    2173556
+   ]
+  ],
+  "len_codons": 897,
+  "breakpoint_codon": 813,
+  "site_codon": 813,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.612,
+  "garbage_shifted_tail": 0.631,
+  "annotated_tail_len": 85,
+  "shifted_tail_len": 84,
+  "improvement": -0.019
+ },
+ {
+  "tag": "MXAN_RS04585",
+  "product": "glucose-6-phosphate dehydrogenase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1094587,
+    1096131
+   ]
+  ],
+  "len_codons": 514,
+  "breakpoint_codon": 488,
+  "site_codon": 485,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.704,
+  "garbage_shifted_tail": 0.724,
+  "annotated_tail_len": 27,
+  "shifted_tail_len": 29,
+  "improvement": -0.02
+ },
+ {
+  "tag": "MXAN_RS36340",
+  "product": "IS66 family transposase zinc-finger binding",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5061854,
+    5062444
+   ]
+  ],
+  "len_codons": 196,
+  "breakpoint_codon": 180,
+  "site_codon": 178,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.647,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 17,
+  "shifted_tail_len": 12,
+  "improvement": -0.02
+ },
+ {
+  "tag": "MXAN_RS08210",
+  "product": "Ig-like domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2003751,
+    2004818
+   ]
+  ],
+  "len_codons": 355,
+  "breakpoint_codon": 132,
+  "site_codon": 135,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.478,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 224,
+  "shifted_tail_len": 74,
+  "improvement": -0.022
+ },
+ {
+  "tag": "MXAN_RS39260",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2142642,
+    2143064
+   ]
+  ],
+  "len_codons": 140,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "AAACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.655,
+  "garbage_shifted_tail": 0.676,
+  "annotated_tail_len": 139,
+  "shifted_tail_len": 68,
+  "improvement": -0.022
+ },
+ {
+  "tag": "MXAN_RS32860",
+  "product": "monovalent cation:proton antiporter family",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8335642,
+    8337741
+   ]
+  ],
+  "len_codons": 699,
+  "breakpoint_codon": 687,
+  "site_codon": 685,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.692,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 14,
+  "improvement": -0.022
+ },
+ {
+  "tag": "MXAN_RS14205",
+  "product": "tetratricopeptide repeat protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3440819,
+    3441679
+   ]
+  ],
+  "len_codons": 286,
+  "breakpoint_codon": 81,
+  "site_codon": 83,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.568,
+  "garbage_shifted_tail": 0.594,
+  "annotated_tail_len": 206,
+  "shifted_tail_len": 32,
+  "improvement": -0.026
+ },
+ {
+  "tag": "MXAN_RS01445",
+  "product": "S1C family serine protease",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    348818,
+    349735
+   ]
+  ],
+  "len_codons": 305,
+  "breakpoint_codon": 296,
+  "site_codon": 294,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.7,
+  "garbage_shifted_tail": 0.727,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 11,
+  "improvement": -0.027
+ },
+ {
+  "tag": "MXAN_RS26465",
+  "product": "fatty acid desaturase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6800758,
+    6801846
+   ]
+  ],
+  "len_codons": 362,
+  "breakpoint_codon": 335,
+  "site_codon": 337,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.643,
+  "garbage_shifted_tail": 0.68,
+  "annotated_tail_len": 28,
+  "shifted_tail_len": 25,
+  "improvement": -0.037
+ },
+ {
+  "tag": "MXAN_RS18665",
+  "product": "DUF4388 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4622035,
+    4623207
+   ]
+  ],
+  "len_codons": 390,
+  "breakpoint_codon": 369,
+  "site_codon": 372,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.682,
+  "garbage_shifted_tail": 0.722,
+  "annotated_tail_len": 22,
+  "shifted_tail_len": 18,
+  "improvement": -0.04
+ },
+ {
+  "tag": "MXAN_RS18635",
+  "product": "cyclic nucleotide-binding domain-containing",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4612120,
+    4614267
+   ]
+  ],
+  "len_codons": 715,
+  "breakpoint_codon": 108,
+  "site_codon": 110,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.541,
+  "garbage_shifted_tail": 0.583,
+  "annotated_tail_len": 608,
+  "shifted_tail_len": 36,
+  "improvement": -0.042
+ },
+ {
+  "tag": "MXAN_RS39190",
+  "product": "immunity protein YezG family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7771160,
+    7771702
+   ]
+  ],
+  "len_codons": 180,
+  "breakpoint_codon": 48,
+  "site_codon": 50,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 0.545,
+  "annotated_tail_len": 133,
+  "shifted_tail_len": 11,
+  "improvement": -0.049
+ },
+ {
+  "tag": "MXAN_RS01445",
+  "product": "S1C family serine protease",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    348818,
+    349735
+   ]
+  ],
+  "len_codons": 305,
+  "breakpoint_codon": 296,
+  "site_codon": 297,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.7,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 8,
+  "improvement": -0.05
+ },
+ {
+  "tag": "MXAN_RS12140",
+  "product": "type II secretion system secretin GspD",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2923054,
+    2925645
+   ]
+  ],
+  "len_codons": 863,
+  "breakpoint_codon": 23,
+  "site_codon": 25,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.473,
+  "garbage_shifted_tail": 0.524,
+  "annotated_tail_len": 841,
+  "shifted_tail_len": 21,
+  "improvement": -0.051
+ },
+ {
+  "tag": "MXAN_RS36270",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1319276,
+    1319860
+   ]
+  ],
+  "len_codons": 194,
+  "breakpoint_codon": 13,
+  "site_codon": 10,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.72,
+  "garbage_shifted_tail": 0.772,
+  "annotated_tail_len": 182,
+  "shifted_tail_len": 184,
+  "improvement": -0.052
+ },
+ {
+  "tag": "MXAN_RS34845",
+  "product": "PEGA domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8780788,
+    8782374
+   ]
+  ],
+  "len_codons": 528,
+  "breakpoint_codon": 412,
+  "site_codon": 411,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.521,
+  "garbage_shifted_tail": 0.573,
+  "annotated_tail_len": 117,
+  "shifted_tail_len": 89,
+  "improvement": -0.052
+ },
+ {
+  "tag": "MXAN_RS15895",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3831709,
+    3832848
+   ]
+  ],
+  "len_codons": 379,
+  "breakpoint_codon": 5,
+  "site_codon": 2,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.445,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 375,
+  "shifted_tail_len": 2,
+  "improvement": -0.055
+ },
+ {
+  "tag": "MXAN_RS16700",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4009394,
+    4010752
+   ]
+  ],
+  "len_codons": 452,
+  "breakpoint_codon": 334,
+  "site_codon": 336,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.479,
+  "garbage_shifted_tail": 0.534,
+  "annotated_tail_len": 119,
+  "shifted_tail_len": 116,
+  "improvement": -0.055
+ },
+ {
+  "tag": "MXAN_RS38895",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7538831,
+    7539304
+   ]
+  ],
+  "len_codons": 157,
+  "breakpoint_codon": 116,
+  "site_codon": 117,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.667,
+  "garbage_shifted_tail": 0.722,
+  "annotated_tail_len": 42,
+  "shifted_tail_len": 18,
+  "improvement": -0.056
+ },
+ {
+  "tag": "MXAN_RS12675",
+  "product": "FHA domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3060423,
+    3061283
+   ]
+  ],
+  "len_codons": 286,
+  "breakpoint_codon": 228,
+  "site_codon": 230,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.593,
+  "garbage_shifted_tail": 0.661,
+  "annotated_tail_len": 59,
+  "shifted_tail_len": 56,
+  "improvement": -0.067
+ },
+ {
+  "tag": "MXAN_RS35885",
+  "product": "exopolysaccharide export protein EpsX",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    9042762,
+    9044009
+   ]
+  ],
+  "len_codons": 415,
+  "breakpoint_codon": 131,
+  "site_codon": 128,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.586,
+  "garbage_shifted_tail": 0.653,
+  "annotated_tail_len": 285,
+  "shifted_tail_len": 144,
+  "improvement": -0.067
+ },
+ {
+  "tag": "MXAN_RS28755",
+  "product": "LPS translocon maturation chaperone LptM",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7352226,
+    7352474
+   ]
+  ],
+  "len_codons": 82,
+  "breakpoint_codon": 27,
+  "site_codon": 29,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.732,
+  "garbage_shifted_tail": 0.8,
+  "annotated_tail_len": 56,
+  "shifted_tail_len": 15,
+  "improvement": -0.068
+ },
+ {
+  "tag": "MXAN_RS38895",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7538831,
+    7539304
+   ]
+  ],
+  "len_codons": 157,
+  "breakpoint_codon": 116,
+  "site_codon": 116,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.667,
+  "garbage_shifted_tail": 0.737,
+  "annotated_tail_len": 42,
+  "shifted_tail_len": 19,
+  "improvement": -0.07
+ },
+ {
+  "tag": "MXAN_RS31230",
+  "product": "SitA6 family polymorphic toxin lipoprotein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7949009,
+    7949680
+   ]
+  ],
+  "len_codons": 223,
+  "breakpoint_codon": 78,
+  "site_codon": 78,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.548,
+  "garbage_shifted_tail": 0.623,
+  "annotated_tail_len": 146,
+  "shifted_tail_len": 114,
+  "improvement": -0.075
+ },
+ {
+  "tag": "MXAN_RS05775",
+  "product": "Uma2 family endonuclease",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1405659,
+    1406453
+   ]
+  ],
+  "len_codons": 264,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.422,
+  "garbage_shifted_tail": 0.5,
+  "annotated_tail_len": 263,
+  "shifted_tail_len": 2,
+  "improvement": -0.078
+ },
+ {
+  "tag": "MXAN_RS05715",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1381603,
+    1381920
+   ]
+  ],
+  "len_codons": 105,
+  "breakpoint_codon": 19,
+  "site_codon": 21,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.586,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 87,
+  "shifted_tail_len": 3,
+  "improvement": -0.08
+ },
+ {
+  "tag": "MXAN_RS08855",
+  "product": "DUF6900 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2157556,
+    2157771
+   ]
+  ],
+  "len_codons": 71,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.529,
+  "garbage_shifted_tail": 0.609,
+  "annotated_tail_len": 70,
+  "shifted_tail_len": 69,
+  "improvement": -0.08
+ },
+ {
+  "tag": "MXAN_RS18485",
+  "product": "RNA 3'-terminal phosphate cyclase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4575834,
+    4576916
+   ]
+  ],
+  "len_codons": 360,
+  "breakpoint_codon": 312,
+  "site_codon": 311,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.612,
+  "garbage_shifted_tail": 0.694,
+  "annotated_tail_len": 49,
+  "shifted_tail_len": 49,
+  "improvement": -0.082
+ },
+ {
+  "tag": "MXAN_RS39190",
+  "product": "immunity protein YezG family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7771160,
+    7771702
+   ]
+  ],
+  "len_codons": 180,
+  "breakpoint_codon": 48,
+  "site_codon": 49,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 0.583,
+  "annotated_tail_len": 133,
+  "shifted_tail_len": 12,
+  "improvement": -0.087
+ },
+ {
+  "tag": "MXAN_RS20945",
+  "product": "DUF6691 family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5316564,
+    5317034
+   ]
+  ],
+  "len_codons": 156,
+  "breakpoint_codon": 144,
+  "site_codon": 142,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.769,
+  "garbage_shifted_tail": 0.857,
+  "annotated_tail_len": 13,
+  "shifted_tail_len": 14,
+  "improvement": -0.088
+ },
+ {
+  "tag": "MXAN_RS23920",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6163106,
+    6163477
+   ]
+  ],
+  "len_codons": 123,
+  "breakpoint_codon": 46,
+  "site_codon": 48,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.564,
+  "garbage_shifted_tail": 0.652,
+  "annotated_tail_len": 78,
+  "shifted_tail_len": 23,
+  "improvement": -0.088
+ },
+ {
+  "tag": "MXAN_RS00555",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    129078,
+    130409
+   ]
+  ],
+  "len_codons": 443,
+  "breakpoint_codon": 1,
+  "site_codon": 4,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.465,
+  "garbage_shifted_tail": 0.556,
+  "annotated_tail_len": 443,
+  "shifted_tail_len": 9,
+  "improvement": -0.091
+ },
+ {
+  "tag": "MXAN_RS12030",
+  "product": "DUF1801 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2898927,
+    2899355
+   ]
+  ],
+  "len_codons": 142,
+  "breakpoint_codon": 65,
+  "site_codon": 66,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.526,
+  "garbage_shifted_tail": 0.625,
+  "annotated_tail_len": 78,
+  "shifted_tail_len": 16,
+  "improvement": -0.099
+ },
+ {
+  "tag": "MXAN_RS23525",
+  "product": "serine/threonine protein kinase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6060122,
+    6061912
+   ]
+  ],
+  "len_codons": 596,
+  "breakpoint_codon": 365,
+  "site_codon": 362,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.556,
+  "garbage_shifted_tail": 0.655,
+  "annotated_tail_len": 232,
+  "shifted_tail_len": 29,
+  "improvement": -0.099
+ },
+ {
+  "tag": "MXAN_RS25395",
+  "product": "succinate dehydrogenase cytochrome b subunit",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6524203,
+    6524904
+   ]
+  ],
+  "len_codons": 233,
+  "breakpoint_codon": 110,
+  "site_codon": 112,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.476,
+  "garbage_shifted_tail": 0.575,
+  "annotated_tail_len": 124,
+  "shifted_tail_len": 40,
+  "improvement": -0.099
+ },
+ {
+  "tag": "MXAN_RS34230",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8645973,
+    8646689
+   ]
+  ],
+  "len_codons": 238,
+  "breakpoint_codon": 207,
+  "site_codon": 205,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.719,
+  "garbage_shifted_tail": 0.818,
+  "annotated_tail_len": 32,
+  "shifted_tail_len": 11,
+  "improvement": -0.099
+ },
+ {
+  "tag": "MXAN_RS15825",
+  "product": "thiamine phosphate synthase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3820165,
+    3820803
+   ]
+  ],
+  "len_codons": 212,
+  "breakpoint_codon": 142,
+  "site_codon": 140,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.662,
+  "garbage_shifted_tail": 0.764,
+  "annotated_tail_len": 71,
+  "shifted_tail_len": 72,
+  "improvement": -0.102
+ },
+ {
+  "tag": "MXAN_RS22260",
+  "product": "chitobiase/beta-hexosaminidase C-terminal",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5726595,
+    5729624
+   ]
+  ],
+  "len_codons": 1009,
+  "breakpoint_codon": 33,
+  "site_codon": 32,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.643,
+  "annotated_tail_len": 977,
+  "shifted_tail_len": 28,
+  "improvement": -0.104
+ },
+ {
+  "tag": "MXAN_RS15465",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3740425,
+    3741300
+   ]
+  ],
+  "len_codons": 291,
+  "breakpoint_codon": 8,
+  "site_codon": 7,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.577,
+  "garbage_shifted_tail": 0.685,
+  "annotated_tail_len": 284,
+  "shifted_tail_len": 111,
+  "improvement": -0.107
+ },
+ {
+  "tag": "MXAN_RS32205",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8180374,
+    8180595
+   ]
+  ],
+  "len_codons": 73,
+  "breakpoint_codon": 21,
+  "site_codon": 21,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.604,
+  "garbage_shifted_tail": 0.712,
+  "annotated_tail_len": 53,
+  "shifted_tail_len": 52,
+  "improvement": -0.108
+ },
+ {
+  "tag": "MXAN_RS25985",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6667984,
+    6668658
+   ]
+  ],
+  "len_codons": 224,
+  "breakpoint_codon": 34,
+  "site_codon": 32,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.55,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 191,
+  "shifted_tail_len": 36,
+  "improvement": -0.117
+ },
+ {
+  "tag": "MXAN_RS28545",
+  "product": "S1 family peptidase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7308187,
+    7308849
+   ]
+  ],
+  "len_codons": 220,
+  "breakpoint_codon": 211,
+  "site_codon": 208,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.8,
+  "garbage_shifted_tail": 0.917,
+  "annotated_tail_len": 10,
+  "shifted_tail_len": 12,
+  "improvement": -0.117
+ },
+ {
+  "tag": "MXAN_RS20860",
+  "product": "type I polyketide synthase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5287727,
+    5291992
+   ]
+  ],
+  "len_codons": 1421,
+  "breakpoint_codon": 962,
+  "site_codon": 964,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.493,
+  "garbage_shifted_tail": 0.612,
+  "annotated_tail_len": 460,
+  "shifted_tail_len": 49,
+  "improvement": -0.119
+ },
+ {
+  "tag": "MXAN_RS24705",
+  "product": "bifunctional hydroxymethylpyrimidine",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6358352,
+    6359092
+   ]
+  ],
+  "len_codons": 246,
+  "breakpoint_codon": 205,
+  "site_codon": 204,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.667,
+  "garbage_shifted_tail": 0.786,
+  "annotated_tail_len": 42,
+  "shifted_tail_len": 42,
+  "improvement": -0.119
+ },
+ {
+  "tag": "MXAN_RS07850",
+  "product": "metallopeptidase TldD-related protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1917287,
+    1918633
+   ]
+  ],
+  "len_codons": 448,
+  "breakpoint_codon": 101,
+  "site_codon": 100,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.555,
+  "garbage_shifted_tail": 0.675,
+  "annotated_tail_len": 348,
+  "shifted_tail_len": 80,
+  "improvement": -0.12
+ },
+ {
+  "tag": "MXAN_RS23225",
+  "product": "metallophosphoesterase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5978248,
+    5979192
+   ]
+  ],
+  "len_codons": 314,
+  "breakpoint_codon": 257,
+  "site_codon": 256,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.655,
+  "garbage_shifted_tail": 0.776,
+  "annotated_tail_len": 58,
+  "shifted_tail_len": 58,
+  "improvement": -0.121
+ },
+ {
+  "tag": "MXAN_RS37055",
+  "product": "IS30 family transposase",
+  "pseudo": true,
+  "strand": 1,
+  "spans": [
+   [
+    6766244,
+    6767352
+   ]
+  ],
+  "len_codons": 369,
+  "breakpoint_codon": 12,
+  "site_codon": 13,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.592,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 358,
+  "shifted_tail_len": 14,
+  "improvement": -0.122
+ },
+ {
+  "tag": "MXAN_RS14210",
+  "product": "DUF7305 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3441676,
+    3442908
+   ]
+  ],
+  "len_codons": 410,
+  "breakpoint_codon": 329,
+  "site_codon": 327,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.537,
+  "garbage_shifted_tail": 0.663,
+  "annotated_tail_len": 82,
+  "shifted_tail_len": 83,
+  "improvement": -0.126
+ },
+ {
+  "tag": "MXAN_RS24110",
+  "product": "DUF4388 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6209892,
+    6211127
+   ]
+  ],
+  "len_codons": 411,
+  "breakpoint_codon": 1,
+  "site_codon": 4,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.499,
+  "garbage_shifted_tail": 0.625,
+  "annotated_tail_len": 411,
+  "shifted_tail_len": 8,
+  "improvement": -0.126
+ },
+ {
+  "tag": "MXAN_RS01655",
+  "product": "acyl-CoA desaturase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    395134,
+    396090
+   ]
+  ],
+  "len_codons": 318,
+  "breakpoint_codon": 297,
+  "site_codon": 297,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.682,
+  "garbage_shifted_tail": 0.81,
+  "annotated_tail_len": 22,
+  "shifted_tail_len": 21,
+  "improvement": -0.128
+ },
+ {
+  "tag": "MXAN_RS03370",
+  "product": "aldo/keto reductase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    795156,
+    796298
+   ]
+  ],
+  "len_codons": 380,
+  "breakpoint_codon": 5,
+  "site_codon": 4,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.492,
+  "garbage_shifted_tail": 0.62,
+  "annotated_tail_len": 376,
+  "shifted_tail_len": 100,
+  "improvement": -0.128
+ },
+ {
+  "tag": "MXAN_RS36040",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    9079965,
+    9081512
+   ]
+  ],
+  "len_codons": 515,
+  "breakpoint_codon": 18,
+  "site_codon": 19,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.506,
+  "garbage_shifted_tail": 0.636,
+  "annotated_tail_len": 498,
+  "shifted_tail_len": 22,
+  "improvement": -0.13
+ },
+ {
+  "tag": "MXAN_RS13450",
+  "product": "PDZ domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3227577,
+    3228839
+   ]
+  ],
+  "len_codons": 420,
+  "breakpoint_codon": 154,
+  "site_codon": 156,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.588,
+  "garbage_shifted_tail": 0.719,
+  "annotated_tail_len": 267,
+  "shifted_tail_len": 121,
+  "improvement": -0.131
+ },
+ {
+  "tag": "MXAN_RS28320",
+  "product": "SitA6 family polymorphic toxin lipoprotein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7247174,
+    7247887
+   ]
+  ],
+  "len_codons": 237,
+  "breakpoint_codon": 85,
+  "site_codon": 87,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.471,
+  "garbage_shifted_tail": 0.602,
+  "annotated_tail_len": 153,
+  "shifted_tail_len": 83,
+  "improvement": -0.132
+ },
+ {
+  "tag": "MXAN_RS15130",
+  "product": "ketopantoate reductase family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3657095,
+    3658051
+   ]
+  ],
+  "len_codons": 318,
+  "breakpoint_codon": 95,
+  "site_codon": 96,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.522,
+  "garbage_shifted_tail": 0.656,
+  "annotated_tail_len": 224,
+  "shifted_tail_len": 64,
+  "improvement": -0.134
+ },
+ {
+  "tag": "MXAN_RS26435",
+  "product": "myxosortase-dependent M36 family",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6784081,
+    6788991
+   ]
+  ],
+  "len_codons": 1636,
+  "breakpoint_codon": 28,
+  "site_codon": 25,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.497,
+  "garbage_shifted_tail": 0.632,
+  "annotated_tail_len": 1609,
+  "shifted_tail_len": 19,
+  "improvement": -0.134
+ },
+ {
+  "tag": "MXAN_RS01300",
+  "product": "serine/threonine-protein kinase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    314955,
+    317732
+   ]
+  ],
+  "len_codons": 925,
+  "breakpoint_codon": 341,
+  "site_codon": 344,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.547,
+  "garbage_shifted_tail": 0.682,
+  "annotated_tail_len": 585,
+  "shifted_tail_len": 22,
+  "improvement": -0.135
+ },
+ {
+  "tag": "MXAN_RS18890",
+  "product": "DUF3616 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4673643,
+    4674776
+   ]
+  ],
+  "len_codons": 377,
+  "breakpoint_codon": 21,
+  "site_codon": 23,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 0.632,
+  "annotated_tail_len": 357,
+  "shifted_tail_len": 57,
+  "improvement": -0.136
+ },
+ {
+  "tag": "MXAN_RS34660",
+  "product": "M1 family metallopeptidase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8737660,
+    8740413
+   ]
+  ],
+  "len_codons": 917,
+  "breakpoint_codon": 35,
+  "site_codon": 37,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.454,
+  "garbage_shifted_tail": 0.59,
+  "annotated_tail_len": 883,
+  "shifted_tail_len": 105,
+  "improvement": -0.136
+ },
+ {
+  "tag": "MXAN_RS25710",
+  "product": "S9 family peptidase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6600741,
+    6602876
+   ]
+  ],
+  "len_codons": 711,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.465,
+  "garbage_shifted_tail": 0.602,
+  "annotated_tail_len": 710,
+  "shifted_tail_len": 128,
+  "improvement": -0.137
+ },
+ {
+  "tag": "MXAN_RS07830",
+  "product": "c-type cytochrome",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1911615,
+    1912589
+   ]
+  ],
+  "len_codons": 324,
+  "breakpoint_codon": 23,
+  "site_codon": 23,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.553,
+  "garbage_shifted_tail": 0.691,
+  "annotated_tail_len": 302,
+  "shifted_tail_len": 68,
+  "improvement": -0.138
+ },
+ {
+  "tag": "MXAN_RS12540",
+  "product": "Ig-like domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3015870,
+    3017858
+   ]
+  ],
+  "len_codons": 662,
+  "breakpoint_codon": 8,
+  "site_codon": 11,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.633,
+  "annotated_tail_len": 655,
+  "shifted_tail_len": 196,
+  "improvement": -0.138
+ },
+ {
+  "tag": "MXAN_RS14490",
+  "product": "glycosyltransferase family 4 protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3508963,
+    3512079
+   ]
+  ],
+  "len_codons": 1038,
+  "breakpoint_codon": 388,
+  "site_codon": 389,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.593,
+  "garbage_shifted_tail": 0.733,
+  "annotated_tail_len": 651,
+  "shifted_tail_len": 30,
+  "improvement": -0.14
+ },
+ {
+  "tag": "MXAN_RS29435",
+  "product": "DUF6923 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7511221,
+    7512870
+   ]
+  ],
+  "len_codons": 549,
+  "breakpoint_codon": 164,
+  "site_codon": 167,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.523,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 386,
+  "shifted_tail_len": 21,
+  "improvement": -0.143
+ },
+ {
+  "tag": "MXAN_RS05825",
+  "product": "DNA methyltransferase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1417446,
+    1418369
+   ]
+  ],
+  "len_codons": 307,
+  "breakpoint_codon": 219,
+  "site_codon": 220,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.539,
+  "garbage_shifted_tail": 0.683,
+  "annotated_tail_len": 89,
+  "shifted_tail_len": 41,
+  "improvement": -0.144
+ },
+ {
+  "tag": "MXAN_RS28510",
+  "product": "rhomboid family intramembrane serine protease",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7299959,
+    7300687
+   ]
+  ],
+  "len_codons": 242,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.448,
+  "garbage_shifted_tail": 0.592,
+  "annotated_tail_len": 241,
+  "shifted_tail_len": 240,
+  "improvement": -0.144
+ },
+ {
+  "tag": "MXAN_RS05525",
+  "product": "TadE/TadG family type IV pilus assembly protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1338133,
+    1339710
+   ]
+  ],
+  "len_codons": 525,
+  "breakpoint_codon": 267,
+  "site_codon": 270,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.498,
+  "garbage_shifted_tail": 0.643,
+  "annotated_tail_len": 259,
+  "shifted_tail_len": 14,
+  "improvement": -0.145
+ },
+ {
+  "tag": "MXAN_RS27580",
+  "product": "LysM peptidoglycan-binding domain-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7053609,
+    7055639
+   ]
+  ],
+  "len_codons": 676,
+  "breakpoint_codon": 51,
+  "site_codon": 51,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.442,
+  "garbage_shifted_tail": 0.588,
+  "annotated_tail_len": 626,
+  "shifted_tail_len": 17,
+  "improvement": -0.146
+ },
+ {
+  "tag": "MXAN_RS10685",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2555773,
+    2557230
+   ]
+  ],
+  "len_codons": 485,
+  "breakpoint_codon": 417,
+  "site_codon": 420,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.507,
+  "garbage_shifted_tail": 0.655,
+  "annotated_tail_len": 69,
+  "shifted_tail_len": 29,
+  "improvement": -0.148
+ },
+ {
+  "tag": "MXAN_RS16825",
+  "product": "CHAP domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4050018,
+    4050866
+   ]
+  ],
+  "len_codons": 282,
+  "breakpoint_codon": 62,
+  "site_codon": 62,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.529,
+  "garbage_shifted_tail": 0.677,
+  "annotated_tail_len": 221,
+  "shifted_tail_len": 31,
+  "improvement": -0.148
+ },
+ {
+  "tag": "MXAN_RS35480",
+  "product": "TonB-dependent receptor",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8953373,
+    8955784
+   ]
+  ],
+  "len_codons": 803,
+  "breakpoint_codon": 40,
+  "site_codon": 42,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.518,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 764,
+  "shifted_tail_len": 18,
+  "improvement": -0.148
+ },
+ {
+  "tag": "MXAN_RS06960",
+  "product": "right-handed parallel beta-helix",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1692003,
+    1693619
+   ]
+  ],
+  "len_codons": 538,
+  "breakpoint_codon": 23,
+  "site_codon": 26,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.517,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 516,
+  "shifted_tail_len": 24,
+  "improvement": -0.149
+ },
+ {
+  "tag": "MXAN_RS38740",
+  "product": "TonB C-terminal domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3944965,
+    3946203
+   ]
+  ],
+  "len_codons": 412,
+  "breakpoint_codon": 56,
+  "site_codon": 55,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.541,
+  "garbage_shifted_tail": 0.69,
+  "annotated_tail_len": 357,
+  "shifted_tail_len": 100,
+  "improvement": -0.149
+ },
+ {
+  "tag": "MXAN_RS36685",
+  "product": "DNA polymerase III subunit gamma/tau",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2266001,
+    2267185
+   ]
+  ],
+  "len_codons": 394,
+  "breakpoint_codon": 53,
+  "site_codon": 54,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.564,
+  "garbage_shifted_tail": 0.715,
+  "annotated_tail_len": 342,
+  "shifted_tail_len": 340,
+  "improvement": -0.15
+ },
+ {
+  "tag": "MXAN_RS02225",
+  "product": "LA_2272 family surface repeat-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    518306,
+    520036
+   ]
+  ],
+  "len_codons": 576,
+  "breakpoint_codon": 18,
+  "site_codon": 21,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.513,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 559,
+  "shifted_tail_len": 129,
+  "improvement": -0.153
+ },
+ {
+  "tag": "MXAN_RS04535",
+  "product": "MarR family winged helix-turn-helix",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1080969,
+    1081517
+   ]
+  ],
+  "len_codons": 182,
+  "breakpoint_codon": 1,
+  "site_codon": 4,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.647,
+  "annotated_tail_len": 182,
+  "shifted_tail_len": 153,
+  "improvement": -0.153
+ },
+ {
+  "tag": "MXAN_RS36035",
+  "product": "anti-sigma factor",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    9079015,
+    9079968
+   ]
+  ],
+  "len_codons": 317,
+  "breakpoint_codon": 62,
+  "site_codon": 59,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.562,
+  "garbage_shifted_tail": 0.716,
+  "annotated_tail_len": 256,
+  "shifted_tail_len": 201,
+  "improvement": -0.154
+ },
+ {
+  "tag": "MXAN_RS22400",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5790363,
+    5790884
+   ]
+  ],
+  "len_codons": 173,
+  "breakpoint_codon": 43,
+  "site_codon": 44,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.519,
+  "garbage_shifted_tail": 0.675,
+  "annotated_tail_len": 131,
+  "shifted_tail_len": 77,
+  "improvement": -0.156
+ },
+ {
+  "tag": "MXAN_RS28845",
+  "product": "GlsB/YeaQ/YmgE family stress response membrane",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7368502,
+    7369227
+   ]
+  ],
+  "len_codons": 241,
+  "breakpoint_codon": 26,
+  "site_codon": 23,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.565,
+  "garbage_shifted_tail": 0.721,
+  "annotated_tail_len": 216,
+  "shifted_tail_len": 43,
+  "improvement": -0.156
+ },
+ {
+  "tag": "MXAN_RS34230",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8645973,
+    8646689
+   ]
+  ],
+  "len_codons": 238,
+  "breakpoint_codon": 207,
+  "site_codon": 208,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.719,
+  "garbage_shifted_tail": 0.875,
+  "annotated_tail_len": 32,
+  "shifted_tail_len": 8,
+  "improvement": -0.156
+ },
+ {
+  "tag": "MXAN_RS19740",
+  "product": "helix-turn-helix domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4979121,
+    4979909
+   ]
+  ],
+  "len_codons": 262,
+  "breakpoint_codon": 151,
+  "site_codon": 150,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.5,
+  "garbage_shifted_tail": 0.661,
+  "annotated_tail_len": 112,
+  "shifted_tail_len": 112,
+  "improvement": -0.161
+ },
+ {
+  "tag": "MXAN_RS36045",
+  "product": "FG-GAP-like repeat-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    9081553,
+    9085356
+   ]
+  ],
+  "len_codons": 1267,
+  "breakpoint_codon": 70,
+  "site_codon": 73,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.505,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 1198,
+  "shifted_tail_len": 258,
+  "improvement": -0.162
+ },
+ {
+  "tag": "MXAN_RS35480",
+  "product": "TonB-dependent receptor",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8953373,
+    8955784
+   ]
+  ],
+  "len_codons": 803,
+  "breakpoint_codon": 40,
+  "site_codon": 38,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.518,
+  "garbage_shifted_tail": 0.682,
+  "annotated_tail_len": 764,
+  "shifted_tail_len": 22,
+  "improvement": -0.163
+ },
+ {
+  "tag": "MXAN_RS11480",
+  "product": "metal-dependent hydrolase family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2762417,
+    2763724
+   ]
+  ],
+  "len_codons": 435,
+  "breakpoint_codon": 24,
+  "site_codon": 25,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.49,
+  "garbage_shifted_tail": 0.655,
+  "annotated_tail_len": 412,
+  "shifted_tail_len": 55,
+  "improvement": -0.164
+ },
+ {
+  "tag": "MXAN_RS22725",
+  "product": "SNF2-related protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5864675,
+    5867437
+   ]
+  ],
+  "len_codons": 920,
+  "breakpoint_codon": 28,
+  "site_codon": 26,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.398,
+  "garbage_shifted_tail": 0.562,
+  "annotated_tail_len": 893,
+  "shifted_tail_len": 16,
+  "improvement": -0.165
+ },
+ {
+  "tag": "MXAN_RS18905",
+  "product": "pyridoxal phosphate-dependent decarboxylase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4677504,
+    4679606
+   ]
+  ],
+  "len_codons": 700,
+  "breakpoint_codon": 394,
+  "site_codon": 393,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.44,
+  "garbage_shifted_tail": 0.607,
+  "annotated_tail_len": 307,
+  "shifted_tail_len": 150,
+  "improvement": -0.167
+ },
+ {
+  "tag": "MXAN_RS24110",
+  "product": "DUF4388 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6209892,
+    6211127
+   ]
+  ],
+  "len_codons": 411,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.499,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 411,
+  "shifted_tail_len": 9,
+  "improvement": -0.168
+ },
+ {
+  "tag": "MXAN_RS06125",
+  "product": "AgmX/PglI C-terminal domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1481479,
+    1482132
+   ]
+  ],
+  "len_codons": 217,
+  "breakpoint_codon": 53,
+  "site_codon": 54,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.576,
+  "garbage_shifted_tail": 0.745,
+  "annotated_tail_len": 165,
+  "shifted_tail_len": 141,
+  "improvement": -0.169
+ },
+ {
+  "tag": "MXAN_RS22810",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5884561,
+    5885049
+   ]
+  ],
+  "len_codons": 162,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.537,
+  "garbage_shifted_tail": 0.708,
+  "annotated_tail_len": 162,
+  "shifted_tail_len": 72,
+  "improvement": -0.171
+ },
+ {
+  "tag": "MXAN_RS10065",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2407111,
+    2407908
+   ]
+  ],
+  "len_codons": 265,
+  "breakpoint_codon": 1,
+  "site_codon": 4,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.494,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 265,
+  "shifted_tail_len": 45,
+  "improvement": -0.172
+ },
+ {
+  "tag": "MXAN_RS20555",
+  "product": "GTP 3',8-cyclase MoaA",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5192795,
+    5193799
+   ]
+  ],
+  "len_codons": 334,
+  "breakpoint_codon": 2,
+  "site_codon": 3,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.514,
+  "garbage_shifted_tail": 0.686,
+  "annotated_tail_len": 333,
+  "shifted_tail_len": 226,
+  "improvement": -0.172
+ },
+ {
+  "tag": "MXAN_RS07350",
+  "product": "anti-sigma factor",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1775717,
+    1776271
+   ]
+  ],
+  "len_codons": 184,
+  "breakpoint_codon": 76,
+  "site_codon": 73,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.56,
+  "garbage_shifted_tail": 0.733,
+  "annotated_tail_len": 109,
+  "shifted_tail_len": 86,
+  "improvement": -0.173
+ },
+ {
+  "tag": "MXAN_RS00070",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    13129,
+    14049
+   ]
+  ],
+  "len_codons": 306,
+  "breakpoint_codon": 110,
+  "site_codon": 108,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.492,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 197,
+  "shifted_tail_len": 105,
+  "improvement": -0.174
+ },
+ {
+  "tag": "MXAN_RS08150",
+  "product": "response regulator transcription factor",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1988224,
+    1988898
+   ]
+  ],
+  "len_codons": 224,
+  "breakpoint_codon": 124,
+  "site_codon": 124,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.67,
+  "annotated_tail_len": 101,
+  "shifted_tail_len": 100,
+  "improvement": -0.175
+ },
+ {
+  "tag": "MXAN_RS13840",
+  "product": "type 2 lanthipeptide synthetase LanM family",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3327756,
+    3331079
+   ]
+  ],
+  "len_codons": 1107,
+  "breakpoint_codon": 19,
+  "site_codon": 21,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.474,
+  "garbage_shifted_tail": 0.649,
+  "annotated_tail_len": 1089,
+  "shifted_tail_len": 77,
+  "improvement": -0.176
+ },
+ {
+  "tag": "MXAN_RS16675",
+  "product": "M13 family metallopeptidase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4003251,
+    4005395
+   ]
+  ],
+  "len_codons": 714,
+  "breakpoint_codon": 35,
+  "site_codon": 37,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.425,
+  "garbage_shifted_tail": 0.602,
+  "annotated_tail_len": 680,
+  "shifted_tail_len": 103,
+  "improvement": -0.177
+ },
+ {
+  "tag": "MXAN_RS21390",
+  "product": "non-ribosomal peptide synthetase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5433407,
+    5437567
+   ]
+  ],
+  "len_codons": 1386,
+  "breakpoint_codon": 641,
+  "site_codon": 640,
+  "pentamer": "AGACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.434,
+  "garbage_shifted_tail": 0.612,
+  "annotated_tail_len": 746,
+  "shifted_tail_len": 85,
+  "improvement": -0.177
+ },
+ {
+  "tag": "MXAN_RS22030",
+  "product": "endonuclease/exonuclease/phosphatase family",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5663238,
+    5664227
+   ]
+  ],
+  "len_codons": 329,
+  "breakpoint_codon": 1,
+  "site_codon": 2,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.523,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 329,
+  "shifted_tail_len": 30,
+  "improvement": -0.177
+ },
+ {
+  "tag": "MXAN_RS23295",
+  "product": "ceramide glucosyltransferase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5992055,
+    5993263
+   ]
+  ],
+  "len_codons": 402,
+  "breakpoint_codon": 36,
+  "site_codon": 38,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.466,
+  "garbage_shifted_tail": 0.647,
+  "annotated_tail_len": 367,
+  "shifted_tail_len": 17,
+  "improvement": -0.181
+ },
+ {
+  "tag": "MXAN_RS25040",
+  "product": "sigma-54-dependent transcriptional regulator",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6436937,
+    6438433
+   ]
+  ],
+  "len_codons": 498,
+  "breakpoint_codon": 395,
+  "site_codon": 398,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.72,
+  "annotated_tail_len": 104,
+  "shifted_tail_len": 100,
+  "improvement": -0.182
+ },
+ {
+  "tag": "MXAN_RS26550",
+  "product": "M16 family metallopeptidase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6815045,
+    6817795
+   ]
+  ],
+  "len_codons": 916,
+  "breakpoint_codon": 269,
+  "site_codon": 268,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.677,
+  "annotated_tail_len": 648,
+  "shifted_tail_len": 65,
+  "improvement": -0.182
+ },
+ {
+  "tag": "MXAN_RS25040",
+  "product": "sigma-54-dependent transcriptional regulator",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6436937,
+    6438433
+   ]
+  ],
+  "len_codons": 498,
+  "breakpoint_codon": 395,
+  "site_codon": 394,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.721,
+  "annotated_tail_len": 104,
+  "shifted_tail_len": 104,
+  "improvement": -0.183
+ },
+ {
+  "tag": "MXAN_RS32425",
+  "product": "thiamine-phosphate kinase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8237334,
+    8238281
+   ]
+  ],
+  "len_codons": 315,
+  "breakpoint_codon": 138,
+  "site_codon": 138,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.579,
+  "garbage_shifted_tail": 0.762,
+  "annotated_tail_len": 178,
+  "shifted_tail_len": 21,
+  "improvement": -0.183
+ },
+ {
+  "tag": "MXAN_RS08130",
+  "product": "FAD-binding oxidoreductase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1983147,
+    1985042
+   ]
+  ],
+  "len_codons": 631,
+  "breakpoint_codon": 29,
+  "site_codon": 27,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.418,
+  "garbage_shifted_tail": 0.602,
+  "annotated_tail_len": 603,
+  "shifted_tail_len": 123,
+  "improvement": -0.184
+ },
+ {
+  "tag": "MXAN_RS12470",
+  "product": "metallophosphoesterase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3001298,
+    3002932
+   ]
+  ],
+  "len_codons": 544,
+  "breakpoint_codon": 496,
+  "site_codon": 493,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.673,
+  "garbage_shifted_tail": 0.857,
+  "annotated_tail_len": 49,
+  "shifted_tail_len": 14,
+  "improvement": -0.184
+ },
+ {
+  "tag": "MXAN_RS11190",
+  "product": "RIO1 family regulatory kinase/ATPase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2690123,
+    2691946
+   ]
+  ],
+  "len_codons": 607,
+  "breakpoint_codon": 281,
+  "site_codon": 282,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.697,
+  "garbage_shifted_tail": 0.882,
+  "annotated_tail_len": 327,
+  "shifted_tail_len": 34,
+  "improvement": -0.185
+ },
+ {
+  "tag": "MXAN_RS15310",
+  "product": "C45 family peptidase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3699026,
+    3702337
+   ]
+  ],
+  "len_codons": 1103,
+  "breakpoint_codon": 25,
+  "site_codon": 24,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.444,
+  "garbage_shifted_tail": 0.629,
+  "annotated_tail_len": 1079,
+  "shifted_tail_len": 186,
+  "improvement": -0.185
+ },
+ {
+  "tag": "MXAN_RS08875",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2159527,
+    2161437
+   ]
+  ],
+  "len_codons": 636,
+  "breakpoint_codon": 270,
+  "site_codon": 269,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.567,
+  "garbage_shifted_tail": 0.752,
+  "annotated_tail_len": 367,
+  "shifted_tail_len": 202,
+  "improvement": -0.186
+ },
+ {
+  "tag": "MXAN_RS20720",
+  "product": "Hsp20/alpha crystallin family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5231538,
+    5232026
+   ]
+  ],
+  "len_codons": 162,
+  "breakpoint_codon": 2,
+  "site_codon": 4,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.429,
+  "garbage_shifted_tail": 0.615,
+  "annotated_tail_len": 161,
+  "shifted_tail_len": 148,
+  "improvement": -0.186
+ },
+ {
+  "tag": "MXAN_RS10065",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2407111,
+    2407908
+   ]
+  ],
+  "len_codons": 265,
+  "breakpoint_codon": 1,
+  "site_codon": 2,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.494,
+  "garbage_shifted_tail": 0.681,
+  "annotated_tail_len": 265,
+  "shifted_tail_len": 47,
+  "improvement": -0.187
+ },
+ {
+  "tag": "MXAN_RS02650",
+  "product": "JmjC domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    628779,
+    630086
+   ]
+  ],
+  "len_codons": 435,
+  "breakpoint_codon": 322,
+  "site_codon": 325,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.5,
+  "garbage_shifted_tail": 0.688,
+  "annotated_tail_len": 114,
+  "shifted_tail_len": 16,
+  "improvement": -0.188
+ },
+ {
+  "tag": "MXAN_RS06000",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1453781,
+    1454902
+   ]
+  ],
+  "len_codons": 373,
+  "breakpoint_codon": 2,
+  "site_codon": 5,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.532,
+  "garbage_shifted_tail": 0.721,
+  "annotated_tail_len": 372,
+  "shifted_tail_len": 204,
+  "improvement": -0.188
+ },
+ {
+  "tag": "MXAN_RS12270",
+  "product": "outer membrane beta-barrel domain-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2954200,
+    2955027
+   ]
+  ],
+  "len_codons": 275,
+  "breakpoint_codon": 50,
+  "site_codon": 53,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.434,
+  "garbage_shifted_tail": 0.625,
+  "annotated_tail_len": 226,
+  "shifted_tail_len": 160,
+  "improvement": -0.191
+ },
+ {
+  "tag": "MXAN_RS23480",
+  "product": "ATP-dependent Clp protease ATP-binding subunit",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6046572,
+    6049226
+   ]
+  ],
+  "len_codons": 884,
+  "breakpoint_codon": 217,
+  "site_codon": 218,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.406,
+  "garbage_shifted_tail": 0.596,
+  "annotated_tail_len": 668,
+  "shifted_tail_len": 57,
+  "improvement": -0.191
+ },
+ {
+  "tag": "MXAN_RS00725",
+  "product": "lysophospholipid acyltransferase family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    181382,
+    182230
+   ]
+  ],
+  "len_codons": 282,
+  "breakpoint_codon": 17,
+  "site_codon": 19,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.414,
+  "garbage_shifted_tail": 0.606,
+  "annotated_tail_len": 266,
+  "shifted_tail_len": 142,
+  "improvement": -0.192
+ },
+ {
+  "tag": "MXAN_RS04615",
+  "product": "AAA family ATPase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1103317,
+    1107225
+   ]
+  ],
+  "len_codons": 1302,
+  "breakpoint_codon": 63,
+  "site_codon": 63,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.531,
+  "garbage_shifted_tail": 0.722,
+  "annotated_tail_len": 1240,
+  "shifted_tail_len": 180,
+  "improvement": -0.192
+ },
+ {
+  "tag": "MXAN_RS19160",
+  "product": "ACP S-malonyltransferase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4800583,
+    4802547
+   ]
+  ],
+  "len_codons": 654,
+  "breakpoint_codon": 330,
+  "site_codon": 330,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.474,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 325,
+  "shifted_tail_len": 102,
+  "improvement": -0.193
+ },
+ {
+  "tag": "MXAN_RS25965",
+  "product": "DNA repair protein RecN",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6660755,
+    6662491
+   ]
+  ],
+  "len_codons": 578,
+  "breakpoint_codon": 361,
+  "site_codon": 363,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.528,
+  "garbage_shifted_tail": 0.721,
+  "annotated_tail_len": 218,
+  "shifted_tail_len": 43,
+  "improvement": -0.193
+ },
+ {
+  "tag": "MXAN_RS24755",
+  "product": "di-heme oxidoreductase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6367387,
+    6368772
+   ]
+  ],
+  "len_codons": 461,
+  "breakpoint_codon": 56,
+  "site_codon": 57,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.48,
+  "garbage_shifted_tail": 0.674,
+  "annotated_tail_len": 406,
+  "shifted_tail_len": 175,
+  "improvement": -0.194
+ },
+ {
+  "tag": "MXAN_RS18940",
+  "product": "Na+/H+ antiporter NhaA",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4688594,
+    4689943
+   ]
+  ],
+  "len_codons": 449,
+  "breakpoint_codon": 2,
+  "site_codon": 4,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.444,
+  "garbage_shifted_tail": 0.641,
+  "annotated_tail_len": 448,
+  "shifted_tail_len": 103,
+  "improvement": -0.197
+ },
+ {
+  "tag": "MXAN_RS32360",
+  "product": "DUF7151 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8220294,
+    8222156
+   ]
+  ],
+  "len_codons": 620,
+  "breakpoint_codon": 188,
+  "site_codon": 186,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.423,
+  "garbage_shifted_tail": 0.62,
+  "annotated_tail_len": 433,
+  "shifted_tail_len": 271,
+  "improvement": -0.197
+ },
+ {
+  "tag": "MXAN_RS32615",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8286200,
+    8287084
+   ]
+  ],
+  "len_codons": 294,
+  "breakpoint_codon": 2,
+  "site_codon": 3,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.532,
+  "garbage_shifted_tail": 0.729,
+  "annotated_tail_len": 293,
+  "shifted_tail_len": 170,
+  "improvement": -0.197
+ },
+ {
+  "tag": "MXAN_RS10425",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2491137,
+    2491865
+   ]
+  ],
+  "len_codons": 242,
+  "breakpoint_codon": 194,
+  "site_codon": 191,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.551,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 49,
+  "shifted_tail_len": 4,
+  "improvement": -0.199
+ },
+ {
+  "tag": "MXAN_RS16180",
+  "product": "NAD-dependent deacylase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3879991,
+    3880728
+   ]
+  ],
+  "len_codons": 245,
+  "breakpoint_codon": 184,
+  "site_codon": 182,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.435,
+  "garbage_shifted_tail": 0.635,
+  "annotated_tail_len": 62,
+  "shifted_tail_len": 63,
+  "improvement": -0.199
+ },
+ {
+  "tag": "MXAN_RS23720",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6118617,
+    6118979
+   ]
+  ],
+  "len_codons": 120,
+  "breakpoint_codon": 100,
+  "site_codon": 98,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.619,
+  "garbage_shifted_tail": 0.818,
+  "annotated_tail_len": 21,
+  "shifted_tail_len": 22,
+  "improvement": -0.199
+ },
+ {
+  "tag": "MXAN_RS31125",
+  "product": "sigma 54-interacting transcriptional regulator",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7925819,
+    7927441
+   ]
+  ],
+  "len_codons": 540,
+  "breakpoint_codon": 5,
+  "site_codon": 2,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.479,
+  "garbage_shifted_tail": 0.678,
+  "annotated_tail_len": 536,
+  "shifted_tail_len": 115,
+  "improvement": -0.199
+ },
+ {
+  "tag": "MXAN_RS09170",
+  "product": "serine/threonine-protein kinase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2216216,
+    2217388
+   ]
+  ],
+  "len_codons": 390,
+  "breakpoint_codon": 18,
+  "site_codon": 20,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.416,
+  "garbage_shifted_tail": 0.615,
+  "annotated_tail_len": 373,
+  "shifted_tail_len": 13,
+  "improvement": -0.2
+ },
+ {
+  "tag": "MXAN_RS15735",
+  "product": "peptidoglycan-binding domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3802785,
+    3803324
+   ]
+  ],
+  "len_codons": 179,
+  "breakpoint_codon": 65,
+  "site_codon": 64,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.583,
+  "garbage_shifted_tail": 0.783,
+  "annotated_tail_len": 115,
+  "shifted_tail_len": 23,
+  "improvement": -0.2
+ },
+ {
+  "tag": "MXAN_RS16775",
+  "product": "SDR family oxidoreductase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4030883,
+    4032388
+   ]
+  ],
+  "len_codons": 501,
+  "breakpoint_codon": 100,
+  "site_codon": 102,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.498,
+  "garbage_shifted_tail": 0.698,
+  "annotated_tail_len": 402,
+  "shifted_tail_len": 86,
+  "improvement": -0.2
+ },
+ {
+  "tag": "MXAN_RS19355",
+  "product": "DUF4336 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4847740,
+    4848504
+   ]
+  ],
+  "len_codons": 254,
+  "breakpoint_codon": 104,
+  "site_codon": 101,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.483,
+  "garbage_shifted_tail": 0.683,
+  "annotated_tail_len": 151,
+  "shifted_tail_len": 60,
+  "improvement": -0.2
+ },
+ {
+  "tag": "MXAN_RS29430",
+  "product": "CARDB domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7506308,
+    7510843
+   ]
+  ],
+  "len_codons": 1511,
+  "breakpoint_codon": 234,
+  "site_codon": 236,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.462,
+  "garbage_shifted_tail": 0.661,
+  "annotated_tail_len": 1278,
+  "shifted_tail_len": 186,
+  "improvement": -0.2
+ },
+ {
+  "tag": "MXAN_RS01170",
+  "product": "DUF1990 family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    287684,
+    288958
+   ]
+  ],
+  "len_codons": 424,
+  "breakpoint_codon": 350,
+  "site_codon": 353,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.573,
+  "garbage_shifted_tail": 0.775,
+  "annotated_tail_len": 75,
+  "shifted_tail_len": 71,
+  "improvement": -0.201
+ },
+ {
+  "tag": "MXAN_RS16475",
+  "product": "DUF4139 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3952988,
+    3955201
+   ]
+  ],
+  "len_codons": 737,
+  "breakpoint_codon": 352,
+  "site_codon": 355,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.523,
+  "garbage_shifted_tail": 0.724,
+  "annotated_tail_len": 386,
+  "shifted_tail_len": 58,
+  "improvement": -0.201
+ },
+ {
+  "tag": "MXAN_RS07030",
+  "product": "energy transducer TonB",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1706892,
+    1707644
+   ]
+  ],
+  "len_codons": 250,
+  "breakpoint_codon": 60,
+  "site_codon": 58,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.471,
+  "garbage_shifted_tail": 0.673,
+  "annotated_tail_len": 191,
+  "shifted_tail_len": 52,
+  "improvement": -0.202
+ },
+ {
+  "tag": "MXAN_RS17385",
+  "product": "FKBP-type peptidyl-prolyl cis-trans isomerase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4181247,
+    4181987
+   ]
+  ],
+  "len_codons": 246,
+  "breakpoint_codon": 32,
+  "site_codon": 34,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.498,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 215,
+  "shifted_tail_len": 30,
+  "improvement": -0.202
+ },
+ {
+  "tag": "MXAN_RS25915",
+  "product": "diguanylate cyclase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6648197,
+    6649837
+   ]
+  ],
+  "len_codons": 546,
+  "breakpoint_codon": 136,
+  "site_codon": 134,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.596,
+  "garbage_shifted_tail": 0.798,
+  "annotated_tail_len": 411,
+  "shifted_tail_len": 89,
+  "improvement": -0.202
+ },
+ {
+  "tag": "MXAN_RS15395",
+  "product": "ATP-dependent RNA helicase HrpA",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3721156,
+    3724866
+   ]
+  ],
+  "len_codons": 1236,
+  "breakpoint_codon": 2,
+  "site_codon": 5,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.477,
+  "garbage_shifted_tail": 0.68,
+  "annotated_tail_len": 1235,
+  "shifted_tail_len": 381,
+  "improvement": -0.203
+ },
+ {
+  "tag": "MXAN_RS30730",
+  "product": "fused MFS/spermidine synthase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7823788,
+    7825284
+   ]
+  ],
+  "len_codons": 498,
+  "breakpoint_codon": 147,
+  "site_codon": 149,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.497,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 352,
+  "shifted_tail_len": 100,
+  "improvement": -0.203
+ },
+ {
+  "tag": "MXAN_RS20920",
+  "product": "YeiH family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5311853,
+    5312896
+   ]
+  ],
+  "len_codons": 347,
+  "breakpoint_codon": 5,
+  "site_codon": 3,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 343,
+  "shifted_tail_len": 203,
+  "improvement": -0.204
+ },
+ {
+  "tag": "MXAN_RS02650",
+  "product": "JmjC domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    628779,
+    630086
+   ]
+  ],
+  "len_codons": 435,
+  "breakpoint_codon": 322,
+  "site_codon": 324,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.5,
+  "garbage_shifted_tail": 0.706,
+  "annotated_tail_len": 114,
+  "shifted_tail_len": 17,
+  "improvement": -0.206
+ },
+ {
+  "tag": "MXAN_RS11150",
+  "product": "LysM peptidoglycan-binding domain-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2681163,
+    2682806
+   ]
+  ],
+  "len_codons": 547,
+  "breakpoint_codon": 8,
+  "site_codon": 7,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.519,
+  "garbage_shifted_tail": 0.724,
+  "annotated_tail_len": 540,
+  "shifted_tail_len": 29,
+  "improvement": -0.206
+ },
+ {
+  "tag": "MXAN_RS18930",
+  "product": "amidohydrolase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4683209,
+    4685224
+   ]
+  ],
+  "len_codons": 671,
+  "breakpoint_codon": 5,
+  "site_codon": 3,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.435,
+  "garbage_shifted_tail": 0.641,
+  "annotated_tail_len": 667,
+  "shifted_tail_len": 64,
+  "improvement": -0.206
+ },
+ {
+  "tag": "MXAN_RS25285",
+  "product": "DNA primase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6495891,
+    6497711
+   ]
+  ],
+  "len_codons": 606,
+  "breakpoint_codon": 439,
+  "site_codon": 439,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.452,
+  "garbage_shifted_tail": 0.659,
+  "annotated_tail_len": 168,
+  "shifted_tail_len": 41,
+  "improvement": -0.206
+ },
+ {
+  "tag": "MXAN_RS27590",
+  "product": "L,D-transpeptidase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7056068,
+    7057060
+   ]
+  ],
+  "len_codons": 330,
+  "breakpoint_codon": 26,
+  "site_codon": 25,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.534,
+  "garbage_shifted_tail": 0.74,
+  "annotated_tail_len": 305,
+  "shifted_tail_len": 50,
+  "improvement": -0.206
+ },
+ {
+  "tag": "MXAN_RS15525",
+  "product": "DsbA family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3755385,
+    3757355
+   ]
+  ],
+  "len_codons": 656,
+  "breakpoint_codon": 33,
+  "site_codon": 36,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.404,
+  "garbage_shifted_tail": 0.611,
+  "annotated_tail_len": 624,
+  "shifted_tail_len": 113,
+  "improvement": -0.207
+ },
+ {
+  "tag": "MXAN_RS30215",
+  "product": "IS630 family transposase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7698941,
+    7699735
+   ]
+  ],
+  "len_codons": 264,
+  "breakpoint_codon": 45,
+  "site_codon": 45,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.441,
+  "garbage_shifted_tail": 0.648,
+  "annotated_tail_len": 220,
+  "shifted_tail_len": 219,
+  "improvement": -0.207
+ },
+ {
+  "tag": "MXAN_RS06545",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1587543,
+    1588127
+   ]
+  ],
+  "len_codons": 194,
+  "breakpoint_codon": 24,
+  "site_codon": 21,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.515,
+  "garbage_shifted_tail": 0.723,
+  "annotated_tail_len": 171,
+  "shifted_tail_len": 119,
+  "improvement": -0.208
+ },
+ {
+  "tag": "MXAN_RS22020",
+  "product": "ATP-binding protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5660241,
+    5662502
+   ]
+  ],
+  "len_codons": 753,
+  "breakpoint_codon": 8,
+  "site_codon": 10,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.449,
+  "garbage_shifted_tail": 0.657,
+  "annotated_tail_len": 746,
+  "shifted_tail_len": 102,
+  "improvement": -0.208
+ },
+ {
+  "tag": "MXAN_RS22520",
+  "product": "tetratricopeptide repeat protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5818644,
+    5820518
+   ]
+  ],
+  "len_codons": 624,
+  "breakpoint_codon": 26,
+  "site_codon": 26,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.516,
+  "garbage_shifted_tail": 0.724,
+  "annotated_tail_len": 599,
+  "shifted_tail_len": 58,
+  "improvement": -0.208
+ },
+ {
+  "tag": "MXAN_RS02240",
+  "product": "thioredoxin domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    521962,
+    522576
+   ]
+  ],
+  "len_codons": 204,
+  "breakpoint_codon": 45,
+  "site_codon": 42,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.519,
+  "garbage_shifted_tail": 0.728,
+  "annotated_tail_len": 160,
+  "shifted_tail_len": 136,
+  "improvement": -0.209
+ },
+ {
+  "tag": "MXAN_RS06060",
+  "product": "DNA repair protein RadA",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1467243,
+    1468610
+   ]
+  ],
+  "len_codons": 455,
+  "breakpoint_codon": 47,
+  "site_codon": 44,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.46,
+  "garbage_shifted_tail": 0.671,
+  "annotated_tail_len": 409,
+  "shifted_tail_len": 79,
+  "improvement": -0.211
+ },
+ {
+  "tag": "MXAN_RS06180",
+  "product": "LytR/AlgR family response regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1494828,
+    1495607
+   ]
+  ],
+  "len_codons": 259,
+  "breakpoint_codon": 117,
+  "site_codon": 119,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.51,
+  "garbage_shifted_tail": 0.721,
+  "annotated_tail_len": 143,
+  "shifted_tail_len": 140,
+  "improvement": -0.211
+ },
+ {
+  "tag": "MXAN_RS24435",
+  "product": "TolC family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6287648,
+    6289036
+   ]
+  ],
+  "len_codons": 462,
+  "breakpoint_codon": 72,
+  "site_codon": 74,
+  "pentamer": "GAACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.522,
+  "garbage_shifted_tail": 0.733,
+  "annotated_tail_len": 391,
+  "shifted_tail_len": 135,
+  "improvement": -0.212
+ },
+ {
+  "tag": "MXAN_RS00295",
+  "product": "polyphosphate kinase 1",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    62304,
+    64466
+   ]
+  ],
+  "len_codons": 720,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "AAACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.412,
+  "garbage_shifted_tail": 0.625,
+  "annotated_tail_len": 720,
+  "shifted_tail_len": 40,
+  "improvement": -0.213
+ },
+ {
+  "tag": "MXAN_RS04240",
+  "product": "alpha/beta hydrolase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1001648,
+    1003072
+   ]
+  ],
+  "len_codons": 474,
+  "breakpoint_codon": 26,
+  "site_codon": 23,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.472,
+  "garbage_shifted_tail": 0.688,
+  "annotated_tail_len": 449,
+  "shifted_tail_len": 80,
+  "improvement": -0.215
+ },
+ {
+  "tag": "MXAN_RS06180",
+  "product": "LytR/AlgR family response regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1494828,
+    1495607
+   ]
+  ],
+  "len_codons": 259,
+  "breakpoint_codon": 117,
+  "site_codon": 117,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.51,
+  "garbage_shifted_tail": 0.725,
+  "annotated_tail_len": 143,
+  "shifted_tail_len": 142,
+  "improvement": -0.215
+ },
+ {
+  "tag": "MXAN_RS06545",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1587543,
+    1588127
+   ]
+  ],
+  "len_codons": 194,
+  "breakpoint_codon": 24,
+  "site_codon": 25,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.515,
+  "garbage_shifted_tail": 0.73,
+  "annotated_tail_len": 171,
+  "shifted_tail_len": 115,
+  "improvement": -0.216
+ },
+ {
+  "tag": "MXAN_RS13185",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3170320,
+    3171243
+   ]
+  ],
+  "len_codons": 307,
+  "breakpoint_codon": 81,
+  "site_codon": 79,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.476,
+  "garbage_shifted_tail": 0.693,
+  "annotated_tail_len": 227,
+  "shifted_tail_len": 114,
+  "improvement": -0.217
+ },
+ {
+  "tag": "MXAN_RS17380",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4179035,
+    4181245
+   ]
+  ],
+  "len_codons": 736,
+  "breakpoint_codon": 46,
+  "site_codon": 44,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.45,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 691,
+  "shifted_tail_len": 57,
+  "improvement": -0.217
+ },
+ {
+  "tag": "MXAN_RS28900",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7381660,
+    7382580
+   ]
+  ],
+  "len_codons": 306,
+  "breakpoint_codon": 175,
+  "site_codon": 178,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.53,
+  "garbage_shifted_tail": 0.747,
+  "annotated_tail_len": 132,
+  "shifted_tail_len": 99,
+  "improvement": -0.217
+ },
+ {
+  "tag": "MXAN_RS25365",
+  "product": "molybdopterin-dependent oxidoreductase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6517067,
+    6518857
+   ]
+  ],
+  "len_codons": 596,
+  "breakpoint_codon": 2,
+  "site_codon": 4,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.393,
+  "garbage_shifted_tail": 0.614,
+  "annotated_tail_len": 595,
+  "shifted_tail_len": 528,
+  "improvement": -0.22
+ },
+ {
+  "tag": "MXAN_RS31515",
+  "product": "DUF2254 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8021177,
+    8022577
+   ]
+  ],
+  "len_codons": 466,
+  "breakpoint_codon": 12,
+  "site_codon": 13,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.462,
+  "garbage_shifted_tail": 0.684,
+  "annotated_tail_len": 455,
+  "shifted_tail_len": 155,
+  "improvement": -0.222
+ },
+ {
+  "tag": "MXAN_RS12010",
+  "product": "PEGA domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2891527,
+    2892993
+   ]
+  ],
+  "len_codons": 488,
+  "breakpoint_codon": 85,
+  "site_codon": 87,
+  "pentamer": "AAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.527,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 404,
+  "shifted_tail_len": 8,
+  "improvement": -0.223
+ },
+ {
+  "tag": "MXAN_RS25170",
+  "product": "tetratricopeptide repeat protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6470398,
+    6471498
+   ]
+  ],
+  "len_codons": 366,
+  "breakpoint_codon": 66,
+  "site_codon": 65,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.492,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 301,
+  "shifted_tail_len": 7,
+  "improvement": -0.223
+ },
+ {
+  "tag": "MXAN_RS04760",
+  "product": "TolC family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1146064,
+    1147434
+   ]
+  ],
+  "len_codons": 456,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.466,
+  "garbage_shifted_tail": 0.69,
+  "annotated_tail_len": 455,
+  "shifted_tail_len": 29,
+  "improvement": -0.224
+ },
+ {
+  "tag": "MXAN_RS09075",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2196294,
+    2197283
+   ]
+  ],
+  "len_codons": 329,
+  "breakpoint_codon": 103,
+  "site_codon": 102,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.476,
+  "garbage_shifted_tail": 0.7,
+  "annotated_tail_len": 227,
+  "shifted_tail_len": 10,
+  "improvement": -0.224
+ },
+ {
+  "tag": "MXAN_RS36330",
+  "product": "non-ribosomal peptide synthase/polyketide",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4297460,
+    4333279
+   ]
+  ],
+  "len_codons": 11939,
+  "breakpoint_codon": 247,
+  "site_codon": 249,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.439,
+  "garbage_shifted_tail": 0.663,
+  "annotated_tail_len": 11693,
+  "shifted_tail_len": 86,
+  "improvement": -0.224
+ },
+ {
+  "tag": "MXAN_RS07990",
+  "product": "lysoplasmalogenase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1949027,
+    1949956
+   ]
+  ],
+  "len_codons": 309,
+  "breakpoint_codon": 62,
+  "site_codon": 65,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.504,
+  "garbage_shifted_tail": 0.729,
+  "annotated_tail_len": 248,
+  "shifted_tail_len": 140,
+  "improvement": -0.225
+ },
+ {
+  "tag": "MXAN_RS08315",
+  "product": "MBL fold metallo-hydrolase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2032069,
+    2032935
+   ]
+  ],
+  "len_codons": 288,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.507,
+  "garbage_shifted_tail": 0.732,
+  "annotated_tail_len": 288,
+  "shifted_tail_len": 142,
+  "improvement": -0.225
+ },
+ {
+  "tag": "MXAN_RS32115",
+  "product": "NAD(P)/FAD-dependent oxidoreductase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8163753,
+    8164850
+   ]
+  ],
+  "len_codons": 365,
+  "breakpoint_codon": 250,
+  "site_codon": 252,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.483,
+  "garbage_shifted_tail": 0.708,
+  "annotated_tail_len": 116,
+  "shifted_tail_len": 113,
+  "improvement": -0.225
+ },
+ {
+  "tag": "MXAN_RS12805",
+  "product": "penicillin-binding protein 2",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3089922,
+    3091961
+   ]
+  ],
+  "len_codons": 679,
+  "breakpoint_codon": 2,
+  "site_codon": 3,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.453,
+  "garbage_shifted_tail": 0.68,
+  "annotated_tail_len": 678,
+  "shifted_tail_len": 178,
+  "improvement": -0.227
+ },
+ {
+  "tag": "MXAN_RS14790",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3580485,
+    3581273
+   ]
+  ],
+  "len_codons": 262,
+  "breakpoint_codon": 41,
+  "site_codon": 41,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.55,
+  "garbage_shifted_tail": 0.779,
+  "annotated_tail_len": 222,
+  "shifted_tail_len": 104,
+  "improvement": -0.229
+ },
+ {
+  "tag": "MXAN_RS27735",
+  "product": "ComEC/Rec2 family competence protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7089265,
+    7090608
+   ]
+  ],
+  "len_codons": 447,
+  "breakpoint_codon": 29,
+  "site_codon": 32,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.53,
+  "garbage_shifted_tail": 0.76,
+  "annotated_tail_len": 419,
+  "shifted_tail_len": 104,
+  "improvement": -0.23
+ },
+ {
+  "tag": "MXAN_RS31260",
+  "product": "lasso peptide biosynthesis protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7956727,
+    7957752
+   ]
+  ],
+  "len_codons": 341,
+  "breakpoint_codon": 25,
+  "site_codon": 25,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.546,
+  "garbage_shifted_tail": 0.775,
+  "annotated_tail_len": 317,
+  "shifted_tail_len": 316,
+  "improvement": -0.23
+ },
+ {
+  "tag": "MXAN_RS03750",
+  "product": "MerR family transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    888176,
+    888673
+   ]
+  ],
+  "len_codons": 165,
+  "breakpoint_codon": 101,
+  "site_codon": 104,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.77,
+  "annotated_tail_len": 65,
+  "shifted_tail_len": 61,
+  "improvement": -0.232
+ },
+ {
+  "tag": "MXAN_RS05725",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1382609,
+    1385056
+   ]
+  ],
+  "len_codons": 815,
+  "breakpoint_codon": 22,
+  "site_codon": 25,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.481,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 794,
+  "shifted_tail_len": 14,
+  "improvement": -0.233
+ },
+ {
+  "tag": "MXAN_RS13035",
+  "product": "DUF6055 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3142296,
+    3143201
+   ]
+  ],
+  "len_codons": 301,
+  "breakpoint_codon": 5,
+  "site_codon": 5,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.481,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 297,
+  "shifted_tail_len": 98,
+  "improvement": -0.233
+ },
+ {
+  "tag": "MXAN_RS20425",
+  "product": "metallophosphoesterase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5163369,
+    5164568
+   ]
+  ],
+  "len_codons": 399,
+  "breakpoint_codon": 101,
+  "site_codon": 102,
+  "pentamer": "AGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.468,
+  "garbage_shifted_tail": 0.703,
+  "annotated_tail_len": 299,
+  "shifted_tail_len": 148,
+  "improvement": -0.234
+ },
+ {
+  "tag": "MXAN_RS29130",
+  "product": "small ribosomal subunit Rsm22 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7431329,
+    7432549
+   ]
+  ],
+  "len_codons": 406,
+  "breakpoint_codon": 23,
+  "site_codon": 23,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.505,
+  "garbage_shifted_tail": 0.739,
+  "annotated_tail_len": 384,
+  "shifted_tail_len": 69,
+  "improvement": -0.234
+ },
+ {
+  "tag": "MXAN_RS31445",
+  "product": "cation-translocating P-type ATPase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8001896,
+    8004721
+   ]
+  ],
+  "len_codons": 941,
+  "breakpoint_codon": 12,
+  "site_codon": 10,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.457,
+  "garbage_shifted_tail": 0.692,
+  "annotated_tail_len": 930,
+  "shifted_tail_len": 117,
+  "improvement": -0.235
+ },
+ {
+  "tag": "MXAN_RS31445",
+  "product": "cation-translocating P-type ATPase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8001896,
+    8004721
+   ]
+  ],
+  "len_codons": 941,
+  "breakpoint_codon": 12,
+  "site_codon": 13,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.457,
+  "garbage_shifted_tail": 0.693,
+  "annotated_tail_len": 930,
+  "shifted_tail_len": 114,
+  "improvement": -0.236
+ },
+ {
+  "tag": "MXAN_RS01200",
+  "product": "sensor histidine kinase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    292680,
+    294749
+   ]
+  ],
+  "len_codons": 689,
+  "breakpoint_codon": 14,
+  "site_codon": 14,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.436,
+  "garbage_shifted_tail": 0.674,
+  "annotated_tail_len": 676,
+  "shifted_tail_len": 175,
+  "improvement": -0.238
+ },
+ {
+  "tag": "MXAN_RS31445",
+  "product": "cation-translocating P-type ATPase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8001896,
+    8004721
+   ]
+  ],
+  "len_codons": 941,
+  "breakpoint_codon": 12,
+  "site_codon": 9,
+  "pentamer": "GAACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.457,
+  "garbage_shifted_tail": 0.695,
+  "annotated_tail_len": 930,
+  "shifted_tail_len": 118,
+  "improvement": -0.238
+ },
+ {
+  "tag": "MXAN_RS03750",
+  "product": "MerR family transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    888176,
+    888673
+   ]
+  ],
+  "len_codons": 165,
+  "breakpoint_codon": 101,
+  "site_codon": 102,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.778,
+  "annotated_tail_len": 65,
+  "shifted_tail_len": 63,
+  "improvement": -0.239
+ },
+ {
+  "tag": "MXAN_RS17675",
+  "product": "myxochelin non-ribosomal peptide synthetase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4341790,
+    4346130
+   ]
+  ],
+  "len_codons": 1446,
+  "breakpoint_codon": 429,
+  "site_codon": 431,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.493,
+  "garbage_shifted_tail": 0.732,
+  "annotated_tail_len": 1018,
+  "shifted_tail_len": 112,
+  "improvement": -0.239
+ },
+ {
+  "tag": "MXAN_RS19260",
+  "product": "2Fe-2S iron-sulfur cluster-binding protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4825486,
+    4826832
+   ]
+  ],
+  "len_codons": 448,
+  "breakpoint_codon": 146,
+  "site_codon": 147,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.551,
+  "garbage_shifted_tail": 0.79,
+  "annotated_tail_len": 303,
+  "shifted_tail_len": 81,
+  "improvement": -0.239
+ },
+ {
+  "tag": "MXAN_RS01360",
+  "product": "glycosyltransferase family 87 protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    330389,
+    331708
+   ]
+  ],
+  "len_codons": 439,
+  "breakpoint_codon": 17,
+  "site_codon": 14,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 0.737,
+  "annotated_tail_len": 423,
+  "shifted_tail_len": 19,
+  "improvement": -0.24
+ },
+ {
+  "tag": "MXAN_RS11090",
+  "product": "fused MFS/spermidine synthase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2666826,
+    2669051
+   ]
+  ],
+  "len_codons": 741,
+  "breakpoint_codon": 207,
+  "site_codon": 209,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.443,
+  "garbage_shifted_tail": 0.683,
+  "annotated_tail_len": 535,
+  "shifted_tail_len": 262,
+  "improvement": -0.24
+ },
+ {
+  "tag": "MXAN_RS08265",
+  "product": "metallophosphoesterase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2020409,
+    2020942
+   ]
+  ],
+  "len_codons": 177,
+  "breakpoint_codon": 5,
+  "site_codon": 2,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.526,
+  "garbage_shifted_tail": 0.767,
+  "annotated_tail_len": 173,
+  "shifted_tail_len": 30,
+  "improvement": -0.241
+ },
+ {
+  "tag": "MXAN_RS26320",
+  "product": "RtcB family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6755985,
+    6757448
+   ]
+  ],
+  "len_codons": 487,
+  "breakpoint_codon": 412,
+  "site_codon": 413,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.474,
+  "garbage_shifted_tail": 0.714,
+  "annotated_tail_len": 76,
+  "shifted_tail_len": 14,
+  "improvement": -0.241
+ },
+ {
+  "tag": "MXAN_RS09380",
+  "product": "glycosyltransferase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2268514,
+    2270091
+   ]
+  ],
+  "len_codons": 525,
+  "breakpoint_codon": 54,
+  "site_codon": 55,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.492,
+  "garbage_shifted_tail": 0.733,
+  "annotated_tail_len": 472,
+  "shifted_tail_len": 45,
+  "improvement": -0.242
+ },
+ {
+  "tag": "MXAN_RS34160",
+  "product": "MFS transporter",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8631550,
+    8632938
+   ]
+  ],
+  "len_codons": 462,
+  "breakpoint_codon": 430,
+  "site_codon": 428,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.758,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 33,
+  "shifted_tail_len": 3,
+  "improvement": -0.242
+ },
+ {
+  "tag": "MXAN_RS04670",
+  "product": "bifunctional aspartate kinase/homoserine",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1120623,
+    1123118
+   ]
+  ],
+  "len_codons": 831,
+  "breakpoint_codon": 202,
+  "site_codon": 201,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.498,
+  "garbage_shifted_tail": 0.742,
+  "annotated_tail_len": 630,
+  "shifted_tail_len": 431,
+  "improvement": -0.244
+ },
+ {
+  "tag": "MXAN_RS12100",
+  "product": "type II secretion system minor pseudopilin",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2915163,
+    2916530
+   ]
+  ],
+  "len_codons": 455,
+  "breakpoint_codon": 14,
+  "site_codon": 13,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.421,
+  "garbage_shifted_tail": 0.664,
+  "annotated_tail_len": 442,
+  "shifted_tail_len": 149,
+  "improvement": -0.244
+ },
+ {
+  "tag": "MXAN_RS22395",
+  "product": "glycosyltransferase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5788733,
+    5790373
+   ]
+  ],
+  "len_codons": 546,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "ATACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.739,
+  "annotated_tail_len": 546,
+  "shifted_tail_len": 119,
+  "improvement": -0.245
+ },
+ {
+  "tag": "MXAN_RS23780",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6128497,
+    6129543
+   ]
+  ],
+  "len_codons": 348,
+  "breakpoint_codon": 218,
+  "site_codon": 216,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.534,
+  "garbage_shifted_tail": 0.78,
+  "annotated_tail_len": 131,
+  "shifted_tail_len": 132,
+  "improvement": -0.246
+ },
+ {
+  "tag": "MXAN_RS36305",
+  "product": "FHA domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3068470,
+    3069939
+   ]
+  ],
+  "len_codons": 489,
+  "breakpoint_codon": 2,
+  "site_codon": 3,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.568,
+  "garbage_shifted_tail": 0.815,
+  "annotated_tail_len": 488,
+  "shifted_tail_len": 27,
+  "improvement": -0.247
+ },
+ {
+  "tag": "MXAN_RS13635",
+  "product": "diacylglycerol kinase family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3283400,
+    3284053
+   ]
+  ],
+  "len_codons": 217,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.452,
+  "garbage_shifted_tail": 0.699,
+  "annotated_tail_len": 217,
+  "shifted_tail_len": 183,
+  "improvement": -0.248
+ },
+ {
+  "tag": "MXAN_RS25250",
+  "product": "DUF4388 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6488616,
+    6489953
+   ]
+  ],
+  "len_codons": 445,
+  "breakpoint_codon": 301,
+  "site_codon": 304,
+  "pentamer": "GAACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.462,
+  "garbage_shifted_tail": 0.71,
+  "annotated_tail_len": 145,
+  "shifted_tail_len": 93,
+  "improvement": -0.248
+ },
+ {
+  "tag": "MXAN_RS01520",
+  "product": "helix-turn-helix transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    366423,
+    367052
+   ]
+  ],
+  "len_codons": 209,
+  "breakpoint_codon": 134,
+  "site_codon": 137,
+  "pentamer": "CTACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.474,
+  "garbage_shifted_tail": 0.722,
+  "annotated_tail_len": 76,
+  "shifted_tail_len": 72,
+  "improvement": -0.249
+ },
+ {
+  "tag": "MXAN_RS34985",
+  "product": "DUF3142 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8819683,
+    8820459
+   ]
+  ],
+  "len_codons": 258,
+  "breakpoint_codon": 8,
+  "site_codon": 11,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.542,
+  "garbage_shifted_tail": 0.792,
+  "annotated_tail_len": 251,
+  "shifted_tail_len": 125,
+  "improvement": -0.25
+ },
+ {
+  "tag": "MXAN_RS08750",
+  "product": "HEAT repeat domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2140707,
+    2142578
+   ]
+  ],
+  "len_codons": 623,
+  "breakpoint_codon": 226,
+  "site_codon": 224,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.513,
+  "garbage_shifted_tail": 0.763,
+  "annotated_tail_len": 398,
+  "shifted_tail_len": 76,
+  "improvement": -0.251
+ },
+ {
+  "tag": "MXAN_RS38820",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6532145,
+    6532708
+   ]
+  ],
+  "len_codons": 187,
+  "breakpoint_codon": 135,
+  "site_codon": 133,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.453,
+  "garbage_shifted_tail": 0.704,
+  "annotated_tail_len": 53,
+  "shifted_tail_len": 54,
+  "improvement": -0.251
+ },
+ {
+  "tag": "MXAN_RS31970",
+  "product": "TIGR02266 family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8129101,
+    8132445
+   ]
+  ],
+  "len_codons": 1114,
+  "breakpoint_codon": 132,
+  "site_codon": 135,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.493,
+  "garbage_shifted_tail": 0.746,
+  "annotated_tail_len": 983,
+  "shifted_tail_len": 59,
+  "improvement": -0.252
+ },
+ {
+  "tag": "MXAN_RS31985",
+  "product": "enoyl-CoA hydratase/isomerase family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8134847,
+    8135638
+   ]
+  ],
+  "len_codons": 263,
+  "breakpoint_codon": 154,
+  "site_codon": 154,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.555,
+  "garbage_shifted_tail": 0.807,
+  "annotated_tail_len": 110,
+  "shifted_tail_len": 109,
+  "improvement": -0.253
+ },
+ {
+  "tag": "MXAN_RS32175",
+  "product": "trypsin-like peptidase domain-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8175705,
+    8177243
+   ]
+  ],
+  "len_codons": 512,
+  "breakpoint_codon": 32,
+  "site_codon": 34,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 481,
+  "shifted_tail_len": 52,
+  "improvement": -0.255
+ },
+ {
+  "tag": "MXAN_RS18995",
+  "product": "MlaE family ABC transporter permease",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4702925,
+    4703671
+   ]
+  ],
+  "len_codons": 248,
+  "breakpoint_codon": 98,
+  "site_codon": 99,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.49,
+  "garbage_shifted_tail": 0.746,
+  "annotated_tail_len": 151,
+  "shifted_tail_len": 118,
+  "improvement": -0.256
+ },
+ {
+  "tag": "MXAN_RS30665",
+  "product": "SitA6 family polymorphic toxin lipoprotein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7809102,
+    7809773
+   ]
+  ],
+  "len_codons": 223,
+  "breakpoint_codon": 76,
+  "site_codon": 74,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.514,
+  "garbage_shifted_tail": 0.769,
+  "annotated_tail_len": 148,
+  "shifted_tail_len": 39,
+  "improvement": -0.256
+ },
+ {
+  "tag": "MXAN_RS04485",
+  "product": "protein kinase domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1065518,
+    1069531
+   ]
+  ],
+  "len_codons": 1337,
+  "breakpoint_codon": 22,
+  "site_codon": 21,
+  "pentamer": "GGACC",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.501,
+  "garbage_shifted_tail": 0.758,
+  "annotated_tail_len": 1316,
+  "shifted_tail_len": 62,
+  "improvement": -0.257
+ },
+ {
+  "tag": "MXAN_RS24210",
+  "product": "CHAT domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6235079,
+    6238075
+   ]
+  ],
+  "len_codons": 998,
+  "breakpoint_codon": 153,
+  "site_codon": 150,
+  "pentamer": "CTACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.486,
+  "garbage_shifted_tail": 0.743,
+  "annotated_tail_len": 846,
+  "shifted_tail_len": 405,
+  "improvement": -0.257
+ },
+ {
+  "tag": "MXAN_RS28595",
+  "product": "phosphotransferase family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7317724,
+    7318797
+   ]
+  ],
+  "len_codons": 357,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.41,
+  "garbage_shifted_tail": 0.667,
+  "annotated_tail_len": 356,
+  "shifted_tail_len": 78,
+  "improvement": -0.257
+ },
+ {
+  "tag": "MXAN_RS01325",
+  "product": "SRPBCC family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    322104,
+    322922
+   ]
+  ],
+  "len_codons": 272,
+  "breakpoint_codon": 17,
+  "site_codon": 17,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.5,
+  "garbage_shifted_tail": 0.758,
+  "annotated_tail_len": 256,
+  "shifted_tail_len": 161,
+  "improvement": -0.258
+ },
+ {
+  "tag": "MXAN_RS19330",
+  "product": "DUF8689 domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    4841119,
+    4842882
+   ]
+  ],
+  "len_codons": 587,
+  "breakpoint_codon": 5,
+  "site_codon": 6,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.475,
+  "garbage_shifted_tail": 0.733,
+  "annotated_tail_len": 583,
+  "shifted_tail_len": 105,
+  "improvement": -0.258
+ },
+ {
+  "tag": "MXAN_RS01325",
+  "product": "SRPBCC family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    322104,
+    322922
+   ]
+  ],
+  "len_codons": 272,
+  "breakpoint_codon": 17,
+  "site_codon": 20,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.5,
+  "garbage_shifted_tail": 0.759,
+  "annotated_tail_len": 256,
+  "shifted_tail_len": 158,
+  "improvement": -0.259
+ },
+ {
+  "tag": "MXAN_RS11540",
+  "product": "hybrid sensor histidine kinase/response",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2774506,
+    2776797
+   ]
+  ],
+  "len_codons": 763,
+  "breakpoint_codon": 628,
+  "site_codon": 630,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.463,
+  "garbage_shifted_tail": 0.722,
+  "annotated_tail_len": 136,
+  "shifted_tail_len": 133,
+  "improvement": -0.259
+ },
+ {
+  "tag": "MXAN_RS34750",
+  "product": "PEGA domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8761356,
+    8762036
+   ]
+  ],
+  "len_codons": 226,
+  "breakpoint_codon": 67,
+  "site_codon": 70,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.581,
+  "garbage_shifted_tail": 0.841,
+  "annotated_tail_len": 160,
+  "shifted_tail_len": 69,
+  "improvement": -0.259
+ },
+ {
+  "tag": "MXAN_RS35025",
+  "product": "TolC family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8831868,
+    8833334
+   ]
+  ],
+  "len_codons": 488,
+  "breakpoint_codon": 28,
+  "site_codon": 31,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.499,
+  "garbage_shifted_tail": 0.758,
+  "annotated_tail_len": 461,
+  "shifted_tail_len": 231,
+  "improvement": -0.259
+ },
+ {
+  "tag": "MXAN_RS30110",
+  "product": "winged helix DNA-binding domain-containing",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7677533,
+    7678801
+   ]
+  ],
+  "len_codons": 422,
+  "breakpoint_codon": 23,
+  "site_codon": 24,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.51,
+  "garbage_shifted_tail": 0.77,
+  "annotated_tail_len": 400,
+  "shifted_tail_len": 61,
+  "improvement": -0.26
+ },
+ {
+  "tag": "MXAN_RS14600",
+  "product": "J domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3541826,
+    3543187
+   ]
+  ],
+  "len_codons": 453,
+  "breakpoint_codon": 196,
+  "site_codon": 196,
+  "pentamer": "GAACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.543,
+  "garbage_shifted_tail": 0.803,
+  "annotated_tail_len": 258,
+  "shifted_tail_len": 61,
+  "improvement": -0.261
+ },
+ {
+  "tag": "MXAN_RS34750",
+  "product": "PEGA domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8761356,
+    8762036
+   ]
+  ],
+  "len_codons": 226,
+  "breakpoint_codon": 67,
+  "site_codon": 69,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.581,
+  "garbage_shifted_tail": 0.843,
+  "annotated_tail_len": 160,
+  "shifted_tail_len": 70,
+  "improvement": -0.262
+ },
+ {
+  "tag": "MXAN_RS32105",
+  "product": "DoxX family membrane protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8161188,
+    8162480
+   ]
+  ],
+  "len_codons": 430,
+  "breakpoint_codon": 5,
+  "site_codon": 2,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.385,
+  "garbage_shifted_tail": 0.649,
+  "annotated_tail_len": 426,
+  "shifted_tail_len": 37,
+  "improvement": -0.264
+ },
+ {
+  "tag": "MXAN_RS11380",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2738731,
+    2739549
+   ]
+  ],
+  "len_codons": 272,
+  "breakpoint_codon": 5,
+  "site_codon": 8,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.504,
+  "garbage_shifted_tail": 0.769,
+  "annotated_tail_len": 268,
+  "shifted_tail_len": 26,
+  "improvement": -0.265
+ },
+ {
+  "tag": "MXAN_RS33645",
+  "product": "hybrid sensor histidine kinase/response",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8503974,
+    8506154
+   ]
+  ],
+  "len_codons": 726,
+  "breakpoint_codon": 132,
+  "site_codon": 132,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.803,
+  "annotated_tail_len": 595,
+  "shifted_tail_len": 66,
+  "improvement": -0.265
+ },
+ {
+  "tag": "MXAN_RS04000",
+  "product": "TetR/AcrR family transcriptional regulator",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    949212,
+    949874
+   ]
+  ],
+  "len_codons": 220,
+  "breakpoint_codon": 2,
+  "site_codon": 2,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.498,
+  "garbage_shifted_tail": 0.763,
+  "annotated_tail_len": 219,
+  "shifted_tail_len": 131,
+  "improvement": -0.266
+ },
+ {
+  "tag": "MXAN_RS22270",
+  "product": "PEGA domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5731203,
+    5732753
+   ]
+  ],
+  "len_codons": 516,
+  "breakpoint_codon": 20,
+  "site_codon": 18,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.477,
+  "garbage_shifted_tail": 0.743,
+  "annotated_tail_len": 497,
+  "shifted_tail_len": 175,
+  "improvement": -0.266
+ },
+ {
+  "tag": "MXAN_RS06435",
+  "product": "AgmX/PglI C-terminal domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1557183,
+    1559453
+   ]
+  ],
+  "len_codons": 756,
+  "breakpoint_codon": 130,
+  "site_codon": 132,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.528,
+  "garbage_shifted_tail": 0.796,
+  "annotated_tail_len": 627,
+  "shifted_tail_len": 250,
+  "improvement": -0.268
+ },
+ {
+  "tag": "MXAN_RS22655",
+  "product": "GspE/PulE/PilB domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5849462,
+    5850478
+   ]
+  ],
+  "len_codons": 338,
+  "breakpoint_codon": 187,
+  "site_codon": 187,
+  "pentamer": "GTACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.566,
+  "garbage_shifted_tail": 0.833,
+  "annotated_tail_len": 152,
+  "shifted_tail_len": 36,
+  "improvement": -0.268
+ },
+ {
+  "tag": "MXAN_RS08155",
+  "product": "alpha/beta hydrolase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1989011,
+    1989808
+   ]
+  ],
+  "len_codons": 265,
+  "breakpoint_codon": 104,
+  "site_codon": 102,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.481,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 162,
+  "shifted_tail_len": 64,
+  "improvement": -0.269
+ },
+ {
+  "tag": "MXAN_RS00015",
+  "product": "chromosomal replication initiator protein DnaA",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    87,
+    1439
+   ]
+  ],
+  "len_codons": 450,
+  "breakpoint_codon": 105,
+  "site_codon": 102,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.384,
+  "garbage_shifted_tail": 0.654,
+  "annotated_tail_len": 346,
+  "shifted_tail_len": 107,
+  "improvement": -0.27
+ },
+ {
+  "tag": "MXAN_RS06245",
+  "product": "diiron oxygenase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1517490,
+    1518431
+   ]
+  ],
+  "len_codons": 313,
+  "breakpoint_codon": 5,
+  "site_codon": 3,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.385,
+  "garbage_shifted_tail": 0.659,
+  "annotated_tail_len": 309,
+  "shifted_tail_len": 41,
+  "improvement": -0.273
+ },
+ {
+  "tag": "MXAN_RS12465",
+  "product": "RsmB/NOP family class I SAM-dependent RNA",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2999748,
+    3001166
+   ]
+  ],
+  "len_codons": 472,
+  "breakpoint_codon": 5,
+  "site_codon": 4,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.476,
+  "garbage_shifted_tail": 0.751,
+  "annotated_tail_len": 468,
+  "shifted_tail_len": 293,
+  "improvement": -0.274
+ },
+ {
+  "tag": "MXAN_RS01075",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    265880,
+    267541
+   ]
+  ],
+  "len_codons": 553,
+  "breakpoint_codon": 8,
+  "site_codon": 9,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.46,
+  "garbage_shifted_tail": 0.735,
+  "annotated_tail_len": 546,
+  "shifted_tail_len": 34,
+  "improvement": -0.276
+ },
+ {
+  "tag": "MXAN_RS02655",
+  "product": "cupin domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    630090,
+    631403
+   ]
+  ],
+  "len_codons": 437,
+  "breakpoint_codon": 296,
+  "site_codon": 293,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.528,
+  "garbage_shifted_tail": 0.806,
+  "annotated_tail_len": 142,
+  "shifted_tail_len": 144,
+  "improvement": -0.277
+ },
+ {
+  "tag": "MXAN_RS19865",
+  "product": "metallophosphoesterase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5032797,
+    5033993
+   ]
+  ],
+  "len_codons": 398,
+  "breakpoint_codon": 107,
+  "site_codon": 108,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.497,
+  "garbage_shifted_tail": 0.774,
+  "annotated_tail_len": 292,
+  "shifted_tail_len": 84,
+  "improvement": -0.277
+ },
+ {
+  "tag": "MXAN_RS23505",
+  "product": "amidase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6053772,
+    6055445
+   ]
+  ],
+  "len_codons": 557,
+  "breakpoint_codon": 74,
+  "site_codon": 72,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.488,
+  "garbage_shifted_tail": 0.765,
+  "annotated_tail_len": 484,
+  "shifted_tail_len": 17,
+  "improvement": -0.277
+ },
+ {
+  "tag": "MXAN_RS02655",
+  "product": "cupin domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    630090,
+    631403
+   ]
+  ],
+  "len_codons": 437,
+  "breakpoint_codon": 296,
+  "site_codon": 298,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.528,
+  "garbage_shifted_tail": 0.806,
+  "annotated_tail_len": 142,
+  "shifted_tail_len": 139,
+  "improvement": -0.278
+ },
+ {
+  "tag": "MXAN_RS28115",
+  "product": "RHS repeat-associated core domain-containing",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7178687,
+    7184113
+   ]
+  ],
+  "len_codons": 1808,
+  "breakpoint_codon": 367,
+  "site_codon": 370,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.487,
+  "garbage_shifted_tail": 0.765,
+  "annotated_tail_len": 1442,
+  "shifted_tail_len": 17,
+  "improvement": -0.278
+ },
+ {
+  "tag": "MXAN_RS32815",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8327083,
+    8328423
+   ]
+  ],
+  "len_codons": 446,
+  "breakpoint_codon": 1,
+  "site_codon": 4,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.518,
+  "garbage_shifted_tail": 0.795,
+  "annotated_tail_len": 446,
+  "shifted_tail_len": 44,
+  "improvement": -0.278
+ },
+ {
+  "tag": "MXAN_RS25230",
+  "product": "HEAT repeat domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6484615,
+    6485670
+   ]
+  ],
+  "len_codons": 351,
+  "breakpoint_codon": 49,
+  "site_codon": 52,
+  "pentamer": "AAACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.502,
+  "garbage_shifted_tail": 0.782,
+  "annotated_tail_len": 303,
+  "shifted_tail_len": 78,
+  "improvement": -0.28
+ },
+ {
+  "tag": "MXAN_RS22125",
+  "product": "tetratricopeptide repeat protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5691130,
+    5693646
+   ]
+  ],
+  "len_codons": 838,
+  "breakpoint_codon": 1,
+  "site_codon": 2,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.495,
+  "garbage_shifted_tail": 0.776,
+  "annotated_tail_len": 838,
+  "shifted_tail_len": 58,
+  "improvement": -0.281
+ },
+ {
+  "tag": "MXAN_RS27835",
+  "product": "PEGA domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    7110772,
+    7112598
+   ]
+  ],
+  "len_codons": 608,
+  "breakpoint_codon": 34,
+  "site_codon": 37,
+  "pentamer": "GTACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.515,
+  "garbage_shifted_tail": 0.797,
+  "annotated_tail_len": 575,
+  "shifted_tail_len": 69,
+  "improvement": -0.282
+ },
+ {
+  "tag": "MXAN_RS00545",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    126904,
+    127632
+   ]
+  ],
+  "len_codons": 242,
+  "breakpoint_codon": 32,
+  "site_codon": 33,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.573,
+  "garbage_shifted_tail": 0.857,
+  "annotated_tail_len": 211,
+  "shifted_tail_len": 7,
+  "improvement": -0.284
+ },
+ {
+  "tag": "MXAN_RS32815",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8327083,
+    8328423
+   ]
+  ],
+  "len_codons": 446,
+  "breakpoint_codon": 1,
+  "site_codon": 2,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.518,
+  "garbage_shifted_tail": 0.804,
+  "annotated_tail_len": 446,
+  "shifted_tail_len": 46,
+  "improvement": -0.286
+ },
+ {
+  "tag": "MXAN_RS03955",
+  "product": "TonB family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    936037,
+    938799
+   ]
+  ],
+  "len_codons": 920,
+  "breakpoint_codon": 34,
+  "site_codon": 31,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.463,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 887,
+  "shifted_tail_len": 56,
+  "improvement": -0.287
+ },
+ {
+  "tag": "MXAN_RS16325",
+  "product": "outer membrane beta-barrel domain-containing",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3915525,
+    3916853
+   ]
+  ],
+  "len_codons": 442,
+  "breakpoint_codon": 45,
+  "site_codon": 45,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.467,
+  "garbage_shifted_tail": 0.754,
+  "annotated_tail_len": 398,
+  "shifted_tail_len": 57,
+  "improvement": -0.287
+ },
+ {
+  "tag": "MXAN_RS06950",
+  "product": "M23 family metallopeptidase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1690378,
+    1691340
+   ]
+  ],
+  "len_codons": 320,
+  "breakpoint_codon": 38,
+  "site_codon": 37,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.502,
+  "garbage_shifted_tail": 0.789,
+  "annotated_tail_len": 283,
+  "shifted_tail_len": 76,
+  "improvement": -0.288
+ },
+ {
+  "tag": "MXAN_RS25190",
+  "product": "ATP-binding protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6476955,
+    6478604
+   ]
+  ],
+  "len_codons": 549,
+  "breakpoint_codon": 212,
+  "site_codon": 214,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.47,
+  "garbage_shifted_tail": 0.76,
+  "annotated_tail_len": 338,
+  "shifted_tail_len": 25,
+  "improvement": -0.29
+ },
+ {
+  "tag": "MXAN_RS23150",
+  "product": "bifunctional",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5965155,
+    5966318
+   ]
+  ],
+  "len_codons": 387,
+  "breakpoint_codon": 8,
+  "site_codon": 5,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.482,
+  "garbage_shifted_tail": 0.773,
+  "annotated_tail_len": 380,
+  "shifted_tail_len": 22,
+  "improvement": -0.291
+ },
+ {
+  "tag": "MXAN_RS20230",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5117500,
+    5118825
+   ]
+  ],
+  "len_codons": 441,
+  "breakpoint_codon": 2,
+  "site_codon": 3,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.459,
+  "garbage_shifted_tail": 0.755,
+  "annotated_tail_len": 440,
+  "shifted_tail_len": 106,
+  "improvement": -0.296
+ },
+ {
+  "tag": "MXAN_RS08200",
+  "product": "alpha/beta fold hydrolase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    2001843,
+    2002985
+   ]
+  ],
+  "len_codons": 380,
+  "breakpoint_codon": 116,
+  "site_codon": 114,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.502,
+  "garbage_shifted_tail": 0.8,
+  "annotated_tail_len": 265,
+  "shifted_tail_len": 30,
+  "improvement": -0.298
+ },
+ {
+  "tag": "MXAN_RS39275",
+  "product": "imm11 family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3720756,
+    3721172
+   ]
+  ],
+  "len_codons": 138,
+  "breakpoint_codon": 97,
+  "site_codon": 100,
+  "pentamer": "TCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.643,
+  "garbage_shifted_tail": 0.944,
+  "annotated_tail_len": 42,
+  "shifted_tail_len": 18,
+  "improvement": -0.302
+ },
+ {
+  "tag": "MXAN_RS06080",
+  "product": "dethiobiotin synthase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1471419,
+    1472102
+   ]
+  ],
+  "len_codons": 227,
+  "breakpoint_codon": 57,
+  "site_codon": 54,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.52,
+  "garbage_shifted_tail": 0.824,
+  "annotated_tail_len": 171,
+  "shifted_tail_len": 17,
+  "improvement": -0.303
+ },
+ {
+  "tag": "MXAN_RS06590",
+  "product": "FHA domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1596600,
+    1598171
+   ]
+  ],
+  "len_codons": 523,
+  "breakpoint_codon": 172,
+  "site_codon": 171,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.443,
+  "garbage_shifted_tail": 0.75,
+  "annotated_tail_len": 352,
+  "shifted_tail_len": 48,
+  "improvement": -0.307
+ },
+ {
+  "tag": "MXAN_RS00955",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    233826,
+    234929
+   ]
+  ],
+  "len_codons": 367,
+  "breakpoint_codon": 111,
+  "site_codon": 109,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.455,
+  "garbage_shifted_tail": 0.763,
+  "annotated_tail_len": 257,
+  "shifted_tail_len": 173,
+  "improvement": -0.308
+ },
+ {
+  "tag": "MXAN_RS25505",
+  "product": "DUF1684 domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6547636,
+    6547968
+   ]
+  ],
+  "len_codons": 110,
+  "breakpoint_codon": 33,
+  "site_codon": 34,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.846,
+  "annotated_tail_len": 78,
+  "shifted_tail_len": 13,
+  "improvement": -0.308
+ },
+ {
+  "tag": "MXAN_RS33100",
+  "product": "carboxypeptidase-like regulatory",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    8384623,
+    8386335
+   ]
+  ],
+  "len_codons": 570,
+  "breakpoint_codon": 38,
+  "site_codon": 40,
+  "pentamer": "GTACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.497,
+  "garbage_shifted_tail": 0.806,
+  "annotated_tail_len": 533,
+  "shifted_tail_len": 67,
+  "improvement": -0.309
+ },
+ {
+  "tag": "MXAN_RS24160",
+  "product": "response regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    6221337,
+    6222596
+   ]
+  ],
+  "len_codons": 419,
+  "breakpoint_codon": 5,
+  "site_codon": 7,
+  "pentamer": "CAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.501,
+  "garbage_shifted_tail": 0.813,
+  "annotated_tail_len": 415,
+  "shifted_tail_len": 107,
+  "improvement": -0.312
+ },
+ {
+  "tag": "MXAN_RS00935",
+  "product": "M56 family metallopeptidase",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    229700,
+    231832
+   ]
+  ],
+  "len_codons": 710,
+  "breakpoint_codon": 359,
+  "site_codon": 361,
+  "pentamer": "TCACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.506,
+  "garbage_shifted_tail": 0.819,
+  "annotated_tail_len": 352,
+  "shifted_tail_len": 105,
+  "improvement": -0.313
+ },
+ {
+  "tag": "MXAN_RS20655",
+  "product": "FecR family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5217172,
+    5218338
+   ]
+  ],
+  "len_codons": 388,
+  "breakpoint_codon": 138,
+  "site_codon": 137,
+  "pentamer": "CTACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.538,
+  "garbage_shifted_tail": 0.857,
+  "annotated_tail_len": 251,
+  "shifted_tail_len": 21,
+  "improvement": -0.319
+ },
+ {
+  "tag": "MXAN_RS29110",
+  "product": "siderophore ABC transporter substrate-binding",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7427562,
+    7428518
+   ]
+  ],
+  "len_codons": 318,
+  "breakpoint_codon": 222,
+  "site_codon": 220,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.485,
+  "garbage_shifted_tail": 0.805,
+  "annotated_tail_len": 97,
+  "shifted_tail_len": 41,
+  "improvement": -0.32
+ },
+ {
+  "tag": "MXAN_RS22570",
+  "product": "FHA domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5832859,
+    5834313
+   ]
+  ],
+  "len_codons": 484,
+  "breakpoint_codon": 164,
+  "site_codon": 166,
+  "pentamer": "GAACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.408,
+  "garbage_shifted_tail": 0.733,
+  "annotated_tail_len": 321,
+  "shifted_tail_len": 161,
+  "improvement": -0.325
+ },
+ {
+  "tag": "MXAN_RS37780",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    5861520,
+    5862137
+   ]
+  ],
+  "len_codons": 205,
+  "breakpoint_codon": 12,
+  "site_codon": 11,
+  "pentamer": "CAACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.459,
+  "garbage_shifted_tail": 0.786,
+  "annotated_tail_len": 194,
+  "shifted_tail_len": 42,
+  "improvement": -0.327
+ },
+ {
+  "tag": "MXAN_RS00630",
+  "product": "CapA family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    147385,
+    148707
+   ]
+  ],
+  "len_codons": 440,
+  "breakpoint_codon": 46,
+  "site_codon": 48,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.471,
+  "garbage_shifted_tail": 0.8,
+  "annotated_tail_len": 395,
+  "shifted_tail_len": 10,
+  "improvement": -0.329
+ },
+ {
+  "tag": "MXAN_RS23445",
+  "product": "AAA family ATPase",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6035918,
+    6039301
+   ]
+  ],
+  "len_codons": 1127,
+  "breakpoint_codon": 173,
+  "site_codon": 176,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.471,
+  "garbage_shifted_tail": 0.8,
+  "annotated_tail_len": 955,
+  "shifted_tail_len": 95,
+  "improvement": -0.329
+ },
+ {
+  "tag": "MXAN_RS09155",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2214188,
+    2214613
+   ]
+  ],
+  "len_codons": 141,
+  "breakpoint_codon": 37,
+  "site_codon": 35,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.448,
+  "garbage_shifted_tail": 0.778,
+  "annotated_tail_len": 105,
+  "shifted_tail_len": 99,
+  "improvement": -0.33
+ },
+ {
+  "tag": "MXAN_RS05065",
+  "product": "SitA6 family polymorphic toxin lipoprotein",
+  "pseudo": true,
+  "strand": 1,
+  "spans": [
+   [
+    1232712,
+    1233366
+   ]
+  ],
+  "len_codons": 218,
+  "breakpoint_codon": 47,
+  "site_codon": 44,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.669,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 172,
+  "shifted_tail_len": 2,
+  "improvement": -0.331
+ },
+ {
+  "tag": "MXAN_RS05065",
+  "product": "SitA6 family polymorphic toxin lipoprotein",
+  "pseudo": true,
+  "strand": 1,
+  "spans": [
+   [
+    1232712,
+    1233366
+   ]
+  ],
+  "len_codons": 218,
+  "breakpoint_codon": 47,
+  "site_codon": 45,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.669,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 172,
+  "shifted_tail_len": 1,
+  "improvement": -0.331
+ },
+ {
+  "tag": "MXAN_RS04655",
+  "product": "methionine ABC transporter ATP-binding protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    1117101,
+    1118093
+   ]
+  ],
+  "len_codons": 330,
+  "breakpoint_codon": 252,
+  "site_codon": 250,
+  "pentamer": "GCACC",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.481,
+  "garbage_shifted_tail": 0.821,
+  "annotated_tail_len": 79,
+  "shifted_tail_len": 67,
+  "improvement": -0.34
+ },
+ {
+  "tag": "MXAN_RS26385",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    6770590,
+    6771429
+   ]
+  ],
+  "len_codons": 279,
+  "breakpoint_codon": 36,
+  "site_codon": 38,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.516,
+  "garbage_shifted_tail": 0.857,
+  "annotated_tail_len": 244,
+  "shifted_tail_len": 7,
+  "improvement": -0.341
+ },
+ {
+  "tag": "MXAN_RS32895",
+  "product": "LysR family transcriptional regulator",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    8344776,
+    8345693
+   ]
+  ],
+  "len_codons": 305,
+  "breakpoint_codon": 89,
+  "site_codon": 87,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.438,
+  "garbage_shifted_tail": 0.789,
+  "annotated_tail_len": 217,
+  "shifted_tail_len": 95,
+  "improvement": -0.352
+ },
+ {
+  "tag": "MXAN_RS29095",
+  "product": "helix-hairpin-helix domain-containing protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7422754,
+    7423656
+   ]
+  ],
+  "len_codons": 300,
+  "breakpoint_codon": 162,
+  "site_codon": 165,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.46,
+  "garbage_shifted_tail": 0.833,
+  "annotated_tail_len": 139,
+  "shifted_tail_len": 6,
+  "improvement": -0.373
+ },
+ {
+  "tag": "MXAN_RS01630",
+  "product": "OmpA family protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    389769,
+    390998
+   ]
+  ],
+  "len_codons": 409,
+  "breakpoint_codon": 92,
+  "site_codon": 91,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": -1,
+  "garbage_annotated_tail": 0.469,
+  "garbage_shifted_tail": 0.886,
+  "annotated_tail_len": 318,
+  "shifted_tail_len": 44,
+  "improvement": -0.418
+ },
+ {
+  "tag": "MXAN_RS20100",
+  "product": "hybrid sensor histidine kinase/response",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5086084,
+    5088417
+   ]
+  ],
+  "len_codons": 777,
+  "breakpoint_codon": 133,
+  "site_codon": 136,
+  "pentamer": "GCACG",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.457,
+  "garbage_shifted_tail": 0.905,
+  "annotated_tail_len": 645,
+  "shifted_tail_len": 63,
+  "improvement": -0.447
+ },
+ {
+  "tag": "MXAN_RS14755",
+  "product": "SpoIID/LytB domain-containing protein",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    3573190,
+    3575106
+   ]
+  ],
+  "len_codons": 638,
+  "breakpoint_codon": 37,
+  "site_codon": 34,
+  "pentamer": "AAACC",
+  "offset_bp_to_site": -3,
+  "garbage_annotated_tail": 0.51,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 602,
+  "shifted_tail_len": 2,
+  "improvement": -0.49
+ },
+ {
+  "tag": "MXAN_RS07935",
+  "product": "right-handed parallel beta-helix",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    1936081,
+    1938681
+   ]
+  ],
+  "len_codons": 866,
+  "breakpoint_codon": 93,
+  "site_codon": 91,
+  "pentamer": "GGACG",
+  "offset_bp_to_site": -2,
+  "garbage_annotated_tail": 0.499,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 774,
+  "shifted_tail_len": 2,
+  "improvement": -0.501
+ },
+ {
+  "tag": "MXAN_RS15005",
+  "product": "MmcQ/YjbR family DNA-binding protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    3625545,
+    3625940
+   ]
+  ],
+  "len_codons": 131,
+  "breakpoint_codon": 1,
+  "site_codon": 3,
+  "pentamer": "ACACG",
+  "offset_bp_to_site": 2,
+  "garbage_annotated_tail": 0.496,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 131,
+  "shifted_tail_len": 1,
+  "improvement": -0.504
+ },
+ {
+  "tag": "MXAN_RS21060",
+  "product": "sigma 54-interacting transcriptional regulator",
+  "pseudo": false,
+  "strand": -1,
+  "spans": [
+   [
+    5340147,
+    5341526
+   ]
+  ],
+  "len_codons": 459,
+  "breakpoint_codon": 5,
+  "site_codon": 6,
+  "pentamer": "CGACC",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.47,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 455,
+  "shifted_tail_len": 10,
+  "improvement": -0.53
+ },
+ {
+  "tag": "MXAN_RS31030",
+  "product": "peptidoglycan-binding protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    7887274,
+    7888419
+   ]
+  ],
+  "len_codons": 381,
+  "breakpoint_codon": 25,
+  "site_codon": 28,
+  "pentamer": "CCACC",
+  "offset_bp_to_site": 3,
+  "garbage_annotated_tail": 0.468,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 357,
+  "shifted_tail_len": 1,
+  "improvement": -0.532
+ },
+ {
+  "tag": "MXAN_RS17215",
+  "product": "YraN family protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    4135145,
+    4135525
+   ]
+  ],
+  "len_codons": 126,
+  "breakpoint_codon": 1,
+  "site_codon": 2,
+  "pentamer": "CGACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.46,
+  "garbage_shifted_tail": 1.0,
+  "annotated_tail_len": 126,
+  "shifted_tail_len": 4,
+  "improvement": -0.54
+ },
+ {
+  "tag": "MXAN_RS08595",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2102785,
+    2103510
+   ]
+  ],
+  "len_codons": 241,
+  "breakpoint_codon": 187,
+  "site_codon": 188,
+  "pentamer": "CCACG",
+  "offset_bp_to_site": 1,
+  "garbage_annotated_tail": 0.255,
+  "garbage_shifted_tail": 0.875,
+  "annotated_tail_len": 55,
+  "shifted_tail_len": 16,
+  "improvement": -0.62
+ },
+ {
+  "tag": "MXAN_RS08595",
+  "product": "hypothetical protein",
+  "pseudo": false,
+  "strand": 1,
+  "spans": [
+   [
+    2102785,
+    2103510
+   ]
+  ],
+  "len_codons": 241,
+  "breakpoint_codon": 187,
+  "site_codon": 187,
+  "pentamer": "ACACC",
+  "offset_bp_to_site": 0,
+  "garbage_annotated_tail": 0.255,
+  "garbage_shifted_tail": 0.882,
+  "annotated_tail_len": 55,
+  "shifted_tail_len": 17,
+  "improvement": -0.628
+ }
+]

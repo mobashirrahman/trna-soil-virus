@@ -1,0 +1,24 @@
+SRR8839596 prepped 16:17:01: 7.4 Mbp, 1 default chunks, 1 window chunks
+SRR8839730 prepped 16:17:03: 13.0 Mbp, 2 default chunks, 2 window chunks
+SRR8839588 prepped 16:17:04: 25.0 Mbp, 3 default chunks, 3 window chunks
+SRR8694729 prepped 16:17:18: 179.2 Mbp, 18 default chunks, 17 window chunks
+SRR8693972 prepped 16:17:34: 314.5 Mbp, 32 default chunks, 29 window chunks
+SRR8676597 prepped 16:18:14: 776.9 Mbp, 78 default chunks, 70 window chunks
+SRR35912867 prepped 16:18:53: 1229.0 Mbp, 123 default chunks, 111 window chunks
+jobs: 490  start 16:18:53
+searches done 16:25:36; failed jobs: 0
+SRR8839596: 65 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8839596: 16 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8839730: 137 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8839730: 25 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8839588: 234 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8839588: 23 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8694729: 1289 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8694729: 208 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8693972: 4311 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8693972: 693 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8676597: 10628 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR8676597: 1668 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR35912867: 4767 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+SRR35912867: 612 hits, 0 too short to align; consensus SS (((((((,,<<<<_______>>>>,<<<<<_______>>>>>,,,,<<<<<_______>>>>>))))))):
+ALL_FULL_DONE 16:27:03

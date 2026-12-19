@@ -1,0 +1,37 @@
+
+Pinned packages:
+
+  - python=3.11
+
+
+Transaction
+
+  Prefix: /home/mrahman/trna-soil-virus/env
+
+  Updating specs:
+
+   - prodigal
+
+
+  Package     Version  Build        Channel        Size
+─────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────
+
+  + prodigal    2.6.3  h577a1d6_11  bioconda     Cached
+
+  Summary:
+
+  Install: 1 packages
+
+  Total download: 0 B
+
+─────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking prodigal-2.6.3-h577a1d6_11
+
+Transaction finished
+

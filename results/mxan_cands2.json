@@ -1,0 +1,67 @@
+[
+ {
+  "tag": "MXAN_RS09010",
+  "product": "phage major capsid protein",
+  "pent": "GCACG",
+  "off": 8,
+  "L": 286,
+  "bp": 204,
+  "annG": 0.867,
+  "shG": 0.432,
+  "impr": 0.435,
+  "annTail": 83,
+  "shTail": 74
+ },
+ {
+  "tag": "MXAN_RS38515",
+  "product": "IS5 family transposase",
+  "pent": "TGACG",
+  "off": 7,
+  "L": 248,
+  "bp": 133,
+  "annG": 0.707,
+  "shG": 0.421,
+  "impr": 0.286,
+  "annTail": 116,
+  "shTail": 107
+ },
+ {
+  "tag": "MXAN_RS38790",
+  "product": "IS5 family transposase",
+  "pent": "TGACG",
+  "off": 7,
+  "L": 248,
+  "bp": 133,
+  "annG": 0.707,
+  "shG": 0.421,
+  "impr": 0.286,
+  "annTail": 116,
+  "shTail": 107
+ },
+ {
+  "tag": "MXAN_RS39395",
+  "product": "IS5 family transposase",
+  "pent": "TGACG",
+  "off": 7,
+  "L": 248,
+  "bp": 133,
+  "annG": 0.707,
+  "shG": 0.421,
+  "impr": 0.286,
+  "annTail": 116,
+  "shTail": 107
+ },
+ {
+  "tag": "MXAN_RS39410",
+  "product": "IS5 family transposase",
+  "pent": "TGACG",
+  "off": 7,
+  "L": 248,
+  "bp": 133,
+  "annG": 0.707,
+  "shG": 0.421,
+  "impr": 0.286,
+  "annTail": 116,
+  "shTail": 107
+ }
+]

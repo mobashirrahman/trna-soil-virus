@@ -1,0 +1,14 @@
+label	gc	tag	product	pentamer	frame0	landing	f0_rank	f0_pct	land_rank	land_pct	ratio	ann_tail	shift_tail
+Myxococcus xanthus	0.6889	MXAN_RS02285	4-hydroxythreonine-4-phosphate dehydrogenase	AAGGC	AAG	GGC	52	2.7027	62	5.2897	2.0	31	29
+Myxococcus xanthus	0.6889	MXAN_RS38570	class I SAM-dependent methyltransferase	CCAGG	CCA	AGG	22	0.3548	18	0.2693	0.8	31	30
+Myxococcus xanthus	0.6889	MXAN_RS07950	APC family permease	TCGGG	TCG	GGG	38	1.5314	42	1.734	1.1	32	30
+Myxococcus xanthus	0.6889	MXAN_RS08965	heme-binding protein	GGTCT	GGT	TCT	33	0.8053	11	0.1712	0.2	66	68
+Myxococcus xanthus	0.6889	MXAN_RS09010	phage major capsid protein	GCAGC	GCA	AGC	29	0.561	39	1.5926	2.8	76	75
+Myxococcus xanthus	0.6889	MXAN_RS10320	hypothetical protein	GGGCC	GGG	GCC	42	1.734	59	5.0312	2.9	34	32
+Myxococcus xanthus	0.6889	MXAN_RS10400	DEAD/DEAH box helicase	GAGCG	GAG	GCG	60	5.2667	63	6.1131	1.2	32	39
+Myxococcus xanthus	0.6889	MXAN_RS11790	sigma-70 family RNA polymerase sigma factor	CCTCC	CCT	TCC	26	0.4523	44	1.8784	4.2	44	49
+Myxococcus xanthus	0.6889	MXAN_RS13230	sulfatase-like hydrolase/transferase	CACCC	CAC	CCC	40	1.7164	49	2.5662	1.5	34	32
+Myxococcus xanthus	0.6889	MXAN_RS18055	metallophosphoesterase family protein	GGCGT	GGC	CGT	62	5.2897	30	0.6961	0.1	64	34
+Myxococcus xanthus	0.6889	MXAN_RS23910	hypothetical protein	CGCCC	CGC	CCC	57	4.186	49	2.5662	0.6	48	53
+Myxococcus xanthus	0.6889	MXAN_RS26255	gluzincin family metallopeptidase	GGCCC	GGC	CCC	62	5.2897	49	2.5662	0.5	44	43
+Myxococcus xanthus	0.6889	MXAN_RS28865	D-alanine--D-alanine ligase family protein	TCCCG	TCC	CCG	44	1.8784	51	2.696	1.4	31	26

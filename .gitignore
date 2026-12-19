@@ -1,0 +1,32 @@
+# Conda environment (706 MB) — rebuild from the tool list in README
+env/
+
+# Downloaded assemblies and decompressed contigs (7.4 GB) — re-fetchable from SRA/Logan
+data/
+
+# Screen intermediates (14 GB) — regenerable from data/ via work/peat_trna/run_*.sh.
+# Kept: the run drivers, and the positive-control tables that make the 94.6%
+# sensitivity figure reproducible from a clone without the bulk data.
+work/*
+!work/peat_trna/
+work/peat_trna/*
+!work/peat_trna/run_*.sh
+!work/peat_trna/ctrl/
+work/peat_trna/ctrl/*
+!work/peat_trna/ctrl/truth.tsv
+!work/peat_trna/ctrl/ctrl.nohmm.loops.tsv
+!work/peat_trna/ctrl/win/
+work/peat_trna/ctrl/win/*
+!work/peat_trna/ctrl/win/ctrl.win.loops.tsv
+
+# Superseded artifact
+index.html.superseded
+
+# Python
+__pycache__/
+*.pyc
+
+# Credentials — never tracked; the JGI token is read only via $JGI_TOKEN_FILE
+*.token
+*token*.txt
+.env
