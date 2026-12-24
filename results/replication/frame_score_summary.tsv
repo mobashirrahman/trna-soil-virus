@@ -1,0 +1,9 @@
+marker	mode	penalty	n	n_better	median_score	median_single_frame	median_delta	median_changes	median_matches
+top	masked	15	32	32	810.0	529.0	289.5	6.0	356.5
+top	observed	10	32	32	859.5	527.5	338.5	7.0	359.5
+top	observed	15	32	32	822.0	527.5	304.5	7.0	357.5
+top	observed	25	32	32	765.0	527.5	244.5	5.5	356.5
+secondary	masked	15	71	71	793	299	512	6	376
+secondary	observed	10	71	71	833	301	550	6	376
+secondary	observed	15	71	71	803	301	520	6	376
+secondary	observed	25	71	71	743	301	460	6	376

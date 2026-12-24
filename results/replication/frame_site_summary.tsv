@@ -1,0 +1,77 @@
+marker	mode	penalty	position	word	role	model_residue	references	eligible	exact	within_one_codon
+top	masked	15	321	TTACC	focal	80	32	32	1	4
+top	masked	15	362	TTACC	focal	93	32	32	10	16
+top	masked	15	550	TTACC	focal	155	32	32	30	32
+top	masked	15	579	TTACC	focal	164	32	32	32	32
+top	masked	15	608	TTACC	focal	173	32	32	7	12
+top	masked	15	655	TTACC	focal	188	32	32	7	11
+top	masked	15	705	CAACC	other_prefix	204	32	32	0	0
+top	masked	15	747	GTACC	other_prefix	218	32	32	0	0
+top	masked	15	1124	TTACG	out_of_frame		32	32	0	0
+top	masked	15	1160	TTACG	out_of_frame		32	32	0	0
+top	masked	15	1182	TTACC	focal	363	32	32	31	32
+top	masked	15	1273	TTACC	out_of_frame		32	31	0	0
+top	observed	10	321	TTACC	focal	80	32	32	15	16
+top	observed	10	362	TTACC	focal	93	32	32	21	27
+top	observed	10	550	TTACC	focal	155	32	32	31	32
+top	observed	10	579	TTACC	focal	164	32	32	32	32
+top	observed	10	608	TTACC	focal	173	32	32	20	22
+top	observed	10	655	TTACC	focal	188	32	32	12	18
+top	observed	10	705	CAACC	other_prefix	204	32	32	0	0
+top	observed	10	747	GTACC	other_prefix	218	32	32	0	0
+top	observed	10	1124	TTACG	out_of_frame		32	32	0	0
+top	observed	10	1160	TTACG	out_of_frame		32	32	0	0
+top	observed	10	1182	TTACC	focal	363	32	32	31	32
+top	observed	10	1273	TTACC	out_of_frame		32	31	0	0
+top	observed	15	321	TTACC	focal	80	32	32	15	16
+top	observed	15	362	TTACC	focal	93	32	32	22	27
+top	observed	15	550	TTACC	focal	155	32	32	31	32
+top	observed	15	579	TTACC	focal	164	32	32	32	32
+top	observed	15	608	TTACC	focal	173	32	32	16	18
+top	observed	15	655	TTACC	focal	188	32	32	10	15
+top	observed	15	705	CAACC	other_prefix	204	32	32	0	0
+top	observed	15	747	GTACC	other_prefix	218	32	32	0	0
+top	observed	15	1124	TTACG	out_of_frame		32	32	0	0
+top	observed	15	1160	TTACG	out_of_frame		32	32	0	0
+top	observed	15	1182	TTACC	focal	363	32	32	31	32
+top	observed	15	1273	TTACC	out_of_frame		32	31	0	0
+top	observed	25	321	TTACC	focal	80	32	32	9	9
+top	observed	25	362	TTACC	focal	93	32	32	17	18
+top	observed	25	550	TTACC	focal	155	32	32	31	32
+top	observed	25	579	TTACC	focal	164	32	32	24	24
+top	observed	25	608	TTACC	focal	173	32	32	7	8
+top	observed	25	655	TTACC	focal	188	32	32	5	6
+top	observed	25	705	CAACC	other_prefix	204	32	32	0	0
+top	observed	25	747	GTACC	other_prefix	218	32	32	0	0
+top	observed	25	1124	TTACG	out_of_frame		32	32	0	0
+top	observed	25	1160	TTACG	out_of_frame		32	32	0	0
+top	observed	25	1182	TTACC	focal	363	32	32	31	32
+top	observed	25	1273	TTACC	out_of_frame		32	31	0	0
+secondary	masked	15	5925	TTACC	focal	16	71	42	39	40
+secondary	masked	15	6061	TTACC	out_of_frame		71	71	0	0
+secondary	masked	15	6332	TTACC	focal	151	71	71	17	39
+secondary	masked	15	6370	TTACC	focal	163	71	71	62	62
+secondary	masked	15	6519	TTACC	focal	212	71	71	19	43
+secondary	masked	15	6545	TTACC	focal	220	71	71	27	27
+secondary	masked	15	6937	TTACC	focal	350	71	71	35	35
+secondary	observed	10	5925	TTACC	focal	16	71	42	42	42
+secondary	observed	10	6061	TTACC	out_of_frame		71	71	0	0
+secondary	observed	10	6332	TTACC	focal	151	71	71	50	59
+secondary	observed	10	6370	TTACC	focal	163	71	71	21	69
+secondary	observed	10	6519	TTACC	focal	212	71	71	9	36
+secondary	observed	10	6545	TTACC	focal	220	71	71	71	71
+secondary	observed	10	6937	TTACC	focal	350	71	71	71	71
+secondary	observed	15	5925	TTACC	focal	16	71	42	42	42
+secondary	observed	15	6061	TTACC	out_of_frame		71	71	0	0
+secondary	observed	15	6332	TTACC	focal	151	71	71	50	59
+secondary	observed	15	6370	TTACC	focal	163	71	71	20	68
+secondary	observed	15	6519	TTACC	focal	212	71	71	9	36
+secondary	observed	15	6545	TTACC	focal	220	71	71	71	71
+secondary	observed	15	6937	TTACC	focal	350	71	71	71	71
+secondary	observed	25	5925	TTACC	focal	16	71	41	41	41
+secondary	observed	25	6061	TTACC	out_of_frame		71	71	0	0
+secondary	observed	25	6332	TTACC	focal	151	71	71	50	59
+secondary	observed	25	6370	TTACC	focal	163	71	71	20	68
+secondary	observed	25	6519	TTACC	focal	212	71	71	9	35
+secondary	observed	25	6545	TTACC	focal	220	71	71	64	64
+secondary	observed	25	6937	TTACC	focal	350	71	71	71	71

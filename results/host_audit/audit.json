@@ -1,0 +1,13 @@
+{
+  "genomes": 43,
+  "calls": 3043,
+  "pseudogenes": 289,
+  "introns": 6,
+  "unmapped_or_ambiguous_anticodons": 185,
+  "genomic_sequences_verified": 3037,
+  "canonical_nonpseudo": 2674,
+  "matched_genomes": 43,
+  "equal_genome_mean_A37_difference": 0.27632706767122267,
+  "genome_bootstrap_A37_difference_low": 0.2687031325764235,
+  "genome_bootstrap_A37_difference_high": 0.2836560679036788
+}

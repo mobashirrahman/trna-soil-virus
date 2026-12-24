@@ -1,0 +1,105 @@
+path	metadata
+work/peat_trna/ctrl/ctrl.full.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/ctrl.full.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/ctrl.full.tbl -T 15 --cpu 24 data/rfam/RF00005.cm work/peat_trna/ctrl/ctrl.fna 
+work/peat_trna/ctrl/ctrl.ge5k.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/ctrl.ge5k.tbl	# Option settings: cmsearch -Z 53.2 --tblout work/peat_trna/ctrl/ctrl.ge5k.tbl -E 20 --cpu 24 data/rfam/RF00005.cm work/peat_trna/ctrl/ctrl.fna 
+work/peat_trna/ctrl/ctrl.mid.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/ctrl.mid.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/ctrl.mid.tbl -T 15 --mid --cpu 32 data/rfam/RF00005.cm work/peat_trna/ctrl/ctrl.fna 
+work/peat_trna/ctrl/ctrl.nohmm.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/ctrl.nohmm.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/ctrl.nohmm.tbl -T 15 --nohmm --cpu 32 data/rfam/RF00005.cm work/peat_trna/ctrl/ctrl.fna 
+work/peat_trna/ctrl/win/w.000.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.000.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.000.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.000.fna 
+work/peat_trna/ctrl/win/w.001.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.001.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.001.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.001.fna 
+work/peat_trna/ctrl/win/w.002.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.002.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.002.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.002.fna 
+work/peat_trna/ctrl/win/w.003.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.003.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.003.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.003.fna 
+work/peat_trna/ctrl/win/w.004.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.004.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.004.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.004.fna 
+work/peat_trna/ctrl/win/w.005.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.005.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.005.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.005.fna 
+work/peat_trna/ctrl/win/w.006.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.006.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.006.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.006.fna 
+work/peat_trna/ctrl/win/w.007.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.007.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.007.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.007.fna 
+work/peat_trna/ctrl/win/w.008.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.008.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.008.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.008.fna 
+work/peat_trna/ctrl/win/w.009.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.009.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.009.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.009.fna 
+work/peat_trna/ctrl/win/w.010.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.010.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.010.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.010.fna 
+work/peat_trna/ctrl/win/w.011.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.011.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.011.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.011.fna 
+work/peat_trna/ctrl/win/w.012.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.012.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.012.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.012.fna 
+work/peat_trna/ctrl/win/w.013.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.013.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.013.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.013.fna 
+work/peat_trna/ctrl/win/w.014.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.014.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.014.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.014.fna 
+work/peat_trna/ctrl/win/w.015.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.015.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.015.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.015.fna 
+work/peat_trna/ctrl/win/w.016.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.016.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.016.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.016.fna 
+work/peat_trna/ctrl/win/w.017.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.017.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.017.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.017.fna 
+work/peat_trna/ctrl/win/w.018.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.018.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.018.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.018.fna 
+work/peat_trna/ctrl/win/w.019.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.019.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.019.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.019.fna 
+work/peat_trna/ctrl/win/w.020.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.020.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.020.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.020.fna 
+work/peat_trna/ctrl/win/w.021.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.021.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.021.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.021.fna 
+work/peat_trna/ctrl/win/w.022.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.022.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.022.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.022.fna 
+work/peat_trna/ctrl/win/w.023.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.023.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.023.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.023.fna 
+work/peat_trna/ctrl/win/w.024.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.024.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.024.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.024.fna 
+work/peat_trna/ctrl/win/w.025.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.025.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.025.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.025.fna 
+work/peat_trna/ctrl/win/w.026.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.026.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.026.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.026.fna 
+work/peat_trna/ctrl/win/w.027.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.027.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.027.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.027.fna 
+work/peat_trna/ctrl/win/w.028.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.028.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.028.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.028.fna 
+work/peat_trna/ctrl/win/w.029.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.029.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.029.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.029.fna 
+work/peat_trna/ctrl/win/w.030.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.030.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.030.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.030.fna 
+work/peat_trna/ctrl/win/w.031.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.031.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.031.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.031.fna 
+work/peat_trna/ctrl/win/w.032.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.032.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.032.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.032.fna 
+work/peat_trna/ctrl/win/w.033.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.033.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.033.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.033.fna 
+work/peat_trna/ctrl/win/w.034.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.034.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.034.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.034.fna 
+work/peat_trna/ctrl/win/w.035.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.035.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.035.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.035.fna 
+work/peat_trna/ctrl/win/w.036.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.036.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.036.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.036.fna 
+work/peat_trna/ctrl/win/w.037.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.037.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.037.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.037.fna 
+work/peat_trna/ctrl/win/w.038.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.038.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.038.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.038.fna 
+work/peat_trna/ctrl/win/w.039.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.039.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.039.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.039.fna 
+work/peat_trna/ctrl/win/w.040.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.040.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.040.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.040.fna 
+work/peat_trna/ctrl/win/w.041.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.041.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.041.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.041.fna 
+work/peat_trna/ctrl/win/w.042.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.042.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.042.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.042.fna 
+work/peat_trna/ctrl/win/w.043.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.043.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.043.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.043.fna 
+work/peat_trna/ctrl/win/w.044.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.044.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.044.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.044.fna 
+work/peat_trna/ctrl/win/w.045.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.045.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.045.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.045.fna 
+work/peat_trna/ctrl/win/w.046.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.046.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.046.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.046.fna 
+work/peat_trna/ctrl/win/w.047.tbl	# Version:         1.1.5 (Sep 2023)
+work/peat_trna/ctrl/win/w.047.tbl	# Option settings: cmsearch -Z 2495.4 --tblout work/peat_trna/ctrl/win/w.047.tbl -T 15 --nohmm --notrunc --toponly --cpu 0 data/rfam/RF00005.cm work/peat_trna/ctrl/win/w.047.fna 

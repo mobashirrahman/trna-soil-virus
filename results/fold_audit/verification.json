@@ -1,0 +1,12 @@
+{
+  "unit_tests_passed": 5,
+  "reproduced_files_identical": 9,
+  "original_input_hashes_unchanged": 21,
+  "unique_sequences_checked_at_each_temperature": 134,
+  "temperatures_C": [
+    37,
+    25
+  ],
+  "probability_subset_bounds_pass": true,
+  "local_event_normalization_bounds_pass": true
+}

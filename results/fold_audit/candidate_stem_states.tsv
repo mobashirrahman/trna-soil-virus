@@ -1,0 +1,6 @@
+stem_position_outer_to_inner	unique_footprints	pair_states	distinct_states	both_sides_vary
+0	14	"{""CG"": 3, ""GC"": 10, ""GT"": 1}"	3	1
+1	14	"{""CG"": 4, ""TG"": 10}"	2	0
+2	14	"{""CG"": 13, ""GC"": 1}"	2	1
+3	14	"{""AT"": 1, ""GC"": 13}"	2	1
+4	14	"{""GC"": 14}"	1	0

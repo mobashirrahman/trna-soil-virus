@@ -1,0 +1,4 @@
+# Versions used for the clean Python 3.11 analysis and optional folds.
+biopython==1.88
+numpy==2.4.6
+ViennaRNA==2.8.0

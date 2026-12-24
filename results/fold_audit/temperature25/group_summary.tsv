@@ -1,0 +1,4 @@
+group	unique_footprints	input_rows	annotated_in_mfe	all_five_in_mfe	median_annotated_probability	min_annotated_probability	max_annotated_probability	median_five_pair_probability	median_local7_probability	median_local10_probability	local_modal_loop_counts
+candidate	14	20	0	3	0.06318481877908325	8.718859652057323e-05	0.17979924787509505	0.06315452159491024	0.0	0.06360410093622106	"{""4"": 12, ""10"": 2}"
+canonical_host_Thr	28	131	26	26	0.8605811327220235	0.0005404196714916222	0.9232298501978314	0.8412880210077482	0.8671475517222935	1.3274229556271785e-06	"{""7"": 28}"
+core10_background	92	119	5	18	0.00014525103805090688	2.5472255347985793e-12	0.6325176372108561	0.00013415138022349472	7.441010983412004e-05	0.00017418604254145585	"{""3"": 3, ""4"": 9, ""5"": 6, ""6"": 11, ""7"": 23, ""8"": 12, ""9"": 13, ""10"": 12, ""11"": 1, ""13"": 2}"

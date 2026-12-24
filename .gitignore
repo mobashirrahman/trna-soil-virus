@@ -1,10 +1,10 @@
-# Conda environment (706 MB) — rebuild from the tool list in README
+# Local tool environment. See REPRODUCE.md
 env/
 
-# Downloaded assemblies and decompressed contigs (7.4 GB) — re-fetchable from SRA/Logan
+# Local input archives and assemblies. See results/provenance/inputs.tsv
 data/
 
-# Screen intermediates (14 GB) — regenerable from data/ via work/peat_trna/run_*.sh.
+# Analysis intermediates and read caches. See REPRODUCE.md.
 # Kept: the run drivers, and the positive-control tables that make the 94.6%
 # sensitivity figure reproducible from a clone without the bulk data.
 work/*
@@ -30,3 +30,14 @@ __pycache__/
 *.token
 *token*.txt
 .env
+
+# Host scanner execution state, temporary paths and per-machine diagnostics.
+results/host_audit/raw/*.done.json
+results/host_audit/raw/*.log
+results/host_audit/raw/*.stats
+
+# Local Python virtual environment for the compact analysis
+.venv/
+
+# Incomplete portable bundle while packaging
+report/soil-virus-study.tmp

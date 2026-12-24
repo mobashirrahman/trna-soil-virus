@@ -1,0 +1,63 @@
+{
+  "bootstrap_replicates": 2000,
+  "seed": 72,
+  "samples": 11,
+  "raw_hits": 88255,
+  "loci": 78183,
+  "assessable": 67305,
+  "loop7": 64876,
+  "loop8": 413,
+  "loop9": 239,
+  "loop10": 92,
+  "loop11": 44,
+  "loop12": 44,
+  "motif_any": 10788,
+  "canonical_motif": 2643,
+  "broad": 35,
+  "strict": 2,
+  "hairpin10": 1441,
+  "candidate_counts": [
+    {
+      "dataset": "full",
+      "criterion": "broad",
+      "loci": 7,
+      "unique_sequence_hashes": 6,
+      "accessions": 4
+    },
+    {
+      "dataset": "full",
+      "criterion": "strict",
+      "loci": 0,
+      "unique_sequence_hashes": 0,
+      "accessions": 0
+    },
+    {
+      "dataset": "cited",
+      "criterion": "broad",
+      "loci": 28,
+      "unique_sequence_hashes": 21,
+      "accessions": 4
+    },
+    {
+      "dataset": "cited",
+      "criterion": "strict",
+      "loci": 2,
+      "unique_sequence_hashes": 1,
+      "accessions": 2
+    },
+    {
+      "dataset": "all",
+      "criterion": "broad",
+      "loci": 35,
+      "unique_sequence_hashes": 27,
+      "accessions": 8
+    },
+    {
+      "dataset": "all",
+      "criterion": "strict",
+      "loci": 2,
+      "unique_sequence_hashes": 1,
+      "accessions": 2
+    }
+  ]
+}

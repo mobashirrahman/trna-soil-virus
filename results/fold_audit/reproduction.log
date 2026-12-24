@@ -1,0 +1,44 @@
+[
+  {
+    "group": "candidate",
+    "unique_footprints": 14,
+    "input_rows": 20,
+    "annotated_in_mfe": 3,
+    "all_five_in_mfe": 3,
+    "median_annotated_probability": 0.10644843347996763,
+    "min_annotated_probability": 0.0002715640718595271,
+    "max_annotated_probability": 0.25219190042797707,
+    "median_five_pair_probability": 0.1063878114631786,
+    "median_local7_probability": 0.0,
+    "median_local10_probability": 0.1073464299488921,
+    "local_modal_loop_counts": "{\"4\": 3, \"10\": 11}"
+  },
+  {
+    "group": "canonical_host_Thr",
+    "unique_footprints": 28,
+    "input_rows": 131,
+    "annotated_in_mfe": 26,
+    "all_five_in_mfe": 26,
+    "median_annotated_probability": 0.8001393769159211,
+    "min_annotated_probability": 0.002984692161065362,
+    "max_annotated_probability": 0.8833362887195607,
+    "median_five_pair_probability": 0.7668386511134994,
+    "median_local7_probability": 0.8069221815256025,
+    "median_local10_probability": 9.286747794473542e-06,
+    "local_modal_loop_counts": "{\"7\": 28}"
+  },
+  {
+    "group": "core10_background",
+    "unique_footprints": 92,
+    "input_rows": 119,
+    "annotated_in_mfe": 7,
+    "all_five_in_mfe": 22,
+    "median_annotated_probability": 0.0007158082571213297,
+    "min_annotated_probability": 6.255658270429138e-10,
+    "max_annotated_probability": 0.6460906481265737,
+    "median_five_pair_probability": 0.000676098560778319,
+    "median_local7_probability": 0.00025069283651234784,
+    "median_local10_probability": 0.0008190227137857524,
+    "local_modal_loop_counts": "{\"3\": 3, \"4\": 9, \"5\": 6, \"6\": 10, \"7\": 22, \"8\": 12, \"9\": 14, \"10\": 13, \"11\": 1, \"13\": 2}"
+  }
+]

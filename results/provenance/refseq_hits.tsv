@@ -1,0 +1,7 @@
+query	protein	identity	aligned	qstart	qend	sstart	send	evalue	bitscore	annotation
+7site	YP_010084110.1	28.205	312	10	294	7	298	2.24e-12	71.2	YP_010084110.1 coat protein [Rhodococcus phage Toil]
+7site	YP_010084077.1	25.385	260	30	271	29	277	4.67e-08	58.2	YP_010084077.1 major capsid protein [Streptomyces phage WheeHeim]
+7site	YP_010084041.1	25.385	260	30	271	29	277	1.56e-07	56.2	YP_010084041.1 major capsid protein [Streptomyces phage Forthebois]
+topsoil_7X	YP_010084077.1	26.994	326	29	325	29	345	2.17e-06	52.8	YP_010084077.1 major capsid protein [Streptomyces phage WheeHeim]
+topsoil_7X	YP_010084041.1	26.543	324	29	325	29	345	1.59e-05	50.1	YP_010084041.1 major capsid protein [Streptomyces phage Forthebois]
+topsoil_7X	YP_010084110.1	24.806	258	39	289	38	289	1.63e-04	47.0	YP_010084110.1 coat protein [Rhodococcus phage Toil]

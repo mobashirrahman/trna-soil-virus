@@ -1,0 +1,8 @@
+# Preserve the byte encoding of observations. Empty final TSV fields are significant.
+results/**/*.tsv -text whitespace=-trailing-space
+results/**/*.ss -text whitespace=-trailing-space
+results/caller_audit/aragorn.txt -text whitespace=-trailing-space
+results/host_audit/software.txt -text whitespace=-trailing-space
+results/**/*.gz binary
+*.zip binary
+*.pdf binary

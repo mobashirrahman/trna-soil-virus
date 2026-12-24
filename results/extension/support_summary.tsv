@@ -1,0 +1,6 @@
+flank	windows_queried	supported_windows	run_windows	exact	shorter	longer	substitution	ambiguous	conflicting	spots	exact_spots	exact_distinct_pairs	linked_windows	linked_spots	linked_pairs
+12	29	29	49	1657	639	0	9	0	2	2307	1497	1234	9	64	52
+16	29	29	49	1544	3	0	8	0	1	1556	1392	1144	9	55	45
+20	29	29	49	1434	0	0	7	0	0	1441	1295	1056	9	51	41
+25	29	29	49	1299	0	0	7	0	0	1306	1189	962	9	49	39
+30	29	29	49	1136	0	0	7	0	0	1143	1042	837	8	41	32

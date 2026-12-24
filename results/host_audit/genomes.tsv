@@ -1,0 +1,44 @@
+accession	organism	taxid	assembly_level	calls	pseudogenes	canonical_nonpseudo	unique_call_sequences
+GCF_000024865.1	Streptosporangium roseum DSM 43021	479432	Complete Genome	78	14	63	68
+GCF_000092645.1	Thermobispora bispora DSM 43833	469371	Complete Genome	55	2	52	50
+GCF_002057455.1	[Actinomadura] parvosata subsp. kistnae	1909395	Complete Genome	71	7	63	62
+GCF_009497075.1	Nonomuraea phyllanthi	2219224	Complete Genome	64	4	60	56
+GCF_017161365.1	Thermobispora bispora	2006	Complete Genome	55	1	53	50
+GCF_019397265.1	Nonomuraea coxensis DSM 45129	1122611	Complete Genome	62	4	58	56
+GCF_020215645.1	Nonomuraea gerenzanensis	93944	Complete Genome	82	8	73	76
+GCF_035917355.1	Streptosporangium sp. NBC_01810	2975951	Complete Genome	69	5	62	60
+GCF_035917475.1	Nonomuraea fuscirosea	1291556	Complete Genome	67	3	63	61
+GCF_035917975.1	Streptosporangium sp. NBC_01756	2975950	Complete Genome	72	7	62	61
+GCF_035917995.1	Streptosporangium sp. NBC_01755	2975949	Complete Genome	72	4	64	62
+GCF_035920405.1	Nonomuraea sp. NBC_01738	2976003	Complete Genome	63	2	60	55
+GCF_035920485.1	Nonomuraea glycinis	2047744	Complete Genome	68	5	62	62
+GCF_036010665.1	Microbispora sp. NBC_01189	2903583	Complete Genome	65	8	55	60
+GCF_036013525.1	Nonomuraea sp. NBC_00507	2976002	Complete Genome	119	10	106	112
+GCF_036185645.1	Microbispora hainanensis	568844	Complete Genome	60	3	57	54
+GCF_036186745.1	Microbispora hainanensis	568844	Complete Genome	60	2	57	54
+GCF_036227305.1	Streptosporangium sp. NBC_01469	2903898	Complete Genome	79	8	69	71
+GCF_036250735.1	Streptosporangium sp. NBC_01495	2903899	Complete Genome	77	8	67	69
+GCF_041438065.1	Streptosporangium subroseum	106412	Complete Genome	78	10	66	69
+GCF_042751225.1	Nonomuraea fastidiosa	46173	Complete Genome	68	5	62	62
+GCF_045040095.1	Microbispora sp. NBC_01389	2903584	Complete Genome	59	2	56	54
+GCF_045040145.1	Sphaerisporangium sp. NBC_01403	2903599	Complete Genome	73	11	60	63
+GCF_045160955.1	Microbispora hainanensis	568844	Complete Genome	62	4	58	56
+GCF_045209755.1	Streptosporangium sp. NBC_01639	2975948	Complete Genome	72	8	62	60
+GCF_045291505.1	Nonomuraea sp. N2-4H	3128898	Complete Genome	67	3	62	61
+GCF_049674955.1	Sphaerisporangium viridialbum	46189	Complete Genome	68	10	57	58
+GCF_050942215.1	Sphaerimonospora sp. CA-214678	3240029	Complete Genome	60	4	55	55
+GCF_050942225.1	Streptosporangium sandarakinum	1260955	Complete Genome	61	2	58	52
+GCF_050942315.1	Nonomuraea sp. CA-143628	3239997	Complete Genome	80	8	66	74
+GCF_050942365.1	Microbispora siamensis	564413	Complete Genome	68	9	58	64
+GCF_050942375.1	Microbispora rosea	58117	Complete Genome	68	8	58	62
+GCF_050943795.1	Streptosporangium sp. CA-115845	3240071	Complete Genome	76	6	66	67
+GCF_050944675.1	Nonomuraea sp. CA-141351	3239996	Complete Genome	92	11	80	86
+GCF_050945465.1	Microbispora siamensis	564413	Complete Genome	68	9	58	64
+GCF_050946295.1	Microtetraspora malaysiensis	161358	Complete Genome	84	16	65	77
+GCF_050947145.1	Microtetraspora malaysiensis	161358	Complete Genome	76	8	66	69
+GCF_050947365.1	Microbispora sp. CA-135349	3239953	Complete Genome	67	9	55	63
+GCF_050948435.1	Microtetraspora malaysiensis	161358	Complete Genome	78	11	63	70
+GCF_050949235.1	Streptosporangium sp. CA-135522	3240072	Complete Genome	77	9	63	67
+GCF_055397685.1	Microbispora bryophytorum	1460882	Complete Genome	66	6	58	58
+GCF_056862825.1	Nonomuraea sp. ATCC-39365	3569254	Complete Genome	71	9	59	65
+GCF_062092532.1	Microbispora siamensis	564413	Complete Genome	66	6	57	62

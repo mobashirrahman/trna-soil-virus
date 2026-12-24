@@ -1,0 +1,16 @@
+{
+  "calibration.tsv": "b268bbce9f473fbd63b3a4d9f43f565904f424eeddefa221ff9f2e6e88c443ad",
+  "candidate_counts.tsv": "d205de3d6d23ca78d86c3adfda03f6ea497b957ba4448df804d1775301aa02de",
+  "candidates.tsv": "45ceccb1ca69b570bd36cd2b01d9a8f656600309cf07b9e826dbc3a5c8542f1f",
+  "control_dedup_effect.tsv": "d4c738fca75c89ce84f2ec3882d18837a1aa2177534e02e63011970f515598d2",
+  "control_outcomes.tsv": "2e036f5e672111edd9a72abee87042897732c01469d043e804efc306ea1710ab",
+  "dedup_disagreements.tsv": "17c763e4268a5b98b226aca8f2b81036df08738942d44f94b5d474523b288b61",
+  "input_manifest.tsv": "8797e50764b5c7397aaf63f6be7f6fcbe8d393de3ce9759593cb6c4967df252e",
+  "loop_distribution.tsv": "b08108b1b797dadfc6ae3e22c5f5d9b1d7a5d2fca4c3033f01ee5c1c093c60b4",
+  "retained_loci.tsv": "e80c114ada4214f9741bc070c021560ad5b4b1823f4afe1b97bc674b2a082d08",
+  "sample_census.tsv": "e03495b86b8785a06a280c1b0bae3f3e6eded836764ebb9aaee6f770a474fc6e",
+  "saved_control_commands.tsv": "9bfb78cd9d71d96819125f9ad9777b45f316e9e05454d8642251a89953434f5d",
+  "scaffold_heterogeneity.tsv": "155eff5eed1f900e37135e9cf41617357e3047dd05c279045948a2b14250d776",
+  "window_full_parity.tsv": "ea5ba39ceef207ff1b7aea0bed18064f57c1d02f09af526f139074d6690e87ea",
+  "summary.json": "fc6e3bbae8a640a7309a1acff757e68817a3d08afc2acd897a5fb6e51615e15f"
+}

@@ -1,0 +1,7 @@
+dataset	criterion	loci	unique_sequence_hashes	accessions
+full	broad	7	6	4
+full	strict	0	0	0
+cited	broad	28	21	4
+cited	strict	2	1	2
+all	broad	35	27	8
+all	strict	2	1	2

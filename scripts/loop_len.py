@@ -71,7 +71,7 @@ def main():
     for name, s in seqs.items():
         if len(s) != len(ss):
             continue
-        loop = s[lo:hi]
+        loop = s[lo:hi].upper().replace("U", "T")
         n = sum(1 for c in loop if c not in ".-~")
         counts[n].append((name, loop.replace(".", "").replace("-", "")))
 
@@ -96,9 +96,11 @@ def main():
     # does any hit anywhere contain the diagnostic central pentamer?
     hits = []
     for name, s in seqs.items():
-        bare = s.replace(".", "").replace("-", "").replace("~", "").upper()
+        bare = s.replace(".", "").replace("-", "").replace("~", "").upper().replace("U", "T")
         for pat in ("GGTAA", "CGTAA"):
             if pat in bare:
+                # Infernal reports RNA as U and genomic DNA as T. Compare in
+                # one alphabet so RNA/DNA notation cannot change the result.
                 hits.append((name, pat))
     print(f"\n   hits containing GGTAA/CGTAA anywhere in the tRNA body: {len(hits)}")
     for name, pat in hits[:12]:

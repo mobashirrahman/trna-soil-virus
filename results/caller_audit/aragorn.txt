@@ -1,0 +1,386 @@
+------------------------------
+ARAGORN v1.2.41   Dean Laslett
+------------------------------
+
+Please reference the following paper if you use this
+program as part of any published research.
+
+Laslett, D. and Canback, B. (2004) ARAGORN, a
+program for the detection of transfer RNA and
+transfer-messenger RNA genes in nucleotide sequences.
+Nucleic Acids Research, 32;11-16.
+
+
+Searching for tRNA genes with no introns
+Assuming linear topology, search will not wrap around ends
+Searching both strands
+Using standard genetic code
+
+
+DRR1121091_5764406
+481 nucleotides in sequence
+Mean G+C content = 66.9%
+
+Nothing found in DRR1121091_5764406
+
+
+
+
+
+
+Ga0528480_0000423
+23512 nucleotides in sequence
+Mean G+C content = 67.2%
+ 
+1.
+ 
+                 c
+                c
+               g
+             g-c
+             g-c
+             t-a
+             g-c
+             a c
+             t+g
+            ag-c     gt
+            t   cagtc  g
+     ctc   g    ! !:!  g
+    g   tgg     gcctg  c
+    g   !!:      c   ct
+    c   aca    ga-t
+     acg      c  g+t
+            g+t   c-g
+            t+g    g-c
+            c-g     g.a
+            g-c      g+t
+            c-g      c   t
+            g-c       t   g
+           t   c       g   g
+           t   g        g   t
+            cac           tgg
+ 
+ 
+    tRNA-Val(cac)
+    97 bases, %GC = 69.1
+    Sequence c[5592,5688]
+ 
+
+ 
+2.
+ 
+ 
+                c
+               t
+             g-c
+             c-g
+             c-g
+             g-c
+             c-g
+             g-c
+             g+t     tt
+            c   cgtcc  a
+      gg   g    !!+!!  g
+     g  tct     gcggg  c
+     c  +!+     g    tt
+     a  ggg      a
+      cg         g
+            c-gg c
+            c c c
+            g+t
+            a c
+            g-c
+            t-a
+           c   a
+           t   a
+            ggt
+ 
+ 
+    tRNA-Thr(ggt)
+    73 bases, %GC = 72.6
+    Sequence c[16333,16405]
+ 
+
+
+
+Number of tRNA genes = 2
+tRNA GC range = 69.1% to 72.6%
+
+
+Ga0528480_0026695
+3264 nucleotides in sequence
+Mean G+C content = 66.1%
+
+Nothing found in Ga0528480_0026695
+
+
+
+
+
+
+Ga0528480_0047462
+2454 nucleotides in sequence
+Mean G+C content = 71.0%
+
+Nothing found in Ga0528480_0047462
+
+
+
+
+
+
+Ga0528480_0064576
+2107 nucleotides in sequence
+Mean G+C content = 66.4%
+
+Nothing found in Ga0528480_0064576
+
+
+
+
+
+
+Ga0528480_0288221
+993 nucleotides in sequence
+Mean G+C content = 68.3%
+
+Nothing found in Ga0528480_0288221
+
+
+
+
+
+
+SRR11835592_317553
+2888 nucleotides in sequence
+Mean G+C content = 69.3%
+
+Nothing found in SRR11835592_317553
+
+
+
+
+
+
+SRR14194035_587439
+406 nucleotides in sequence
+Mean G+C content = 70.9%
+
+Nothing found in SRR14194035_587439
+
+
+
+
+
+
+SRR14194035_1224419
+200 nucleotides in sequence
+Mean G+C content = 66.5%
+
+Nothing found in SRR14194035_1224419
+
+
+
+
+
+
+SRR14194039_125815
+1347 nucleotides in sequence
+Mean G+C content = 67.0%
+
+Nothing found in SRR14194039_125815
+
+
+
+
+
+
+SRR14194062_89911
+890 nucleotides in sequence
+Mean G+C content = 67.4%
+
+Nothing found in SRR14194062_89911
+
+
+
+
+
+
+SRR14194062_107120
+267 nucleotides in sequence
+Mean G+C content = 68.2%
+
+Nothing found in SRR14194062_107120
+
+
+
+
+
+
+SRR14194062_1547905
+108 nucleotides in sequence
+Mean G+C content = 68.5%
+
+Nothing found in SRR14194062_1547905
+
+
+
+
+
+
+SRR14194065_125283
+608 nucleotides in sequence
+Mean G+C content = 64.3%
+
+Nothing found in SRR14194065_125283
+
+
+
+
+
+
+SRR14194065_597331
+407 nucleotides in sequence
+Mean G+C content = 67.6%
+
+Nothing found in SRR14194065_597331
+
+
+
+
+
+
+SRR14194067_13706
+1489 nucleotides in sequence
+Mean G+C content = 66.9%
+
+Nothing found in SRR14194067_13706
+
+
+
+
+
+
+SRR34877076_237383
+290 nucleotides in sequence
+Mean G+C content = 69.3%
+
+Nothing found in SRR34877076_237383
+
+
+
+
+
+
+SRR35907313_40640
+8593 nucleotides in sequence
+Mean G+C content = 67.8%
+ 
+1.
+ 
+ 
+                c
+               t
+             g-c
+             c-g
+             c-g
+             g-c
+             c-g
+             g-c
+             g+t     tt
+            c   cgtcc  a
+      gg   g    !!+!!  g
+     g  tct     gcggg  c
+     c  +!+     g    tt
+     a  ggg      a
+      cg         g
+            c-gg c
+            c c c
+            g+t
+            a c
+            g-c
+            t-a
+           c   a
+           t   a
+            ggt
+ 
+ 
+    tRNA-Thr(ggt)
+    73 bases, %GC = 72.6
+    Sequence [4566,4638]
+ 
+
+
+
+
+
+SRR35907313_3322598
+1105 nucleotides in sequence
+Mean G+C content = 68.1%
+
+Nothing found in SRR35907313_3322598
+
+
+
+
+
+
+SRR35907344_78981
+18556 nucleotides in sequence
+Mean G+C content = 67.0%
+
+Nothing found in SRR35907344_78981
+
+
+
+
+
+
+SRR34877076_265345
+11141 nucleotides in sequence
+Mean G+C content = 67.3%
+ 
+1.
+ 
+ 
+ 
+               g
+             c-g
+             g-c
+             a c
+             g-c
+             c-g
+             t+g
+             c-g
+             g.g     c
+            t   cgccc a
+   cgct    a    !!! !  g
+  c    ggcg     gcgag  c
+  g    !!!!      g   tt
+  g    ccgc       c
+   cccg   c        a
+           gg-cc   g
+            c-g c   c
+            c-g  g  a
+            g.g   g g
+            g-c    c
+            g-c
+           t   c
+           t   g
+            cgg
+ 
+    tRNA-Pro(cgg)
+    87 bases, %GC = 85.1
+    Sequence c[5151,5237]
+ 
+
+
+
+
+
+
+
+21 sequences searched
+Total tRNA genes = 4
+Nothing found in 18 sequences (14.29% sensitivity)
+Configuration: env/bin/aragorn -t -l candidates.fa 

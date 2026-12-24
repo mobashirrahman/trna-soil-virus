@@ -1,0 +1,7 @@
+marker	penalty	total_refs	paired	score_improved	median_changes	median_frame_gain
+top	10	32	32	32	7.0	367.5
+top	15	32	32	32	5.0	281.5
+top	25	32	32	31	3.0	201.5
+secondary	10	71	71	71	7	500
+secondary	15	71	71	71	6	466
+secondary	25	71	71	71	5	404

@@ -1,0 +1,20 @@
+marker	position	word	role	model_residue	references	balanced	favor_five_over_three	favor_five_after_penalty	favor_five_over_all	median_five_minus_three	unambiguous	modal_residue	residues
+top	321	TTACC	focal	80	32	32	32	13	11	15.0	29	T	T=14,G=7,A=3,P=2,V=1,S=1,R=1
+top	362	TTACC	focal	93	32	32	32	28	32	17.0	32	S	S=11,Q=8,T=7,A=3,R=1,L=1,G=1
+top	550	TTACC	focal	155	32	32	32	32	32	20.0	32	T	T=25,S=6,G=1
+top	579	TTACC	focal	164	32	32	32	32	32	22.0	32	T	T=28,S=4
+top	608	TTACC	focal	173	32	32	29	14	18	13.5	32	T	T=16,S=7,A=3,N=2,V=1,Q=1,G=1,Y=1
+top	655	TTACC	focal	188	32	32	32	20	18	16.0	31	T	T=15,G=7,N=4,V=2,A=2,M=1
+top	705	CAACC	other_prefix	204	32	32	0	0	0	-33.0	29	Q	Q=29
+top	747	GTACC	other_prefix	218	32	32	0	0	0	-41.0	0	-	
+top	1124	TTACG	out_of_frame		32	32	3	0	0	-4.0	30	V	V=19,A=4,I=2,N=2,P=2,D=1
+top	1160	TTACG	out_of_frame		32	32	1	0	0	-2.0	29	L	L=23,G=3,M=3
+top	1182	TTACC	focal	363	32	32	32	32	32	20.0	32	T	T=30,S=2
+top	1273	TTACC	out_of_frame		32	0	0	0	0		0	-	
+secondary	5925	TTACC	focal	16	71	61	61	54	58	21	61	T	T=60,S=1
+secondary	6061	TTACC	out_of_frame		71	71	15	0	0	-3	60	G	G=12,Y=12,R=8,F=7,K=6,D=5,A=4,L=3,N=2,W=1
+secondary	6332	TTACC	focal	151	71	71	71	43	71	17	71	T	T=34,S=20,L=8,Y=4,F=2,R=1,G=1,A=1
+secondary	6370	TTACC	focal	163	71	71	71	66	71	20	71	V	V=40,T=11,C=9,L=9,S=1,M=1
+secondary	6519	TTACC	focal	212	71	71	71	53	27	18	68	V	V=35,I=21,A=5,T=5,S=2
+secondary	6545	TTACC	focal	220	71	71	71	30	70	15	71	T	T=65,S=6
+secondary	6937	TTACC	focal	350	71	71	71	69	71	16	71	T	T=70,S=1

@@ -1,0 +1,11 @@
+{
+  "footprint_folds.tsv": "15d575f595a7995a8947bc3bb73454dea0c133bee01a4cf1e4e9534e690e469c",
+  "local_hairpin_events.tsv": "efbb3f9bc782fab3f36c66bb09c0f95a527ae220e65988b1a6059f9f9e685d42",
+  "stem_pair_probabilities.tsv": "5b2496270991cd3b4fe27c5c99d86d51724ff948983e7de4b9f920a5daaac8ff",
+  "mfe_hairpins.tsv": "4d9f73c6670d6a2db2cf08d064cf4075684ed9a9501e7efac1a4e2f9209cb394",
+  "candidate_stem_states.tsv": "9e7d795ee9aef4f8e8ac9af2c72f3b9ff2dd8a634f89bb34bcfcf1562c4a204e",
+  "matched_references.tsv": "105ea67b7023282ebe3580d2a02e71f84c259484686479dd5dafb98bd13f8af9",
+  "group_summary.tsv": "15fc08b081acedfa8ec3f73992697f4367b996334a81c208c8e888dfb85fc01a",
+  "run.json": "3c42a0dc50033b9b07fd8d0c77de47a7a8a793419fee70d1ded221fcdcf75c12",
+  "vienna_parameters.par": "9521527a251d5e68e6149595f8aa72aa72c63e00dc5af41d7164e6ecaa664777"
+}

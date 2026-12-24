@@ -1,0 +1,13 @@
+{
+  "ViennaRNA": "2.8.0",
+  "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+  "temperature": 37.0,
+  "dangles": 2,
+  "salt": 1.021,
+  "min_loop_size": 3,
+  "model": "default ViennaRNA RNA parameters; no tRNA-specific constraints or modifications",
+  "parameter_sha256": "9521527a251d5e68e6149595f8aa72aa72c63e00dc5af41d7164e6ecaa664777",
+  "compact_input_sha256": "48af46e2f83425bd123bd7e8483f7de5d9685d96b374a48e1eefbd6e13283d9c",
+  "script_sha256": "90829baa611bff3d12aa01357f47810abe7fd4e322cedb67030d59650e462bbf",
+  "probabilities": "constrained/unconstrained partition-function ratios"
+}

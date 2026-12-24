@@ -1,0 +1,13 @@
+site	allele	exact_pair_collapse	observations	n_compared	n_mismatch	median_mismatch_fraction	exact_outer_flank	with_at_least_two_mismatches
+T.1182	exact	0	58	883	9	0.0	53	1
+T.1182	exact	1	37	563	9	0.0	32	1
+T.1182	other	0	1	16	0	0.0	1	0
+T.1182	other	1	1	16	0	0.0	1	0
+T.1182	shorter	0	24	352	74	0.1875	0	20
+T.1182	shorter	1	16	240	52	0.1875	0	14
+T.579	exact	0	91	1414	2	0.0	89	0
+T.579	exact	1	70	1084	2	0.0	68	0
+T.579	other	0	1	16	0	0.0	1	0
+T.579	other	1	1	16	0	0.0	1	0
+T.579	shorter	0	128	1930	628	0.375	0	125
+T.579	shorter	1	104	1575	515	0.375	0	102
